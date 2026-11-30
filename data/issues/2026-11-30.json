@@ -1,0 +1,155 @@
+{
+  "date": "2026-11-30",
+  "issue_number": 107,
+  "search_window": "7d",
+  "reading_time": "约 6 分钟",
+  "topics": [
+    "女性主义档案",
+    "媒体艺术",
+    "摄影书",
+    "媒介技术",
+    "AI Agent",
+    "策展驻留"
+  ],
+  "why_today": "本期信号聚焦于档案基础设施、媒介技术批判与创意工作流的实际提效。从 GEDOK 与 ZKM 合作呈现的女性媒体艺术档案，到台北市立美术馆关于 AI 劳动与机构技术的讨论，再到 CodeReel 对代码驱动视频 Agent 的渲染加速，展示了技术与档案在当代研究中的多重切面。",
+  "intro": "本期 Digest 记录了过去一周内关于艺术档案保存、媒介技术研讨与创意工具优化的五个信号。在女性主义实践方面，GEDOK 将百年来积累的女性艺术文献汇入 ZKM 机构档案；在技术理论与工作流层面，台北北美馆与新加坡国大团队分别从批判探讨与渲染计算加速两个维度提出了具体的实践观察。",
+  "opening_signal": "档案不仅是历史的存放处，也是技术与创作重新交汇的现场。",
+  "closing_signal": "当技术探讨从抽象概念落实在具体的代码渲染瓶颈与机构基础设施上，媒介研究便获得了更具体的现实坐标。",
+  "stories": [
+    {
+      "section": "Feminist Structure Signal",
+      "continuity": "New",
+      "title_zh": "GEDOK 与 ZKM 合作呈现“女性艺术家摄影与媒体艺术档案”展：收录 200 位女性艺术家的创作文献",
+      "title_en": "GEDOK Karlsruhe and ZKM Launch Interactive Exhibition of the 'Archive of Women Artists in Photography and Media Art'",
+      "summary_zh": "GEDOK Karlsruhe 联合 ZKM 艺术与媒体中心举办“女性艺术家摄影与媒体艺术档案”（AKFM）互动展。展览作为 GEDOK 成立 100 周年系列活动之一，展示了约 200 位与巴登-符腾堡州有关的女性艺术家的档案文献，涵盖 Ulrike Rosenbach、Hannah Cooke 等人的作品。目前该档案已被纳入 ZKM 的 20 与 21 世纪艺术文献库进行长期保存。",
+      "summary_en": "GEDOK Karlsruhe and ZKM present an interactive exhibition showcasing the 'Archive of Women Artists in Photography and Media Art', documenting works by around 200 female artists.",
+      "why_muki_cares": "这一项目展示了地方性女性艺术团体如何将长期分散的媒体艺术文献转化为可交互的公共档案，并借助大型艺术机构实现持久化保存，为女性主义档案建设提供了参考。",
+      "editorial_signal": "机构档案与女性媒体艺术历史的整合保存。",
+      "theme_tags": [
+        "GEDOK",
+        "ZKM",
+        "女性主义档案",
+        "媒体艺术",
+        "摄影史",
+        "档案研究"
+      ],
+      "source_name": "City of Media Arts",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0a51odI4zynhtAL4o1cHJxOZE0ZZyzoW7dAbmurDLeHRQoO06slUuGiKN-x_XMt-JdEmccIfUO8ObbdiemqVGLw8kfHNQUu9FiPUOntS6TrDYmjrV1dlXGJ4Sg_5xrbWWenIQgl-I1FmWojC2gUoNeTT0tF0dHF9nAjbMola14GqDjvP3G-xLvWsXw3MzVM94WTkN9Mcvv1_xhxg3KHfO4w==",
+      "publication_date": null,
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Visual Culture Signal",
+      "continuity": "New",
+      "title_zh": "2026 年德国摄影书奖公布：10 本金奖作品开启全球巡展",
+      "title_en": "German Photobook Prize 2026 Announces 10 Gold Medal Winners",
+      "summary_zh": "2026 年德国摄影书奖（Deutscher Fotobuchpreis）于雷根斯堡颁发，从入围的 87 本作品中评选出 10 本金奖摄影书。获奖图书涉及东德摄影档案重构、城市建筑、性别身份与记忆等议题。所有获奖及入围书目将于 2027 年开启横跨德国、欧洲及亚洲的国际巡展。",
+      "summary_en": "The German Photobook Prize 2026 awarded 10 gold medals out of 87 shortlisted titles, covering topics from East German archives to gender identity, ahead of a 2027 international tour.",
+      "why_muki_cares": "获奖名单反映了当代摄影书在纸本出版、历史档案重构与社会议题探讨方面的实操样本，为纸本媒介研究与摄影书收藏提供了重要索引。",
+      "editorial_signal": "当代摄影书出版趋势与国际巡展动态。",
+      "theme_tags": [
+        "德国摄影书奖",
+        "摄影书",
+        "视觉文化",
+        "出版档案",
+        "巡展"
+      ],
+      "source_name": "ArtDaily",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4Ssq8m_kxK7HCuSF9i4prm940dgo9fyU5oAyhvfYX8rI4aLE3IAcjQQXBiC99zGNFsOqQfLbUOIYF1Pj4YWTcYHGvrc5dgt8EMRsDETFW3G7eUG3mINX2o0ovQfJgoS0s4kWYBjsDaGfyIPV1CtBu4tUo7UziFiQFBYnmad-dCZd3du7bGVKkOzCMQ2wb9KsCi2sH9vDanV9rvRqJOi5agA==",
+      "publication_date": "2026-11-28",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "China / East Asia Signal",
+      "continuity": "New",
+      "title_zh": "台北市立美术馆举办“当代艺术与技术”论坛：讨论 AI 劳动、虚拟机制与美术馆的角色",
+      "title_en": "Taipei Fine Arts Museum Hosts 'Forum on Contemporary Art and Technics'",
+      "summary_zh": "台北市立美术馆举办为期两天的“当代艺术与技术”研讨会。艺术家 Hito Steyerl 发表了题为“Tout va bien. Can Workers Own the Factory?”的主旨演讲。论坛围绕人工智能、虚拟技术机制以及作为技术体系的美术馆三大主题展开，延伸了北美馆近年来关于算法、游戏与媒介技术的学术出版成果。",
+      "summary_en": "Taipei Fine Arts Museum hosted a two-day forum featuring Hito Steyerl, addressing AI, virtual technics, and institutional frameworks in contemporary art.",
+      "why_muki_cares": "研讨会将东亚美术馆实践与全球媒介批判理论相结合，特别是在探讨 AI 劳动与展览机构的技术属性方面，提供了具体的研讨路径与文本依据。",
+      "editorial_signal": "东亚视角下的媒介理论、AI 批判与机构技术研究。",
+      "theme_tags": [
+        "台北市立美术馆",
+        "Hito Steyerl",
+        "AI",
+        "媒介技术",
+        "东亚视觉文化",
+        "机构研究"
+      ],
+      "source_name": "e-flux",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI2bG40AhKFeeiWM594xtYkXVHpjz9BVppRvo07mdftCuFUzYIVX52KwBX9olJ8QvH5sf6esNZc9JFKQW0Z8tQWHB7a8s41NxZbo12EsS1913APncuLzlkB7SkzNcMLrVpOFa6dlyaofRCP-ridASd2a1SNJ7Ly5bQo1CptNaWMEUuTopeoHwVxA==",
+      "publication_date": "2026-11-27",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "AI Research / Creative Tech Signal",
+      "continuity": "New",
+      "title_zh": "新加坡国立大学团队提出 CodeReel 框架：以增量渲染加速代码驱动的视频 Agent 工作流",
+      "title_en": "Researchers Introduce CodeReel: Accelerating Code-to-Video Agents with Frame Reuse and Scheduling",
+      "summary_zh": "新加坡国立大学研究团队推出 CodeReel 框架，用于解决代码驱动视频生成 Agent（如 Manim 或 Remotion 工作流）中全量渲染耗时较长的问题。数据分析显示，51.8% 的用户修改仅涉及局部代码变动，但传统 Agent 会重新渲染全部帧。CodeReel 通过精准帧复用与阻塞感知任务调度，将渲染时间缩短至原本的 0.65 倍。",
+      "summary_en": "Researchers from NUS introduced CodeReel, a framework that accelerates code-to-video editing agents by reusing unchanged frames and optimizing task scheduling.",
+      "why_muki_cares": "这一研究解决了创意生成工作流中具体的渲染等待瓶颈，通过帧复用机制提升了人机交互修改代码时的反馈速度，对 AI 创作工具的设计有实用价值。",
+      "editorial_signal": "代码生成视频工作流优化与人机协同交互加速。",
+      "theme_tags": [
+        "CodeReel",
+        "arXiv",
+        "AI Agent",
+        "视频生成",
+        "代码生成",
+        "创意技术",
+        "工作流优化"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6t-0o1h_0wB0y2P70tHHHxO_O_cYbcsjk6dNtNffLMZ6j12RpJUP76bc54rPL0MNfOM5AnAnCJ3diPH-7c2djYe_j02AJCHWi-SzGsn_t7a7lzHzu71BunQ==",
+      "publication_date": "2026-11-18",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Archive / Long Read / Opportunity",
+      "continuity": "New",
+      "title_zh": "柏林 BARDO 启动 2027 年策展驻留招募：面向独立策展人与研究者提供空间与公开展示支持",
+      "title_en": "BARDO Launches Open Call for 2027 Curatorial Residency in Berlin",
+      "summary_zh": "柏林 BARDO 艺术空间启动 2027 年国际策展驻留开放招募。该项目面向独立策展人、研究者及具备策展实践的艺术家，不限制申请者学历背景。获选者将在柏林获得工作空间、每月两次的策展指导讨论，并能在驻留期间举办包括讲座、放映或展示在内的公共活动。",
+      "summary_en": "BARDO Projektraum in Berlin has opened applications for its 2027 Curatorial Residency, offering workspace, mentoring, and support for public presentations.",
+      "why_muki_cares": "项目重点支持非机构依附的独立策展研究与公共实践，适合正在寻找欧洲驻留与展览实践平台的研究型创作者。",
+      "editorial_signal": "独立策展研究驻留与公共展示机会。",
+      "theme_tags": [
+        "BARDO",
+        "柏林",
+        "策展驻留",
+        "公开招募",
+        "独立研究",
+        "艺术资助"
+      ],
+      "source_name": "Karne Kunst",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwbk67j37b1ZaPib2jGMr2YS_M_cqqspqHfDdDppVoG26Ep2jMGsMvUF02tDiNLXb27cJaF7do8tdkEviBiJDI5rrfp-8neWbINY__qt7hopItBwCkawvnrdfH43n6PmouTeIw54Q1uKrd188hfsjzPmPdIPr6hBX2YA==",
+      "publication_date": "2026-11-18",
+      "image_url": null,
+      "image_caption": null
+    }
+  ],
+  "editors_pick": {
+    "type": "China / East Asia Signal",
+    "title": "台北市立美术馆举办“当代艺术与技术”论坛：讨论 AI 劳动、虚拟机制与美术馆的角色",
+    "why_muki_may_care": "论坛汇集了 Hito Steyerl 等理论家与艺术家，针对人工智能劳动与美术馆作为技术体制展开集中探讨，为理解东亚地区的媒介批判研究提供了有力参考。",
+    "link": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI2bG40AhKFeeiWM594xtYkXVHpjz9BVppRvo07mdftCuFUzYIVX52KwBX9olJ8QvH5sf6esNZc9JFKQW0Z8tQWHB7a8s41NxZbo12EsS1913APncuLzlkB7SkzNcMLrVpOFa6dlyaofRCP-ridASd2a1SNJ7Ly5bQo1CptNaWMEUuTopeoHwVxA=="
+  },
+  "empty_sections": [],
+  "excluded_topics": [
+    "阿尔勒国际摄影节 2027 策展研究资助（已于 Issue 102 收录）",
+    "2026 年 Paris Photo–Aperture 摄影书奖（已于 Issue 105 收录）"
+  ],
+  "covered_entities": [
+    "GEDOK Karlsruhe",
+    "ZKM Center for Art and Media Karlsruhe",
+    "German Photobook Prize",
+    "Taipei Fine Arts Museum",
+    "National University of Singapore",
+    "BARDO Projektraum Berlin"
+  ],
+  "repetition_notes": "本期收录的 5 项信号均为首次录入的全新信号（New）。研究搜索范围扩大至过去 7 天以涵盖最新的机构公报与预印本论文。"
+}
