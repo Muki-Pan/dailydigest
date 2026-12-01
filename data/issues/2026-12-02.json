@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-02",
+  "issue_number": 108,
+  "search_window": "7d",
+  "reading_time": "约 6 分钟",
+  "topics": [
+    "女性主义艺术",
+    "极简主义",
+    "摄影书",
+    "纪实摄影",
+    "AI Agent",
+    "音视频剪辑",
+    "策展驻留"
+  ],
+  "why_today": "今天的信号展现了视觉艺术、历史档案与介质技术的交叉点：纳什雕塑中心重审女性极简主义的空间构型，V&A 研讨会探讨战时视觉日记摄影书，東京都写真美術館记录岛屿马群与劳动历史的隐退，复旦团队提出可编程的音视频 Agent 编辑框架，而 Asymmetry 基金会则资助深度的华语策展研究。",
+  "intro": "本期 Digest 梳理了近期在展览构思、出版档案、离岛影像与计算介质上的最新进展。无论是对极简主义刻板结构的解构，还是通过代码控制的音视频工作流优化，核心都在于如何以具体的媒介手段重新组织信息与体验。",
+  "opening_signal": "档案与介质的重构，始于对硬性框架与黑盒工具的持续拆解。",
+  "closing_signal": "从具体的物介质到代码驱动的工作流，对创作自由度的争取始终体现在结构的可控与透明之中。",
+  "stories": [
+    {
+      "section": "Feminist Structure Signal",
+      "continuity": "New",
+      "title_zh": "纳什雕塑中心举办《开放形式：女性艺术家与极简主义》：以可调节构件重构极简主义空间政治",
+      "title_en": "Nasher Sculpture Center Opens 'Open Form: Women Artists and Minimalism'",
+      "summary_zh": "美国达拉斯纳什雕塑中心呈现展览《开放形式：女性艺术家与极简主义》，汇集 1960 年代中期至今 15 余位女性艺术家的雕塑与纸上作品。展览以朱迪·芝加哥 1965 年创作的房间级装置《可排列的彩虹方块》为核心，该作品由 12 个可移动铝制几何体组成，允许观众介入重新组构。展出作品还包括卡祖子·宫本、利吉雅·克拉克、米拉·申德尔及卡罗尔·博维等的创作，展现女性艺术家对极简主义刻板网格与单色范式的解构。",
+      "summary_en": "Nasher Sculpture Center presents 'Open Form: Women Artists and Minimalism', bringing together sculptures and works on paper by over 15 women artists from the mid-1960s to the present to challenge male Minimalist conventions.",
+      "why_muki_cares": "展览揭示了女性艺术家如何通过可变结构与参与性介质打破硬质极简主义形态。这为研究女性主义空间政治、机构收藏策略以及雕塑形态学提供了具体的历史参照。",
+      "editorial_signal": "女性艺术家以可重构形态回应极简主义的硬质网格。",
+      "theme_tags": [
+        "纳什雕塑中心",
+        "朱迪·芝加哥",
+        "女性主义艺术",
+        "极简主义",
+        "雕塑史",
+        "机构收藏"
+      ],
+      "source_name": "Nasher Sculpture Center",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFZ8at7t-UD6NlNxocWcJ516y7D1iKGROYC2GDfLAbZD07C7iId9_Xtz0aA-08hUqF-XXiwYRArYDIgP8E8_lRLdabJX-tKGE71nf26zj7LlBS41n6F5ZwBRc108jzjPaScUXLVHXrI57Ka4MiS71vHlIti137GvVVNfLLNA==",
+      "publication_date": "2026-11-07",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Visual Culture Signal",
+      "continuity": "New",
+      "title_zh": "克拉斯纳-克劳斯基金会联合 V&A 举办 2026 摄影书研讨会：聚焦战争视觉日记与摄影书出版",
+      "title_en": "Kraszna-Krausz Foundation Holds 2026 Photobook Award Symposium at the V&A Museum",
+      "summary_zh": "克拉斯纳-克劳斯基金会联合维多利亚与阿尔伯特博物馆（V&A）举办 2026 年度摄影书研讨会。会议邀请了 2026 年摄影书奖得主、乌克兰艺术家萨沙·库尔马兹（Sasha Kurmaz）分享其获奖作品《红马》（Red Horse）。该书长达 800 页，汇集了俄乌冲突期间的纪实照片、街头拾得物、笔记与手绘，重构了战争记忆的视觉档案。研讨会还邀请了入围艺术家珍妮特·德拉尼与 Loose Joints 出版社创始人刘易斯·查普林，探讨当下摄影书的编辑与出版实践。",
+      "summary_en": "The Kraszna-Krausz Foundation and the V&A held their 2026 Photobook Symposium, featuring Ukrainian artist Sasha Kurmaz discussing his 800-page visual diary photobook 'Red Horse'.",
+      "why_muki_cares": "项目展示了摄影书作为非传统视觉档案在记录现实冲突中的物质形态。对于摄影书研究、战时图像考古及独立出版机制而言，是一个直接且具有代表性的案例。",
+      "editorial_signal": "800页视觉日记摄影书重构战时图像档案与出版范式。",
+      "theme_tags": [
+        "Kraszna-Krausz",
+        "V&A Museum",
+        "摄影书",
+        "视觉文化",
+        "档案研究",
+        "萨沙·库尔马兹"
+      ],
+      "source_name": "Kraszna-Krausz Foundation",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFszemgU55dAbBRFLJhZLPK0zXqDY8mNIfqG_2zUmaEHb-XCz7VpkApxhmOUC8V6AXQLOs4avqxdrs2Tn7Sfn_KB3gB0tKmsJ2jMjNwp_gnR4mgufEV3uJIvCPbum6WAndGm7-i90OB7n45ILs14SRiVVeiWL5j1KQr2PV8",
+      "publication_date": "2026-11-25",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "China / East Asia Signal",
+      "continuity": "Follow-up",
+      "title_zh": "東京都写真美術館开幕冈田敦个展《幻马：百合居岛 1950–2026》：记录半野生马群与孤岛劳动史",
+      "title_en": "Tokyo Photographic Art Museum Opens Okada Atsushi Solo Exhibition 'Phantom Horses: Yururi Island 1950–2026'",
+      "summary_zh": "東京都写真美術館于 2026 年 12 月 1 日开幕木村伊兵卫奖得主冈田敦的个展《幻马：百合居岛 1950–2026》，展出 80 件摄影作品。该项目追踪了北海道根室沿海无人岛百合居岛上半野生海藻采摘马匹的变迁。自 1950 年代渔民放养马匹承担运输劳动起，至 2026 年 4 月岛上仅存最后两匹雌马。展览首次公开了最后两匹马的影像，构建了一份结合地方劳动史、生物痕迹与生态消失过程的纪实影像档案。",
+      "summary_en": "Tokyo Photographic Art Museum presents Atsushi Okada's exhibition documenting the 76-year history and final remaining semi-wild working horses on Yururi Island, Hokkaido.",
+      "why_muki_cares": "展览将纪实摄影扩展为偏远离岛劳动史与生态消失的微观档案。这对研究东亚视觉人类学、动物与劳动介质、以及摄影的长期追踪方法有极高价值。",
+      "editorial_signal": "以摄影记录孤岛半野生马群与离岛劳动历史的终结。",
+      "theme_tags": [
+        "東京都写真美術館",
+        "冈田敦",
+        "东亚视觉文化",
+        "纪实摄影",
+        "劳动档案",
+        "生态研究"
+      ],
+      "source_name": "Tokyo Photographic Art Museum",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjrWzAsQJCWKEj7F3CDnQbF4dP9VAvbu0Oiu6KrIzLL5yJbqsddPvH0a2Zd1hVSaYJdQ8nvPeteMMR3IDvQjb-lSgvQP9v75u2tqZOVhT77WnSTTC6pkXtiDKtRCIcGYxk7H0=",
+      "publication_date": "2026-12-01",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "AI Research / Creative Tech Signal",
+      "continuity": "New",
+      "title_zh": "复旦大学团队提出 AVCodeEdit 评估框架：以代码驱动与闭环验证优化音视频编辑 Agent",
+      "title_en": "Fudan University Team Introduces AVCodeEdit: Benchmarking Code-Driven Audio-Video Editing Agents",
+      "summary_zh": "来自复旦大学与中山大学的研究团队发布了 AVCodeEdit 论文，针对代码驱动的大语言模型音视频编辑 Agent 建立了全新基准与执行框架。不同于黑盒端到端视频生成模型，该框架要求 Agent 编写 Python 及 ffmpeg 代码来精准解析源视频与音频轨道、定位时间轴剪辑点并执行渲染，同时闭环验证声画对齐效果，避免非目标区域发生异化。实验证明，该机制显著提升了多模态剪辑的准确性与可控制性。",
+      "summary_en": "Researchers from Fudan and Sun Yat-sen Universities introduced AVCodeEdit, a benchmark framework for evaluating code-driven agents performing precise audio-video editing via Python and ffmpeg scripts.",
+      "why_muki_cares": "该研究推动了从纯生成模型向可编程、可审计的音视频剪辑工作流转变。为创意技术开发者与多模态 Agent 工作流搭建提供了具体的研究参照与工具思路。",
+      "editorial_signal": "可编程代码驱动与闭环验证提升多模态音视频 Agent 剪辑精度。",
+      "theme_tags": [
+        "arXiv",
+        "复旦大学",
+        "AI Agent",
+        "视频剪辑",
+        "代码生成",
+        "创意技术",
+        "工作流优化"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWldXSTdkKNQ5mGDPVKLEsphz-050Ilq4HTudtVYnHvzN8o7e9LgDyrFK6WBPrayMGF3XXrlYz3OecWwwlhFS1qZxlGXgGBfdOfn9L1snWQtZja2fQLn0=",
+      "publication_date": "2026-12-01",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Archive / Long Read / Opportunity",
+      "continuity": "New",
+      "title_zh": "Asymmetry 艺术基金会联合 SculptureCenter 启动 2027 策展研究员招募：为期两年的华语与亚洲当代艺术驻留",
+      "title_en": "Asymmetry Art Foundation & SculptureCenter Call for 2027 Asymmetry Curatorial Fellowship",
+      "summary_zh": "Asymmetry 艺术基金会与纽约 SculptureCenter 联合启动 2027 年策展研究员（Asymmetry Curatorial Fellowship）公开招募。该项目为全额资助的两年制驻留（2027 年 8 月至 2029 年 8 月），面向专注于华语及亚洲当代艺术研究的早期至中级策展人。研究员将深入 SculptureCenter 的策展团队，全程参与展览研究、委任创作、档案开发及公共项目筹划。申请截止日期为 2026 年 12 月 6 日。",
+      "summary_en": "Asymmetry Art Foundation and SculptureCenter open applications for a fully funded two-year curatorial fellowship in New York for early-to-mid career curators of Sinophone and Asian art.",
+      "why_muki_cares": "这是一个高质量的机构策展资助机会，直接支持华语与亚洲艺术的长期档案开掘与展览实践。研究员驻留机制对跨国策展网络的建立具有重要作用。",
+      "editorial_signal": "纽约 SculptureCenter 与 Asymmetry 联合资助两年期华语艺术策展研究。",
+      "theme_tags": [
+        "Asymmetry Art Foundation",
+        "SculptureCenter",
+        "华语艺术",
+        "策展研究",
+        "公开招募",
+        "艺术资助"
+      ],
+      "source_name": "Asymmetry Art Foundation",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXZG-HjAH-cO73WUznDWx8u1lpgOSYLImBP5axGsDMoe2G5brI7LxOceLejzQ-XKQMkRVB0bbGsMGRYZrSY0Yf-LjL-Xq-2wXJaFg0I9SpgfrJSRBfKT-VX9mq5Ki7-OSYmB3OHPjEK8AZatMOiTZ2ckHjfY67B6ClCjX3Nd6252lHaUqASfYcpciHBpbiPdJ68mcLJ_joSyY7Dv3yyFJ3kVe2eLr_",
+      "publication_date": null,
+      "image_url": null,
+      "image_caption": null
+    }
+  ],
+  "editors_pick": {
+    "type": "Exhibition Signal",
+    "title": "纳什雕塑中心举办《开放形式：女性艺术家与极简主义》：以可调节构件重构极简主义空间政治",
+    "why_muki_may_care": "展览通过朱迪·芝加哥等人的早期作品，展示了女性艺术家如何以可变几何与参与性结构解构极简主义的刻板网格，为女性主义空间实践与雕塑史研究提供了坚实参照。",
+    "link": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFZ8at7t-UD6NlNxocWcJ516y7D1iKGROYC2GDfLAbZD07C7iId9_Xtz0aA-08hUqF-XXiwYRArYDIgP8E8_lRLdabJX-tKGE71nf26zj7LlBS41n6F5ZwBRc108jzjPaScUXLVHXrI57Ka4MiS71vHlIti137GvVVNfLLNA=="
+  },
+  "empty_sections": [],
+  "excluded_topics": [
+    "Fusion Art 2026 Women Artist Competition（缺乏机构深度的商业收费征稿）",
+    "Lucie Foundation 2026 Photo Book Prize（已有 V&A 研讨会及特定战时档案出版故事）",
+    "Getxophoto 2027 Open Call（申请截止日期已过）"
+  ],
+  "covered_entities": [
+    "Nasher Sculpture Center",
+    "Kraszna-Krausz Foundation",
+    "V&A Museum",
+    "Tokyo Photographic Art Museum",
+    "Fudan University",
+    "Asymmetry Art Foundation",
+    "SculptureCenter"
+  ],
+  "repetition_notes": "本期收录的 5 项信号中，有 4 项为全新信号（New），1 项为机构跟进信号（Follow-up）。東京都写真美術館为 Follow-up 信号（近期在 11 月 21 日刊发过惠比寿映像祭预告，本期为 12 月 1 日开幕的冈田敦个展）。"
+}

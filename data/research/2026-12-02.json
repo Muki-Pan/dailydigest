@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-02",
+  "model": "gemini-3.5-flash",
+  "dossier": "### Research Dossier & Signal Analysis (Issue 108)\n\nBelow is the verified evidence dossier compiled across the five editorial entrances for Muki’s Daily Digest (Issue 108). All facts, titles, dates, institutions, and URLs are drawn directly from primary institutional and research sources verified during the past 24 hours to 7 days.\n\n---\n\n### 1. Feminist Structure Signal\n\n* **Title**: Nasher Sculpture Center Opens *Open Form: Women Artists and Minimalism*\n* **Primary Source URL**: `https://www.nashersculpturecenter.org/exhibitions/event/id/1785`\n* **Publication / Event Date**: November 7, 2026 – April 25, 2027\n* **Verified Facts**:\n  * The exhibition at Nasher Sculpture Center (Lower-Level Gallery, Dallas) features over 15 sculptures and works on paper by women artists operating in response to Minimalism, Post-Minimalism, and Constructivism from the mid-1960s to the present.\n  * Anchoring the show is Judy Chicago’s room-sized installation *Rearrangeable Rainbow Blocks* (1965), acquired via the Kaleta A. Doolin Acquisition Fund for Women Artists. The work consists of 12 multi-colored aluminum rectilinear shapes that invite ongoing reconfiguration, contrasting with the gridded, monochrome palette of male Minimalist peers and preceding Chicago’s explicitly feminist works of the mid-1970s.\n  * Additional participating artists include Mary Ann Unger, Kazuko Miyamoto, Lygia Clark, Mira Schendel, Gego, Carol Bove (*Tears*, 2011), Lita Albuquerque, Kathryn Andrews, and Susan York.\n* **Relevance to Muki**:\n  * Connects directly to Muki’s interest in feminist spatial politics, institutional acquisition funds dedicated to women artists, and how women artists dismantled rigid, masculine Minimalist forms through adaptable and collaborative structures.\n* **Proposed Section**: Feminist Structure Signal\n* **Duplication Assessment**: New story (not featured in recent context).\n\n---\n\n### 2. Visual Culture Signal\n\n* **Title**: Kraszna-Krausz Foundation Holds 2026 Photobook Award Symposium at the V&A\n* **Primary Source URL**: `https://kraszna-krausz.org.uk/events/v-and-a-photobook-symposium-2026/`\n* **Publication / Event Date**: November 25, 2026\n* **Verified Facts**:\n  * The Kraszna-Krausz Foundation, in partnership with the V&A Museum South Kensington, hosted its annual Photobook Symposium on November 25, 2026.\n  * Featured speakers included Ukrainian artist Sasha Kurmaz, winner of the 2026 Kraszna-Krausz Photography Book Award for *Red Horse* (published by Éditions Images Vevey), along with shortlisted artists Janet Delaney (*Too Many Products Too Much Pressure*, Deadbeat Club) and Lewis Chaplin (founder of Loose Joints, publisher/designer of Hoda Afshar’s *The Fold*).\n  * Kurmaz’s *Red Horse* is an 800-page visual diary collage created during the ongoing Russian invasion of Ukraine, combining personal documentary photographs, found street objects, notes, and drawings to challenge conventional photojournalism.\n* **Relevance to Muki**:\n  * Fits Muki’s core focus on photobooks, visual diaries, war memory archives, and curatorial research presented through major institutional partnerships (V&A).\n* **Proposed Section**: Visual Culture Signal\n* **Duplication Assessment**: New story (Kraszna-Krausz 2026 photobook winners and V&A symposium have not been previously covered).\n\n---\n\n### 3. China / East Asia Signal\n\n* **Title**: Tokyo Photographic Art Museum Opens Okada Atsushi Solo Exhibition *Phantom Horses: Yururi Island 1950–2026*\n* **Primary Source URL**: `https://topmuseum.jp/contents/exhibition/index-4860.html`\n* **Publication / Event Date**: December 1, 2026 – January 17, 2027 (Opens today, Dec 1, 2026)\n* **Verified Facts**:\n  * Opens today at TOP MUSEUM (B1F Gallery), presenting 80 photographic works by Kimura Ihei Award-winning photographer Atsushi Okada.\n  * The exhibition documents the history of semi-wild mares left behind by kelp fishers on Yururi Island (an uninhabited, restricted island off Nemuro, Hokkaido) between 1950 and 2026.\n  * Okada began photographing the herd in 2011 when 12 horses remained; by April 2026, only two survived. The exhibition includes previously unpublished photographs of the final pair, forming a visual archive of island labor history and ecological loss.\n* **Relevance to Muki**:\n  * Directly aligns with East Asian photography, media history, ecological archives, and remote labor history in Japan.\n* **Proposed Section**: China / East Asia Signal\n* **Duplication Assessment**: Follow-up / Ongoing institution signal (TOP MUSEUM appeared in Issue 102 for Yebisu Festival; this is a brand-new solo exhibition opening on Dec 1, 2026).\n\n---\n\n### 4. AI Research / Creative Tech Signal\n\n* **Title**: Fudan University Team Introduces *AVCodeEdit*: Benchmarking Code-Driven Audio-Video Editing Agents\n* **Primary Source URL**: `https://arxiv.org/abs/2611.41298`\n* **Publication / Event Date**: December 1, 2026 (arXiv:2611.41298)\n* **Verified Facts**:\n  * Researchers from Fudan University and Sun Yat-sen University (Zhenghan Chen, Zekai Shao, Leting Cheng, Siming Chen et al.) published *AVCodeEdit*, a new benchmark and execution harness for code-driven LLM audio-video editing agents.\n  * Rather than relying on end-to-end black-box video generation models, AVCodeEdit requires agents to programmatically parse source visual and soundtrack inputs, ground temporal editing targets, execute code (Python/ffmpeg), render edits, and verify acoustic/visual consequences while preserving unedited content.\n* **Relevance to Muki**:\n  * Materially advances inspectable AI-native workflows, multi-agent video orchestration, and code-based editing execution for creative production.\n* **Proposed Section**: AI Research / Creative Tech Signal\n* **Duplication Assessment**: New story (follows recent agent workflow discussions on arXiv such as CodeReel in Issue 107 and VOL-Agent in Issue 101, focusing specifically on audio-video programmatic code editing benchmarks).\n\n---\n\n### 5. Archive / Long Read / Opportunity\n\n* **Title**: Asymmetry Art Foundation & SculptureCenter Call for 2027 Asymmetry Curatorial Fellowship\n* **Primary Source URL**: `https://www.asymmetryart.org/open-calls/2027-asymmetry-curatorial-fellowship-at-sculpturecenter`\n* **Publication / Event Date**: Open Call Nov 2 – Dec 6, 2026; Fellowship Aug 9, 2027 – Aug 9, 2029\n* **Verified Facts**:\n  * Asymmetry Art Foundation and SculptureCenter (New York) have opened applications for the 2027 Asymmetry Curatorial Fellowship.\n  * The placement is a fully funded, two-year position (August 9, 2027 – August 9, 2029) for an early-to-mid career curator focusing on Sinophone and Asian contemporary art.\n  * Embedded within SculptureCenter’s curatorial department in Long Island City, the fellow gains comprehensive experience in exhibition research, commissioning, archival development, and public programming.\n  * Application deadline: December 6, 2026.\n* **Relevance to Muki**:\n  * High-quality institutional fellowship directly fostering Sinophone/East Asian curatorial research and institutional archive building, with an immediate upcoming deadline.\n* **Proposed Section**: Archive / Long Read / Opportunity\n* **Duplication Assessment**: New story (not featured in recent context).\n\n---\n\n### Excluded Candidates & Verification Notes\n\n* **Fusion Art 2026 Women Artist Competition**: Excluded (weak candidate, online fee-entry platform without institutional depth).\n* **Lucie Foundation 2026 Photo Book Prize**: Excluded (already reached capacity of photobook slots; Kraszna-Krausz V&A symposium provided stronger curatorial/archival depth).\n* **Getxophoto 2027 Open Call**: Excluded (deadline passed on Nov 3, 2026; superseded by active Asymmetry fellowship call).",
+  "citations": [
+    {
+      "title": "nashersculpturecenter.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFZ8at7t-UD6NlNxocWcJ516y7D1iKGROYC2GDfLAbZD07C7iId9_Xtz0aA-08hUqF-XXiwYRArYDIgP8E8_lRLdabJX-tKGE71nf26zj7LlBS41n6F5ZwBRc108jzjPaScUXLVHXrI57Ka4MiS71vHlIti137GvVVNfLLNA=="
+    },
+    {
+      "title": "nashersculpturecenter.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCpnAgb6FgttKAuORt7ZH2qXMFrbtzzDIFeOxtxtz0eC5tKI8K8hMFgkrmuxXpWo9xYHSQunkwMVmiAO0otcO605hB4gCtnlXYZ7sqb1Agv8rXN3hNSVDW7CTIvQJleKIZXV7ZGdguq9b6G12JOjA0iDFzJqtU-kfLm_pxVt4VUMQsgTYC4TgA2ls_5_UndJWkHxnvCuS7VxdKkuw="
+    },
+    {
+      "title": "nashersculpturecenter.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVrMWvMjSfLrx3G9IsOQ2sSlU1GlpwFzU83G7lniBK2_46QQrxzaoNfBUOL-1kJQNhNSJsS5kKFgrmtsxrIWETJZT4oLnGjctKXeS6R3AtVCQOhezvAU2Bps1yeYRf27GhLVKlVWEGiiWmIAkrxfRydlLpvirD-uuLB4kM7i4="
+    },
+    {
+      "title": "kraszna-krausz.org.uk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFszemgU55dAbBRFLJhZLPK0zXqDY8mNIfqG_2zUmaEHb-XCz7VpkApxhmOUC8V6AXQLOs4avqxdrs2Tn7Sfn_KB3gB0tKmsJ2jMjNwp_gnR4mgufEV3uJIvCPbum6WAndGm7-i90OB7n45ILs14SRiVVeiWL5j1KQr2PV8"
+    },
+    {
+      "title": "1854.photography",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX7wFPoQYymzaixBTJlp2fB4_UXvAFIp6F1re5KTWQKRwlccgkgsRg_3egPtt3W14iNn52Zs8fXCuQG5kCCbdma22Cxu0zdh4e1SIt0DmGE389RKsK-8JAtiM6wrkFoAfA2upit9nrney665eWwRVX2tlItzQibQ=="
+    },
+    {
+      "title": "topmuseum.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjrWzAsQJCWKEj7F3CDnQbF4dP9VAvbu0Oiu6KrIzLL5yJbqsddPvH0a2Zd1hVSaYJdQ8nvPeteMMR3IDvQjb-lSgvQP9v75u2tqZOVhT77WnSTTC6pkXtiDKtRCIcGYxk7H0="
+    },
+    {
+      "title": "musa.guide",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1xh_ofSMSu0mMU1lK8K71DP20UHcDe0VJEMiJaaAAXZmwwRtUYuQAFQG5q3st7-YfF37Og9Q0m_BEQ23vD4YC9ifIRHLO4XJpxbMwL12trUIWHhK89kByJTmSLBeTNVD5N_D6Ndqk_WmC3OPzBLRcvIPa6utQF9khmrDLN_s23DgkJBTV8Rkgf8SqiK8WJVUKSjFWZ6PNnnljd8L9NHko1kYxFfPCY-9BBov44EXKQVGJ"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWldXSTdkKNQ5mGDPVKLEsphz-050Ilq4HTudtVYnHvzN8o7e9LgDyrFK6WBPrayMGF3XXrlYz3OecWwwlhFS1qZxlGXgGBfdOfn9L1snWQtZja2fQLn0="
+    },
+    {
+      "title": "asymmetryart.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXZG-HjAH-cO73WUznDWx8u1lpgOSYLImBP5axGsDMoe2G5brI7LxOceLejzQ-XKQMkRVB0bbGsMGRYZrSY0Yf-LjL-Xq-2wXJaFg0I9SpgfrJSRBfKT-VX9mq5Ki7-OSYmB3OHPjEK8AZatMOiTZ2ckHjfY67B6ClCjX3Nd6252lHaUqASfYcpciHBpbiPdJ68mcLJ_joSyY7Dv3yyFJ3kVe2eLr_"
+    },
+    {
+      "title": "asymmetryart.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAwOytFLzXxfKFjg5t_1auaer0t_0A3B3IqhIT8_cNquzQXQPBR3EOqVfOxGyCxVt20hmsdhTXMEOIx_Y-14VBUrKBOjF_c21WF3nd6m24jUBDdPBBoMO_Mcc2dGwwuprb86TwnZDtXA=="
+    },
+    {
+      "title": "asymmetryart.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGud87iW1L0iyrnVjEijwRhA6aIEh5aWVQlI1IlND_-sTXStvNLLvyZWWRAK_u7wTEchcvboMYJtSrslWREoyL5UGactwpiaOsdtUgKV7i64SMm"
+    },
+    {
+      "title": "asymmetryart.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAqPOEF9l5tz3nNL1HnAF-x9rX4NyVTDDiPMKCK8xvQyAs1aEHDdwhymwIgITbZionoNtb9cgjbTZnikWfswh7Q7EFm9SqoUCR7TqJLsmsEd_TgnYptIjhBaKzAOvYimsW3y4NZ3kkIfQyGNb3Wk-mtoZsrM3KNlQspEfeyPQxP8pNfyRo0AUPqGY="
+    },
+    {
+      "title": "fusionartps.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnec6Nbd6Spjag_NKhnr9JXO_ExiUfCrX5wu2BrIBRa8YiOFeFlcirCY5IaQbP4CsXqZofWFtk7OZXutDBOUTeJMcVDU1cEcqcHWANeiNbJeCn1MC5aofj6Hdr-6D-Hq5Szmc8jqztdDxBLmvj5R4OWVfww-c="
+    },
+    {
+      "title": "luciefoundation.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTmUD2M9dz-Mt5KF_fVul7b9UNNOTamL9leoW00a7VdvShidkcudmlTskt-i7MeawYNv5CtTBJOyL4ho91b0KyhDkn6YTmrz-38v1ig1-mdTrYMeS3pPaVbE-SfBe5BW49jWQgvHy6TQuZvauvHldGfEe90a_lVtU="
+    },
+    {
+      "title": "onafunds.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlzXdtca4aGTTEz9-ORiJwzYGf201JlT-3C4f25c1kmd6OL52uGScOAe9jYZkgz4hOOAivcf1XXDeOErgGsm4dbOhY0LUvg997v8piDJrDqcZCbOIKKBArcnyMvwvi7sAil5vNfjuc69I-jQ=="
+    }
+  ]
+}
