@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-03",
+  "issue_number": 109,
+  "search_window": "7d",
+  "reading_time": "约 6 分钟",
+  "topics": [
+    "拉美女性艺术",
+    "反向档案",
+    "东亚当代艺术",
+    "AI 视频编辑 Agent",
+    "艺术出版资助"
+  ],
+  "why_today": "今天的信号聚焦于物质档案、身体叙事与技术验证机制的交叉点。波恩联邦艺术馆与 Autograph 机构分别从拉美现代主义与全球离散角度重构了女性与移民的身体档案；M+ 博物馆通过林天苗与王功新的三十年回顾，展现了东亚当代艺术中触感质料与视频媒介的对话；在技术端，VideoBanana 框架为对话式 AI 视频编辑提供了可回溯的检查点机制；而萨斯喀彻温大学的资助项目则将艺术出版遗产转化为当代的结构研究支持。",
+  "intro": "本期 Daily Digest 为 Muki 梳理了过去 7 天内重要的文化信号与研究动态。我们筛选了涵盖跨国女性主义艺术史、摄影反向档案、中国当代视听装置、可控 AI 视频编辑 Agent 以及艺术出版研究资助的 5 个关键项目，重点关注档案实践与工作流优化。",
+  "opening_signal": "从纺织物的触感雕塑到算法检查点树，档案与创作总是依赖于可被追踪与回溯的痕迹。",
+  "closing_signal": "无论是对抗政治高压的创作记忆，还是复杂生成式工作流中的版本控制，建立稳定可查的结构始终是抵抗退化与遗忘的核心。",
+  "stories": [
+    {
+      "section": "Feminist Structure Signal",
+      "continuity": "New",
+      "title_zh": "波恩联邦艺术馆呈现拉美女性艺术家百年大展《VANGUARDISTAS》：汇集 75 位艺术家的政治抵抗与现代性探索",
+      "title_en": "Bundeskunsthalle Announces 'VANGUARDISTAS': A Century of Latin American Women Artists",
+      "summary_zh": "德国波恩联邦艺术馆联合巴塞尔艺术博物馆等多家机构，宣布将于 2026 年 12 月 4 日推出拉美女性艺术家百年巡展《VANGUARDISTAS》。展览汇集了从阿根廷到墨西哥的 75 位女性艺术家作品，涵盖塔西拉·多·阿马拉尔、利吉娅·克拉克、塞西莉亚·维库尼亚、安娜·门迪耶塔等代表人物。展项跨越早期现代主义、几何抽象、1960 至 1980 年代独裁政权时期的政治波普与观念艺术，以及当代的解殖与生态实践。",
+      "summary_en": "The Bundeskunsthalle, in collaboration with Kunstmuseum Basel and other partner institutions, announces 'VANGUARDISTAS', a major survey showcasing a century of work by 75 Latin American women artists. The exhibition traces artistic resistance, geometric abstraction, political pop, and contemporary decolonial practices across the region.",
+      "why_muki_cares": "展览系统梳理了跨越一个世纪的拉丁美洲女性艺术实践，为研究极端政治语境下女性艺术家的身体政治、制度批判与跨国流散提供了完整的档案图景。",
+      "editorial_signal": "波恩联邦艺术馆联合欧洲多家机构启动拉美女性艺术家百年巡展，呈现 75 位艺术家的政治抵抗与现代性探索。",
+      "theme_tags": [
+        "Bundeskunsthalle",
+        "拉美女性艺术",
+        "女性主义艺术",
+        "身体政治",
+        "解殖实践",
+        "档案研究"
+      ],
+      "source_name": "e-flux Announcements",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXNF-1sJI-Yj9uTtnfbyuoB1WZ_nANiLvgJrZGsQdf-ACBhZmK4Snyo7N87zTeJbDsyiIVU4Pa7yGEgibfTWz2XKKtNgEvYJ7n34ILTOuJ_H4iqzVx86UWDM31ic0n1mSgGf-7d5Sd5XXMQi00SC9B9MZHfg6Y9H0BJd72j36iZmuEXUXeJ_akd72kvOzwEag8qesYasDFt8o=",
+      "publication_date": "2026-12-02",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Visual Culture Signal",
+      "continuity": "New",
+      "title_zh": "Autograph 公布 2027 展览计划：以摄影与移动影像重审档案、离散历史与身体自主权",
+      "title_en": "Autograph Announces 2027 Exhibition Programme: Examining Archives, Migration, and Bodily Autonomy",
+      "summary_zh": "伦敦摄影与影像艺术机构 Autograph 公布 2027 年度展览计划。本季展览由艺术总监马克·希利与资深策展人宾蒂·沃拉共同策划，聚焦摄影与移动影像如何介入全球人口流动、国家身份及历史责任等议题。参展艺术家包括劳拉·阿吉拉尔、班德勒·“泰克斯”·阿杰图莫比、塔拉·克拉杰纳克等。展览重点探索反向档案、继承记忆、自我表征以及身体自主权。",
+      "summary_en": "Autograph in London has unveiled its 2027 exhibition season, featuring photo and moving-image works by artists including Laura Aguilar and Tarrah Krajnak. The programme focuses on migration, inherited identity, counter-archives, and bodily autonomy.",
+      "why_muki_cares": "Autograph 作为反向档案与身份摄影研究的关键机构，其新一季计划展示了如何利用个人视觉档案研究移民历史与身体叙事，对策展研究与视觉文化探索有直接参考价值。",
+      "editorial_signal": "伦敦 Autograph 机构公布 2027 展览方案，以摄影与移动影像探索反向档案、移民史与身体自主权。",
+      "theme_tags": [
+        "Autograph",
+        "视觉文化",
+        "摄影档案",
+        "反向档案",
+        "移民叙事",
+        "身体自主权"
+      ],
+      "source_name": "e-flux Announcements",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFXze2jpLwmOzg5vdD8O5_0ezb1GzKNZ464T1JRMVGgau-4YfSECBaNuCXyAGPwjTNQ6QtrLXHDxG4DHB2V3_ndSPLICnGDEWho9ar8qz7DJ_cUd3K7IPagTcrh0yCLL5a4W_PxO3jt5EJmWXinE-vkAlFBxc0dHGkORDt5l8B4qARqy0n14uC-2S6aXufnjEZPJFWagWz9Qrv",
+      "publication_date": "2026-12-02",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "China / East Asia Signal",
+      "continuity": "New",
+      "title_zh": "M+ 呈现林天苗与王功新双人展《这里？还是那里？》：首度在港展出二人唯一合作装置与三十年创作",
+      "title_en": "M+ Presents 'Lin Tianmiao and Wang Gongxin: Here and There', Featuring Their Only Collaborative Installation",
+      "summary_zh": "香港 M+ 博物馆将于 2026 年 12 月 4 日推出中国当代艺术家林天苗与王功新的双人展《这里？还是那里？》。展览将首次在香港呈现二人至今唯一的合作作品《这里？还是那里？》（2002 年）。该作品结合了林天苗的雕塑服饰与王功新的断裂声景及六通道视频投影。展项同时包含两位艺术家自 1990 年代中期至 2010 年代各自创作的媒体装置与触感雕塑，探讨社会变迁与脆弱性。",
+      "summary_en": "M+ Museum in Hong Kong announces a major duo exhibition featuring Lin Tianmiao and Wang Gongxin, centered around their sole collaborative installation 'Here? or There?' (2002). The show pairs textile sculpture with six-channel video projection alongside their individual works spanning three decades.",
+      "why_muki_cares": "该展汇集了中国先锋录像艺术与女性主义触感质料创作，将纺织、雕塑与多通道视频结合，是观察东亚当代艺术媒介演变与共同创作关系的样本。",
+      "editorial_signal": "香港 M+ 举办林天苗与王功新双人展，首度在港呈现二人唯一合作大型视听装置及三十年创作档案。",
+      "theme_tags": [
+        "M+ 博物馆",
+        "林天苗",
+        "王功新",
+        "中国当代艺术",
+        "录像艺术",
+        "纺织艺术",
+        "东亚视觉文化"
+      ],
+      "source_name": "M+ Museum",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHy2pB17RILoIHB8vmTI83F8b79j8QIokQUeZU-eYI6BntUIQdjkwEeCE5YenrGctXG1U4zpSpWVmpJjRzlJuUIwM8a4f2WuLfZfm0OBVqxKrsPFVyS8Wg4amyHQSTb1HM-Kk6vPmUScX4Rwc3N9Sqy-MnVe1_wiaixF-7DURWcRplKJdwbu1D-VPoeLIqOg0n1Gc=",
+      "publication_date": "2026-12-02",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "AI Research / Creative Tech Signal",
+      "continuity": "New",
+      "title_zh": "研究团队提出 VideoBanana 框架：以树状检查点与验证机制解决多轮对话式视频编辑退化问题",
+      "title_en": "Researchers Introduce VideoBanana: Tree-Based Checkpoint Verification for Multi-Turn Conversational Video Editing",
+      "summary_zh": "来自德克萨斯大学奥斯汀分校与 Adobe Research 等机构的研究团队提出了 VideoBanana 框架。该研究旨在解决传统多轮指令驱动视频编辑中，因逐帧迭代导致的图像质量下降与编辑失真问题。VideoBanana 将多轮编辑建模为在检查点树上追踪目标，通过分解原子意图、利用验证器评分以及在撤销时回溯历史节点，确保编辑准确度。在 ChatVE-Bench 基准测试中，其最终轮次编辑准确率从 50.6% 提升至 85.3%。",
+      "summary_en": "Researchers from UT Austin, Adobe, and partner institutions introduced VideoBanana, a framework that models multi-turn conversational video editing using tree-based checkpoint verification. The approach prevents cumulative visual degradation and boosts editing accuracy in iterative video workflows.",
+      "why_muki_cares": "提出了具备版本控制与历史回溯能力的 AI 视频编辑 Agent 工作流，解决了创意创作中多轮修改带来的画面退化问题，对 AI 原生创作工作流具有极高实用价值。",
+      "editorial_signal": "研究团队提出 VideoBanana 框架，通过检查点树与验证机制优化多轮 AI 视频编辑与工作流回溯。",
+      "theme_tags": [
+        "arXiv",
+        "VideoBanana",
+        "AI Agent",
+        "视频编辑",
+        "工作流优化",
+        "创意技术",
+        "版本控制"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLA46wOJjw8weD7qDNf4bIk27pNPIhzTU4EemeL9UKSPNOXvCN4m_q3mGPe94F8jThCedHtYV6evp5d79JdoZrPIJ8t63jZKFLzeuixxgcSdiZgCe-mjs=",
+      "publication_date": "2026-11-26",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Archive / Long Read / Opportunity",
+      "continuity": "New",
+      "title_zh": "萨斯喀彻温大学启动 2027 年《Structurist》创意研究资助招募：聚焦艺术、媒介与自然的构建机制",
+      "title_en": "University of Saskatchewan Opens Call for 2027 Structurist Creative Research Fellowship",
+      "summary_zh": "加拿大萨斯喀彻温大学开放 2027 年度《Structurist》创意研究资助（The Structurist Creative Research Fellowship）申请。该资助依托于埃利·伯恩斯坦于 1960 年创办的跨学科国际艺术期刊《The Structurist》，该刊历年出版了 52 期，专注于探索艺术、建筑、摄影、媒介与自然中的构建过程。该研究资助面向独立研究者、策展人与艺术家，支持围绕结构主义、生态与跨学科艺术实践展开深度研究，申请截止日期为 2027 年 1 月 12 日。",
+      "summary_en": "The University of Saskatchewan has opened applications for the 2027 Structurist Creative Research Fellowship. Linked to the legacy of the international art journal 'The Structurist', the fellowship funds independent curators and scholars researching structural, ecological, and interdisciplinary media art practices.",
+      "why_muki_cares": "资助将艺术出版档案与跨学科结构研究结合，为探讨媒介历史、生态构建与艺术出版实践提供了高质量的研究支持与资金渠道。",
+      "editorial_signal": "萨斯喀彻温大学启动 2027《Structurist》创意研究资助招募，支持媒介历史、生态与结构艺术实践。",
+      "theme_tags": [
+        "萨斯喀彻温大学",
+        "The Structurist",
+        "艺术资助",
+        "公开招募",
+        "媒介历史",
+        "档案研究",
+        "结构主义"
+      ],
+      "source_name": "e-flux Announcements",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdqoX8KrSfdYzAFtvVBQ26giIbjzDuP58e40FrfRkp45r0mzV9qYKtM3nrv-ZqDyYNx1EDAAN_ZimdssMf2i-92awBQt05lkKsAcnXYdE6__piFjiEKSZjUW_uJtxj0g_x9e4AlJIGdLSBs-pACoNHlg0oHuUuleC5oZZxTA==",
+      "publication_date": "2026-11-24",
+      "image_url": null,
+      "image_caption": null
+    }
+  ],
+  "editors_pick": {
+    "type": "Feminist Structure Signal",
+    "title": "波恩联邦艺术馆呈现拉美女性艺术家百年大展《VANGUARDISTAS》：汇集 75 位艺术家的政治抵抗与现代性探索",
+    "why_muki_may_care": "该展览系统收录了跨越一个世纪的拉丁美洲女性艺术实践，展现了极端政治环境下的身体抵抗与媒介探索，是观察跨国女性主义艺术史与机构策展的重要案卷。",
+    "link": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXNF-1sJI-Yj9uTtnfbyuoB1WZ_nANiLvgJrZGsQdf-ACBhZmK4Snyo7N87zTeJbDsyiIVU4Pa7yGEgibfTWz2XKKtNgEvYJ7n34ILTOuJ_H4iqzVx86UWDM31ic0n1mSgGf-7d5Sd5XXMQi00SC9B9MZHfg6Y9H0BJd72j36iZmuEXUXeJ_akd72kvOzwEag8qesYasDFt8o="
+  },
+  "empty_sections": [],
+  "excluded_topics": [
+    "Asymmetry Curatorial Fellowship (已于第 108 期收录，予以排除)",
+    "VibeVideoAgent (已于第 105 期收录，本期选用 VideoBanana 替代)"
+  ],
+  "covered_entities": [
+    "Bundeskunsthalle",
+    "Autograph",
+    "M+ Museum",
+    "UT Austin",
+    "Adobe Research",
+    "University of Saskatchewan"
+  ],
+  "repetition_notes": "本期收录的 5 项信号均为首次录入的全新信号（New）。研究搜索范围扩展至过去 7 天以确保覆盖跨学科档案与 AI 工作流的权威文献。"
+}

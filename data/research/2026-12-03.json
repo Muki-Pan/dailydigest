@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-03",
+  "model": "gemini-3.5-flash",
+  "dossier": "# Evidence Dossier: Daily Digest for Muki (Issue 109 / 2026-12-03)\n\nSearch Window Used: Expanded to past 7 days (2026-11-24 to 2026-12-03) to ensure full primary source coverage and verification across all 5 editorial sections.\n\n---\n\n### Candidate 1: Feminist Structure Signal\n\n* **Title (CN)**: 波恩联邦艺术馆呈现拉美女性艺术家百年大展《VANGUARDISTAS》：汇集 75 位艺术家的政治抵抗与现代性探索\n* **Title (EN)**: Bundeskunsthalle Announces 'VANGUARDISTAS': A Century of Latin American Women Artists\n* **Proposed Section**: Feminist Structure Signal\n* **Source URL**: `https://www.e-flux.com/announcements/1608670/vanguardistas-100-years-of-latin-american-women-artists/`\n* **Publication Date**: 2026-12-02\n* **Verified Facts**:\n  * Institution & Collaborators: Bundeskunsthalle (Bonn, Germany) in collaboration with Kunstmuseum Basel, EMMA – Espoo Museum of Modern Art, and Bozar – Centre for Fine Arts, Brussels.\n  * Exhibition Dates: December 4, 2026 – March 29, 2027.\n  * Scope & Artists: First major survey of its kind in Europe, featuring works by 75 Latin American women artists spanning over a century (from Argentina to Mexico). Featured artists include Tarsila do Amaral, Lygia Clark, Cecilia Vicuña, Belkis Ayón, Tania Bruguera, Leonora Carrington, Beatriz González, Ana Mendieta, Marta Minujín, Liliana Porter, Mira Schendel, and Carmen Herrera.\n  * Themes: Traces artistic development from early modernism, abstraction, and kinetic art to 1960s–1980s political Pop, conceptual, and media art during times of dictatorship and resistance, extending to contemporary decolonial, ecological, and gender identity practices.\n* **Relevance to Muki**: Directly maps onto Muki’s core research into feminist structures, women’s labor, political resistance, and body/media history across transnational networks.\n* **Duplication Assessment**: New signal. No overlap with past 7 issues (Issue 102–108).\n\n---\n\n### Candidate 2: Visual Culture Signal\n\n* **Title (CN)**: Autograph 公布 2027 展览计划：以摄影与移动影像重审档案、离散历史与身体自主权\n* **Title (EN)**: Autograph Announces 2027 Exhibition Programme: Examining Archives, Migration, and Bodily Autonomy\n* **Proposed Section**: Visual Culture Signal\n* **Source URL**: `https://www.e-flux.com/announcements/1608666/exhibitions-programme-2027/`\n* **Publication Date**: 2026-12-02\n* **Verified Facts**:\n  * Institution: Autograph (London, UK).\n  * Program Focus: The 2027 exhibition season responds to global debates surrounding migration, national identity, historical responsibility, and belonging through photography, film, and experimental image-making.\n  * Featured Artists: Laura Aguilar, Bandele 'Tex' Ajetunmobi, Akosua Viktoria Adu-Sanyah, Sandra Brewster, Charan Singh, Tarrah Krajnak, Koyoltzintli, and Nina Mangalanayagam.\n  * Institutional Framework: Curated under Director Mark Sealy and Senior Curator Bindi Vora, emphasizing counter-archives, inherited identity, self-representation, and bodily autonomy.\n* **Relevance to Muki**: Autograph is a central institution for counter-archival photography and visual culture studies. Its upcoming season provides concrete leads on photography books, exhibitions, and curatorial methods regarding identity and archive power.\n* **Duplication Assessment**: New signal. No overlap with past 7 issues.\n\n---\n\n### Candidate 3: China / East Asia Signal\n\n* **Title (CN)**: M+ 呈现林天苗与王功新双人展《这里？还是那里？》：首度在港展出二人唯一合作装置与三十年创作\n* **Title (EN)**: M+ Presents 'Lin Tianmiao and Wang Gongxin: Here and There', Featuring Their Only Collaborative Installation\n* **Proposed Section**: China / East Asia Signal\n* **Source URL**: `https://www.mplus.org.hk/en/press-releases/m-presents-lin-tianmiao-and-wang-gongxin-here-and-there-a-powerful-exhibition-reflecting-on-the-tensions-of-an-unstable-world-opening-in-december-2026/`\n* **Publication Date**: 2026-12-02\n* **Verified Facts**:\n  * Institution & Venue: M+ Museum, Hong Kong (Pao-Watari Exhibition Series, Cissy Pui-Lai Pao and Shinichiro Watari Galleries).\n  * Exhibition Dates: December 04, 2026 – May 09, 2027.\n  * Key Exhibit: First Hong Kong presentation of *Here? or There?* (2002)—the only collaborative work to date by Chinese contemporary artists Lin Tianmiao and Wang Gongxin. The work combines Lin’s sculptural dresses with Wang’s disjunctive soundscape and six-channel video projection.\n  * Exhibition Context: Displayed alongside individual media installations and tactile sculptures made by both artists between the mid-1990s and the 2010s, reflecting on social transformation, vulnerability, and resilience.\n* **Relevance to Muki**: Brings together pioneer Chinese contemporary video art, feminist textile/tactile material practice (Lin Tianmiao), and media history in East Asia.\n* **Duplication Assessment**: New signal. No overlap with past 7 issues.\n\n---\n\n### Candidate 4: AI Research / Creative Tech Signal\n\n* **Title (CN)**: 研究团队提出 VideoBanana 框架：以树状检查点与验证机制解决多轮对话式视频编辑退化问题\n* **Title (EN)**: Researchers Introduce VideoBanana: Tree-Based Checkpoint Verification for Multi-Turn Conversational Video Editing\n* **Proposed Section**: AI Research / Creative Tech Signal\n* **Source URL**: `https://arxiv.org/abs/2611.35928` (Project Page: `https://jiayizhanga.github.io/VideoBanana/`)\n* **Publication Date**: 2026-11-26\n* **Verified Facts**:\n  * Authors & Affiliations: Jiayi Zhang, Xiangbo Gao, Vardhan Dongre, Franck Dernoncourt, Ryan A. Rossi, Zhengzhong Tu (UT Austin, Texas A&M, UIUC, Adobe Research).\n  * Core Problem: Existing instruction-guided video editing models degrade in visual quality and edit accuracy over multi-turn conversational sessions when applied iteratively frame-by-frame, failing to handle complex undo/redo/revision actions.\n  * Technical Innovation: Introduces **VideoBanana**, an agentic framework that models multi-turn conversational video editing as tracking session goals across a tree of verifier-scored checkpoints. Instead of re-editing degraded outputs, VideoBanana decomposes goals into atomic intents, backtracks to earlier checkpoints for undo operations, and verifies outputs against target states.\n  * Benchmark & Results: Evaluated on the new **ChatVE-Bench** (144 sessions, 907 turns). VideoBanana increased final-turn editing accuracy from 50.6% to 85.3% and content preservation from 60.3% to 76.2% over standard turn-by-turn baselines.\n* **Relevance to Muki**: Solves history tracking, version control, and multi-turn degradation in AI video creation workflows, introducing a structured checkpoint tree mechanism for creative tech pipelines.\n* **Duplication Assessment**: New signal. Excludes previously covered paper *VibeVideoAgent* (Issue 105 / 2026-11-28).\n\n---\n\n### Candidate 5: Archive / Long Read / Opportunity\n\n* **Title (CN)**: 萨斯喀彻温大学启动 2027 年《Structurist》创意研究资助招募：聚焦艺术、媒介与自然的构建机制\n* **Title (EN)**: University of Saskatchewan Opens Call for 2027 Structurist Creative Research Fellowship\n* **Proposed Section**: Archive / Long Read / Opportunity\n* **Source URL**: `https://www.e-flux.com/announcements/1607590/the-structurist-creative-research-fellowship/`\n* **Publication Date**: 2026-11-24\n* **Application Deadline**: 2027-01-12 (5:00 PM CST)\n* **Verified Facts**:\n  * Institution: University of Saskatchewan, Canada.\n  * Background: The fellowship is linked to *The Structurist*, an international art journal founded in 1960 by Eli Bornstein at the University of Saskatchewan that published 52 issues exploring processes of creation across art, architecture, photography, media, and nature.\n  * Grant / Scope: Supports independent creative researchers, curators, and scholars undertaking research into structural, ecological, and interdisciplinary artistic practices.\n* **Relevance to Muki**: High-quality research fellowship directly connecting media history, publishing archives, and structural art practices.\n* **Duplication Assessment**: New signal. Excludes repeated SculptureCenter Curatorial Fellowship (covered in Issue 108 / 2026-12-02).",
+  "citations": [
+    {
+      "title": "e-flux.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXNF-1sJI-Yj9uTtnfbyuoB1WZ_nANiLvgJrZGsQdf-ACBhZmK4Snyo7N87zTeJbDsyiIVU4Pa7yGEgibfTWz2XKKtNgEvYJ7n34ILTOuJ_H4iqzVx86UWDM31ic0n1mSgGf-7d5Sd5XXMQi00SC9B9MZHfg6Y9H0BJd72j36iZmuEXUXeJ_akd72kvOzwEag8qesYasDFt8o="
+    },
+    {
+      "title": "e-flux.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFXze2jpLwmOzg5vdD8O5_0ezb1GzKNZ464T1JRMVGgau-4YfSECBaNuCXyAGPwjTNQ6QtrLXHDxG4DHB2V3_ndSPLICnGDEWho9ar8qz7DJ_cUd3K7IPagTcrh0yCLL5a4W_PxO3jt5EJmWXinE-vkAlFBxc0dHGkORDt5l8B4qARqy0n14uC-2S6aXufnjEZPJFWagWz9Qrv"
+    },
+    {
+      "title": "e-flux.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdqoX8KrSfdYzAFtvVBQ26giIbjzDuP58e40FrfRkp45r0mzV9qYKtM3nrv-ZqDyYNx1EDAAN_ZimdssMf2i-92awBQt05lkKsAcnXYdE6__piFjiEKSZjUW_uJtxj0g_x9e4AlJIGdLSBs-pACoNHlg0oHuUuleC5oZZxTA=="
+    },
+    {
+      "title": "e-flux.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKCeeTsMi1aoMUNEfv15qXldidvxfYFZ1UhYc0tXRhp_TkPFhKd0fri3Jw11UX7zs3foIROtHogRZRfTt7NXG-e1gpl_DBBckh_KH1HB7GIGWHfm7LRcCDpVsqjABuNw4Sdg8Dri-3g3R6rhfOR8mxsUvbbKaJ_-gCMxEY5w=="
+    },
+    {
+      "title": "mplus.org.hk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHy2pB17RILoIHB8vmTI83F8b79j8QIokQUeZU-eYI6BntUIQdjkwEeCE5YenrGctXG1U4zpSpWVmpJjRzlJuUIwM8a4f2WuLfZfm0OBVqxKrsPFVyS8Wg4amyHQSTb1HM-Kk6vPmUScX4Rwc3N9Sqy-MnVe1_wiaixF-7DURWcRplKJdwbu1D-VPoeLIqOg0n1Gc="
+    },
+    {
+      "title": "mplus.org.hk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz8YtcnndXqMnYpMHdxBzRB5ASVo649T7LNQ9fs1mIdL-wl6VwEYLke5w2bIP0jZd-fHz613J1fFm706FVCMF0uoLh9eT92HLBLq0-RJ6e2xtKR8UZVh0aE7kaZdgVb5qDRq0nSE07zVGHvav3EB_a2U0C3HX6pAK6K9ZKh3iUeIwFTRZbnBp9PrBCRf7tjdKGOAOpj-7eFwKvL77VQZTR4AEaBEYvWeTOvCsw_9EZXaUmV9g="
+    },
+    {
+      "title": "mplus.org.hk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEURWLZRmsRjJ-2umhwA66Ah-bH65plUhf17S1gdXwyxImnAiKaZ5VBQ8CnrC_efjJysifytvPpK5Se_77USPwJ4Fz0LZs1WM55roOoaTsg6sTveFAaWRLx-T-pKfdSsOce9VFu4KsTkAwlpwom3DKNDA2lGAgLMjY="
+    },
+    {
+      "title": "papers.cool",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7mX9LPiKcyMHgfTh1Wl9MHCNz7z-Td0karIj1z-6sbn_EaVfL0MoyA1tRQ51Kq3hoWHY5xNzGoUDgtli17WvsGyldvZBlaKfhASP_JFKUvByh-hHzRz2Dkw4="
+    },
+    {
+      "title": "arxivdaily.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbUTyhwt6PD7Wyfpmj-EqLzX4yCLRDe-XihHYlnFxJmjHOybqhPsqnvJicIWS9bllu1gX1j7SruA5MQDVqASCAnFU0y6aGpJNHvk83TV76E7Lj4JQL14-0XEuXniidjDN_QOannGQsZWn7n5qPuOyuM7U3rxud"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLA46wOJjw8weD7qDNf4bIk27pNPIhzTU4EemeL9UKSPNOXvCN4m_q3mGPe94F8jThCedHtYV6evp5d79JdoZrPIJ8t63jZKFLzeuixxgcSdiZgCe-mjs="
+    },
+    {
+      "title": "github.io",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG5LfLyYCpi0n9KuhXQZPY0Gfb8rw2H9W9hqLPu2eQ4q4SyhnoTsbx5CypoEz0guI7HgRBxmlW8ARtI1POl_YFYULoifVMk5yQ5I_AZhR_1aAy5yCB1z7K3nS_dcjA1Os="
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC9XErLWAnp7hbyQOhfe8AF2viBRTRHIe8NMWy-ucuRI3vbkKcR1s0thJaRSHe4w6wZE9H4UhUmJE57G1647r4QO5tztaDzXDjRNulyqIGtZeQhT4yPg=="
+    },
+    {
+      "title": "e-flux.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlpENN4JKzQU8nv1UkaQx1wnf7gMHmdClzoMeuvQPKjQu8bYet8si6cnPYGDiLwDnIGv418kEifYbs0vdbVohDGbeMebbsCs3b71S3CK5yYBWodEwP7qus4LDGoACNxmEjRMxh_uJsyqkPnU1SdThm8ByEkJj6-qQuvZzECUdfgbXVXOoaUq6vElV6xV1x"
+    }
+  ]
+}
