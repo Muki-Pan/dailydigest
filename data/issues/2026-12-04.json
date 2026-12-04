@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-04",
+  "issue_number": 110,
+  "search_window": "7d",
+  "reading_time": "约 7 分钟",
+  "topics": [
+    "女性主义档案",
+    "摄影书",
+    "东亚现代性",
+    "电影蒙太奇",
+    "AI Agent",
+    "视频生成",
+    "档案资助"
+  ],
+  "why_today": "今天的五项信号展示了档案如何超越单纯的记录，成为具体的思维模型与创作接口。从安萨尔蒂瓦的手稿图解到摄影书制作的中途废件，再到电影导演对跨国历史档案的空间化编排，这些实践都指明了档案在物质与技术维度的重新激活。",
+  "intro": "本期简报聚焦档案、视觉媒介与代码架构之间的转换关系。我们关注研究者与艺术家如何将理论概念、工作流程与空间历史转化为可操作的结构，并为后续研究提供切实的案例。",
+  "opening_signal": "档案不是已封存的过去，而是正在运行的工作流。 Archives are not frozen history, but live workflows.",
+  "closing_signal": "当概念被绘制成图表、编辑决策被拆解为草图、历史档案被编排为空间蒙太奇，技术与记忆便在具体的物质媒介中找到了长久停留的位置。",
+  "stories": [
+    {
+      "section": "Feminist Structure Signal",
+      "continuity": "New",
+      "title_zh": "德克萨斯大学奥斯汀分校呈现安萨尔蒂瓦档案展：以手稿与幻灯片重构《边境》40 年的视觉与女性主义思想",
+      "title_en": "UT Austin Presents 'Gloria Anzaldúa's Borderlands / La Frontera: A 40-Year Legacy Exhibition'",
+      "summary_zh": "德克萨斯大学奥斯汀分校内蒂·李·本森拉丁美洲收藏馆推出展览，纪念格洛丽亚·安萨尔蒂瓦出版《边境》40 周年。展品全部来自馆藏安萨尔蒂瓦档案，包含带有大量手写批注的《边境》文稿草稿、早期教学大纲，以及她讲学时使用的彩色马克笔投影片与印第安图符（glifos）。这些视觉材料揭示了她如何通过手绘图表向学生解释“Nepantla”与“杂糅意识”等核心概念。",
+      "summary_en": "The Nettie Lee Benson Latin American Collection at UT Austin presents an exhibition marking 40 years of Gloria Anzaldúa's *Borderlands / La Frontera*. Drawn from her archival papers, the exhibition displays annotated manuscript drafts and hand-drawn overhead transparencies that visually diagrammed her key theoretical concepts.",
+      "why_muki_cares": "展览将女性主义理论与原始档案及视觉知识映射直接连接。它展示了关键理论不仅是文字产物，更是通过手绘图表与教学媒介逐步推演出的视觉逻辑，为研究理论构建的物质过程提供了直接依据。",
+      "editorial_signal": "手稿批注与讲课图表揭示了女性主义理论的视觉推演过程。",
+      "theme_tags": [
+        "安萨尔蒂瓦",
+        "女性主义理论",
+        "档案研究",
+        "手稿档案",
+        "视觉映射",
+        "身体政治"
+      ],
+      "source_name": "UT Austin / Nettie Lee Benson Latin American Collection",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJSbSN_xcRcgVy2ZxpFzHiN_FZ0ra462Ey8ByLXjFfknan0_JnpYf1cTNhP2oa3Wk8upgPeOxEcN92j9H1K7AoHJoi-kwGtFyMv_tGfF3vKyGv2PKYWfQnnTroR0jAqBGeA-6qq4OzIIY4loW-WxvNHyiXnIrJy_RPi6HZQTnEy5aBruSI0IWcR5TIhtzhC_2IUG4_GU8=",
+      "publication_date": "2026-12-01",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Visual Culture Signal",
+      "continuity": "Follow-up",
+      "title_zh": "RPS 举办《Field of Vision》摄影书解构展：呈现铃木萌与石黑美惠子获大奖作品的草图与决策档案",
+      "title_en": "Reminders Photography Stronghold Announces 'Field of Vision': Deconstructing Award-Winning Photobooks by Moe Suzuki and Moeko Ishiguro",
+      "summary_zh": "东京 Reminders Photography Stronghold（RPS）公布了由后藤由美策展的双人过程展《Field of Vision》，展示铃木萌的《Aabuku》与石黑美惠子的《Notation(s)》创作档案。前者调查冲绳 PFAS 化学污染与社区记忆，后者将日常景象转化为 60 个几何符号与折页摄影。展览不光展出已售罄的手工书实体，还公开发展中的手工假样书（dummy）、测试样张、笔记及被弃用的排序方案。",
+      "summary_en": "Tokyo's Reminders Photography Stronghold presents a process exhibition featuring photobooks by Moe Suzuki and Moeko Ishiguro. The show displays early book dummies, test prints, notes, and discarded sequencing choices alongside finished artist editions to expose the editing mechanics.",
+      "why_muki_cares": "该展将焦点从摄影书的最终形态转向具体的编辑与制作过程。解构样书决策与序列取舍的工作流，为摄影书研究与手工书出版提供了难得的实证材料。",
+      "editorial_signal": "公开废样与编辑记录，将摄影书制作重构为可拆解的研究模型。",
+      "theme_tags": [
+        "RPS",
+        "摄影书",
+        "样书研究",
+        "编辑工作流",
+        "视觉文化",
+        "档案解构"
+      ],
+      "source_name": "Reminders Photography Stronghold",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYtOA9sy78kYzY2XdUQ8C2EyKxgfNVyAsPC8TNzPmJHp4JOL2isp5s6FgB1eAD_x-sWfpagLtm9Y2TBWSVs2gAflMk39-6HyyAP0V4rYjPYlbzvFNMCRrKf4XW6ArJvo5QmjSIrrAp",
+      "publication_date": "2026-11-30",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "China / East Asia Signal",
+      "continuity": "New",
+      "title_zh": "东京都现代美术馆呈现《共时的星丛》：以电影视角与 500 件档案重构台日现代艺术交汇",
+      "title_en": "Museum of Contemporary Art Tokyo Presents 'Synchronic Constellation': Reconsidering Taiwan-Japan Modernity Through Cinematic Curation and 500 Archival Documents",
+      "summary_zh": "东京都现代美术馆举办展览《共时的星丛》，由台湾导演黄亚历客座策展，联合金岛隆弘与鸟越永生共同策划。展览汇集约 200 件台湾现代艺术作品、100 件同时代日本作品，以及来自 15 余家公私机构的 500 多件历史档案。策展团队将记录 1930 年代台湾风车诗社的非线性电影蒙太奇手法，转化为六个章节的空间展览布局，探讨殖民时期的前卫艺术交汇。",
+      "summary_en": "The Museum of Contemporary Art Tokyo hosts 'Synchronic Constellation', guest-curated by filmmaker Huang Ya-li. The exhibition uses a cinematic montage method to space-design 300 modern artworks and 500 archival documents, examining the artistic exchanges between Taiwan and Japan.",
+      "why_muki_cares": "跨学科策展将电影剪辑语法直接应用于实体展览空间。结合大量首次公展的殖民时期档案，为研究东亚视觉现代性与档案空间化提供了重要方法论参考。",
+      "editorial_signal": "将电影蒙太奇转化为展厅布局，重构殖民地前卫艺术的档案网络。",
+      "theme_tags": [
+        "东京都现代美术馆",
+        "黄亚历",
+        "台湾现代艺术",
+        "东亚视觉文化",
+        "策展研究",
+        "档案蒙太奇"
+      ],
+      "source_name": "Museum of Contemporary Art Tokyo",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJEe4ouoMZ1McYka63rPPs7IeCCICNHwlMRldpAi4oAFUP5f7li0Q0QFsyYlI1EnRMiBZEoyhA6s12yAHFmRXj3KCv1eYa61RfmnZOGNnNyuSE6ei2IbDVS0gk_NIb3-UsaeSryDmRLJ2Yt4m5_VYdGA==",
+      "publication_date": null,
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "AI Research / Creative Tech Signal",
+      "continuity": "New",
+      "title_zh": "研究团队提出 DriveBlox 框架：以代码驱动的抽象世界与实例级 KV 缓存解决长视频生成退化",
+      "title_en": "Researchers Introduce DriveBlox: Code-Defined Blocks World and Instance-Level KV Caching for Consistent Long Video Generation",
+      "summary_zh": "研究团队在 arXiv 发表 DriveBlox 框架（arXiv:2612.04169）。该框架引入封闭回路的编码 Agent，从初始图像或视频片段构建代码定义的“方块世界”（blocks world）抽象空间表征。系统采用实例级 KV 缓存机制替代全帧缓存，仅针对清晰识别的主体 Token 进行缓存，并在后续帧重新投影时复用。该方法显著降低了上下文 Token 占用，避免了长视频多帧推理中的主体身份漂移与质量退化。",
+      "summary_en": "Researchers introduced DriveBlox, an AI agent framework using code-defined abstract representations and instance-level KV caching. The method significantly reduces context overhead while maintaining temporal consistency and object identity in long video generation.",
+      "why_muki_cares": "该研究提供了一种由代码架构驱动的视频状态持久化方案。对于关注 AI 生成生成内容连续性、代码 Agent 工作流及长视频创作的技术研究者具有直接参考价值。",
+      "editorial_signal": "代码驱动的抽象表征与实例缓存，为长视频生成提供了状态控制新思路。",
+      "theme_tags": [
+        "arXiv",
+        "AI Agent",
+        "视频生成",
+        "代码生成",
+        "KV缓存",
+        "工作流优化"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlpOWhT1I73Lvw4yMdJ9TEX5G3xwZnNDhPovbvQ7B7nRGZtl42OEBx6KaU-pBxJC6YxM6Yu4WBERyBaP1ZcHjXAE-AMhZul6YgtAhLDdmJ40TpYZxpuA==",
+      "publication_date": "2026-12-02",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Archive / Long Read / Opportunity",
+      "continuity": "New",
+      "title_zh": "加拿大图书档案局启动 2027 “驻留创作者”招募：提供 4 万加元资助与国家档案开掘支持",
+      "title_en": "Library and Archives Canada Opens Call for 2027 Creator in Residence Program",
+      "summary_zh": "加拿大图书档案局（LAC）开启 2027 年度“驻留创作者”（Creator in Residence）公开招募，主题为“书写之词”（The Written Word）。项目面向跨学科创作者、研究者与艺术家，提供为期 8 个月的驻留期（2027 年 4 月启动）。获选者将使用位于渥太华及加蒂诺的国家级出版物与档案馆藏开展研究创作，并获得 40,000 加元的驻留津贴及额外的调研交通补贴。申请截止日期为 2027 年 1 月 13 日。",
+      "summary_en": "Library and Archives Canada has launched the open call for its 2027 Creator in Residence program focused on 'The Written Word'. It offers an 8-month residency and $40,000 CAD to creators and researchers working with national archival collections.",
+      "why_muki_cares": "这是一个由国家级机构直接支持的独立档案研究资助。研究者与创作者可以获得长达 8 个月的原始馆藏挖掘权限与资金支持，适合推进深度档案研究与创作。",
+      "editorial_signal": "国家档案机构面向独立研究与创作提供长期馆藏调阅与专项资金。",
+      "theme_tags": [
+        "Library and Archives Canada",
+        "档案研究",
+        "艺术驻留",
+        "公开招募",
+        "研究资助"
+      ],
+      "source_name": "Library and Archives Canada",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoy9lUz6DmfOwlIfKXvu-Wnh3N75yNvI5ZD7hRISPLWB0c0ItudmGlA_ffER19J0OzJrjKGQ7jqvZUFfRBezLDOYaFhBqAthy6EMYNycNPJgcauJkpZt5QjGc3niaqxlU7H1isKnLPDqOeRjrlg9n3nJ6OT0VnFNN0UWb-quPGcZTDipqUkH0gkp8f-txUUv15Rj1sJbLeDV1VgtYxykYv-MHWGJdbOKDjNlzw1oggFxNqsrviyvZG98RQXtaImMhfV3UAifnM75wHyU9SiexTJqIF4dpGsqc0Z5pYBgEeo6g=",
+      "publication_date": "2026-12-01",
+      "image_url": null,
+      "image_caption": null
+    }
+  ],
+  "editors_pick": {
+    "type": "China / East Asia Signal",
+    "title": "东京都现代美术馆呈现《共时的星丛》：以电影视角与 500 件档案重构台日现代艺术交汇",
+    "why_muki_may_care": "本项展览将电影剪辑语法与复杂的跨国历史档案相结合，把非线性蒙太奇转化为具体的空间叙事，为东亚现代性与档案策展提供了极具启发性的方法案例。",
+    "link": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJEe4ouoMZ1McYka63rPPs7IeCCICNHwlMRldpAi4oAFUP5f7li0Q0QFsyYlI1EnRMiBZEoyhA6s12yAHFmRXj3KCv1eYa61RfmnZOGNnNyuSE6ei2IbDVS0gk_NIb3-UsaeSryDmRLJ2Yt4m5_VYdGA=="
+  },
+  "empty_sections": [],
+  "excluded_topics": [
+    "排除了缺乏原始档案证据的常规艺术奖项宣传公关稿。",
+    "排除了未提供实际代码架构与测试数据的常规 AI 演示工具。"
+  ],
+  "covered_entities": [
+    "University of Texas at Austin",
+    "Nettie Lee Benson Latin American Collection",
+    "Reminders Photography Stronghold",
+    "Museum of Contemporary Art Tokyo",
+    "arXiv",
+    "Library and Archives Canada"
+  ],
+  "repetition_notes": "本期收录 5 项信号，其中 4 项为全新信号（New），1 项为跟进信号（Follow-up）。RPS 摄影书展为对 11 月 25 日收录的 Paris Photo–Aperture 获奖名单后续过程展览的跟进研究。"
+}
