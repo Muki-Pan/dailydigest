@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-05",
+  "issue_number": 111,
+  "search_window": "7d",
+  "reading_time": "约 6 分钟",
+  "topics": [
+    "女性主义档案",
+    "摄影书出版",
+    "私人档案保管",
+    "3D视觉Agent",
+    "艺术驻留"
+  ],
+  "why_today": "今天的信号集中在档案的生成、转化与应用上：从 Belvedere 21 的女性主义反向档案研讨，到 Lenscratch 将二十年数字积累转化为实体展览，再到深濑昌久档案馆对私人摄影遗产公共化困境的审视，展现了视觉档案在机构与出版维度的多重流转。",
+  "intro": "本期 Digest 梳理了女性主义研究、独立摄影出版、档案保存伦理与 AI 工作流的最新动态。当私人摄影档案迈向美术馆，当独立出版物重新整理其二十年的创作者网络，档案不再是静态的存物，而是持续演进的工作流。",
+  "opening_signal": "档案不是静止的遗存，而是持续被重新激活的实践网络。",
+  "closing_signal": "从机构对女性主义反向档案的研讨，到代码 Agent 对视觉推理管线的重构，媒介与其记录方式正在经历更深的协同演进。",
+  "stories": [
+    {
+      "section": "Feminist Structure Signal",
+      "continuity": "New",
+      "title_zh": "维也纳 Belvedere 21 举办“Feminist Futures Forever”学术研讨会：探讨女性主义档案与跨区域网络",
+      "title_en": "Belvedere 21 Hosts International Conference 'Feminist Futures Forever', Examining Feminist Archives and Trans-Regional Networks",
+      "summary_zh": "维也纳 Belvedere 21 于 2026 年 12 月 3 日至 5 日举办“Feminist Futures Forever”国际学术研讨会。本次会议由 Christiane Erharter 与 Stefanie Reisinger 策展，配合目前正于馆内展出的同名大展。研讨会通过论坛、电影放映与圆桌讨论，集中探讨女性主义艺术史、反向档案的构建、跨区域网络以及未来的关护策略。",
+      "summary_en": "Belvedere 21 in Vienna hosts the 'Feminist Futures Forever' international conference from December 3 to 5, 2026, accompanying its major exhibition. The program gathers researchers and artists to discuss feminist art histories, counter-archives, trans-regional networks, and future care strategies.",
+      "why_muki_cares": "会议将女性主义档案从单一的历史回顾转向具体的实践网络，其关于反向档案与机构关护策略的讨论，对研究女性主义视觉文化与档案方法论具有直接参考价值。",
+      "editorial_signal": "女性主义档案正从静态的历史整理转向跨区域的实践网络与关护策略。",
+      "theme_tags": [
+        "Belvedere 21",
+        "女性主义艺术",
+        "档案研究",
+        "反向档案",
+        "跨区域网络",
+        "视觉文化"
+      ],
+      "source_name": "e-flux",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRCs9rTKcrHazan3LC2XBPrJFforAVtsmuxHasUr8UYAlhHgEFqcS04bxzaVbQzT6BN2KhyTN49WtF779vQ931lRnDtJRcnUYsr78Alfk3e6h3SbvgmBZUBOKQ5QZQOTbeYvYGGfLwq9jtOUhz8gD8tt5g5Gx3htZoJw==",
+      "publication_date": "2026-11-12",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Visual Culture Signal",
+      "continuity": "New",
+      "title_zh": "洛杉矶摄影中心开幕 Lenscratch 二十周年回顾展：呈现独立摄影出版与数字档案实体化",
+      "title_en": "Los Angeles Center of Photography Opens 'Lenscratch: The First Twenty Years', Celebrating Two Decades of Independent Photo Publishing",
+      "summary_zh": "洛杉矶摄影中心于 2026 年 12 月 5 日开幕“Lenscratch：前二十年”回顾展。该项目由 Aline Smithson 于 2006 年创办，展览从其庞大的数字档案中遴选作品进行实体呈现，涵盖历届学生摄影奖得主的代表作，并颁发 2026 年 Aline Smithson 新一代奖项，关注洛杉矶本地女性视觉创作者的独立出版与叙事。",
+      "summary_en": "The Los Angeles Center of Photography opens a 20-year retrospective of Lenscratch on December 5, 2026. Curated from its extensive digital archive, the exhibition presents physical works by past student prize winners and highlights female visual storytellers.",
+      "why_muki_cares": "展现了独立数字摄影平台如何将其二十年积累的创作者档案转化为实体展览，为观察独立摄影出版、摄影师群体网络与档案挖掘提供了具体案例。",
+      "editorial_signal": "独立数字摄影平台通过实体回顾展重塑其二十年积累的社区档案与出版生态。",
+      "theme_tags": [
+        "Lenscratch",
+        "洛杉矶摄影中心",
+        "摄影书",
+        "独立出版",
+        "数字档案",
+        "视觉叙事"
+      ],
+      "source_name": "Lenscratch",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-G56onSXEaKTlRoTzXPpC8gdEMKZX2RRQuG33-ayXSRXgZjsK2X5veNBHN208ZeVFyWAi5jzPoWJ4M6u0OcBp63zJ-DAXe2a7sQXzmqrflzgxjRuRv92D35PJowENODFtnQ-z0K9_R2Bk9M2g8GkFuiCLnofzeDPOec95Lp8qYcnOv6GjJ0KIuzEvVjhz2DUmNYziYHHbwYb4LqOwADKj",
+      "publication_date": "2026-12-04",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "China / East Asia Signal",
+      "continuity": "Ongoing",
+      "title_zh": "《图像存在》发布“私人档案到美术馆”对谈：探讨深濑昌久摄影遗产的公共化与保管危机",
+      "title_en": "'Image Exist' Hosts Roundtable 'From Private Archive to Museum', Examining Photographic Heritage and Conservation Ethics",
+      "summary_zh": "文化播客《图像存在》于 2026 年 12 月 4 日发布新一期对谈，邀请深濑昌久档案馆总监小菅亮太与东京都写真美术馆策展人伊藤贵弘等人，探讨私人摄影档案向美术馆转移过程中的伦理与实践。对谈围绕底片老化危机、银盐原作与数字文件的界限，以及艺术家身故后的出版与归档规范展开。",
+      "summary_en": "'Image Exist' released a roundtable episode on December 4, 2026, featuring the director of Masahisa Fukase Archives and a curator from Tokyo Photographic Art Museum. They discussed the challenges of film degradation, posthumous publishing ethics, and transferring private photo archives to museums.",
+      "why_muki_cares": "直接切入东亚摄影遗产在机构化过程中的现实困境，讨论底片保存与版权归属等具体难题，为摄影历史与媒介考古研究提供了第一手实践视角。",
+      "editorial_signal": "东亚私人摄影档案在转向机构公共收藏时面临底片劣化与出版伦理的重新考化。",
+      "theme_tags": [
+        "深濑昌久",
+        "东京都写真美术馆",
+        "摄影档案",
+        "媒介考古",
+        "档案保存",
+        "东亚视觉文化"
+      ],
+      "source_name": "小宇宙",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmGYtEQdub2YCbZrakAIW2ab96dv5B7ZFIhzfN_tf3-9Y6LjKoP-273ja2BRHX-QUNq-8zBo_I3uHcGK3Lukg_Fz4lipFbmr0qa7DfHIIYgCMfCHZ-XUTbibRwrfpOH4qeuR6TN9_KOjq5OQuLyhJlGFse",
+      "publication_date": "2026-12-04",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "AI Research / Creative Tech Signal",
+      "continuity": "New",
+      "title_zh": "NVIDIA 团队提出 Agentic Geometric Perception 框架：以代码 Agent 动态构建 3D 视觉推理工作流",
+      "title_en": "NVIDIA Researchers Introduce 'Agentic Geometric Perception': Code-Generating LLM Agents Synthesize 3D Vision Workflows",
+      "summary_zh": "NVIDIA 与密歇根大学、KAIST 研究团队于 2026 年 12 月 3 日发表论文，提出 Agentic Geometric Perception 框架。该研究将 3D 几何感知转化为推理阶段的代码合成问题，由 LLM 代码 Agent 针对具体输入动态编写 Python 代码，调用并组合既有的 3D 视觉算法。在 12 项任务的测试中，该方法显著超越了传统固定管线。",
+      "summary_en": "NVIDIA researchers introduced Agentic Geometric Perception on December 3, 2026. The framework formulates 3D perception as test-time code generation, enabling LLM agents to write custom Python code that dynamically orchestrates 3D vision tools.",
+      "why_muki_cares": "展示了代码 Agent 如何将固定的三维视觉处理管线转化为可按需组合的动态工作流，对理解 Agent 在图像与空间数据分析中的应用有直接参考价值。",
+      "editorial_signal": "代码生成 Agent 正推动 3D 视觉与空间计算从预设管线向动态合成工作流演进。",
+      "theme_tags": [
+        "NVIDIA",
+        "arXiv",
+        "AI Agent",
+        "代码生成",
+        "3D视觉",
+        "工作流优化"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECvr7oegVz6NnB6fi46hvajI782VV_8ob714O3O43Y4pFwOnPfAKI5XclOzgH4Gw8BGvuIDaX2wfJcqkXdKYL83aBNyWF9S11PX7cOJVDeGq0sqN60SYY=",
+      "publication_date": "2026-12-03",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Archive / Long Read / Opportunity",
+      "continuity": "New",
+      "title_zh": "苏格兰 Cove Park 启动 2027–2028 年全额资助艺术驻留招募：提供长达 3 个月的研究与空间支持",
+      "title_en": "Cove Park Launches Open Call for Fully Funded 2027–2028 Awarded Residencies in Scotland",
+      "summary_zh": "位于苏格兰的 Cove Park 艺术中心启动 2027 至 2028 年度的全额资助驻留招募，面向全球艺术家、研究者与写作人。项目提供 2 周至 3 个月的驻留期、每周 775 英镑的生活补贴、独立工作室与居住空间，以及交通与材料预算。申请截止日期为 2026 年 12 月 11 日。",
+      "summary_en": "Cove Park in Scotland announced an open call for its fully funded 2027–2028 residencies, offering up to 3 months of accommodation, studio space, and weekly stipends for international artists and researchers. Applications close December 11, 2026.",
+      "why_muki_cares": "高质量的资助型驻留项目，为无商业产出压力的跨学科研究、档案挖掘与写作项目提供了扎实的基础设施支持。",
+      "editorial_signal": "为无商业压力的独立研究与档案创作提供扎实的空间与经济支持。",
+      "theme_tags": [
+        "Cove Park",
+        "艺术驻留",
+        "公开招募",
+        "研究资助",
+        "档案研究",
+        "独立写作"
+      ],
+      "source_name": "Cove Park",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGb__bpDj7gLCXLMcJhxRZVRGGaqtm6u4MMygv1rHmMYjgNmX3MGII0s2kLHPS341hJIm6npd07mEK0k_AQy_HyOezViE4In7vY3zvhP5-CgIXHKthdLPycgLuBWVEf1qnwA7bP3KrC25g=",
+      "publication_date": null,
+      "image_url": null,
+      "image_caption": null
+    }
+  ],
+  "editors_pick": {
+    "type": "档案研讨会",
+    "title": "维也纳 Belvedere 21 举办“Feminist Futures Forever”学术研讨会",
+    "why_muki_may_care": "会议聚焦女性主义艺术史、反向档案与跨区域网络，将档案研究转化为具体的实践与关护策略。",
+    "link": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRCs9rTKcrHazan3LC2XBPrJFforAVtsmuxHasUr8UYAlhHgEFqcS04bxzaVbQzT6BN2KhyTN49WtF779vQ931lRnDtJRcnUYsr78Alfk3e6h3SbvgmBZUBOKQ5QZQOTbeYvYGGfLwq9jtOUhz8gD8tt5g5Gx3htZoJw=="
+  },
+  "empty_sections": [],
+  "excluded_topics": [
+    "缺乏机构验证的常规 AI 工具更新",
+    "无档案深度的艺术公关通稿"
+  ],
+  "covered_entities": [
+    "Belvedere 21",
+    "Lenscratch",
+    "Los Angeles Center of Photography",
+    "深濑昌久档案馆",
+    "东京都写真美术馆",
+    "NVIDIA Research",
+    "Cove Park"
+  ],
+  "repetition_notes": "本期收录 5 项信号，其中 4 项为全新信号（New），1 项为跟进信号（Ongoing）。东京都写真美术馆在 12 月 2 日期数中曾涉及其冈田敦个展预告，本期侧重于该馆策展人与深濑昌久档案馆关于私人档案公共化与保管伦理的专业研讨。"
+}
