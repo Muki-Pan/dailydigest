@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-08",
+  "issue_number": 113,
+  "search_window": "30d",
+  "reading_time": "约 6 分钟",
+  "topics": [
+    "女性主义身体档案",
+    "摄影叙事序列",
+    "东亚城市空间",
+    "AI分镜控制",
+    "水体生态驻留"
+  ],
+  "why_today": "今天的五项信号集中于身体、空间与媒介工作流的结构化表达。伦敦 Autograph 揭示了边缘化身体的跨世代记忆与档案抵抗；韦林艺术馆探讨摄影序列与文本的联合叙事；Para Site 重访 1996 创馆展览并关注香港城市变迁；CodeV 框架将代码代理介入视频生成的时空控制；曼谷 Nomad Residency 则为生态与水体媒介研究提供了具体现场。",
+  "intro": "本期简报记录了从身体历史到代码控制的不同实践。无论是通过摄影序列重组个人与社会记忆，还是利用可执行代码显式控制视频生成的时空状态，这些项目均展现出明确的结构化思维与方法论价值。",
+  "opening_signal": "档案不仅记载过去，也是身体与空间重新被看见的工具。 Archives are tools for bodies and spaces to be remembered.",
+  "closing_signal": "从视觉叙事到算法控制，媒介实践正持续向明确、可验证的结构推进。这种转变值得在后续研究中长久关注。",
+  "stories": [
+    {
+      "section": "Feminist Structure Signal",
+      "continuity": "Follow-up",
+      "title_zh": "Autograph 公布 2027 展览《我们的身体曾是桥梁》：以摄影探讨边缘身体、祖先记忆与抵抗",
+      "title_en": "Autograph Announces 2027 Exhibition 'Our Bodies Have Been Bridges', Examining Bodily Memory, Ancestry, and Resistance",
+      "summary_zh": "伦敦 Autograph 公布 2027 年重点展览《我们的身体曾是桥梁》，由 Mark Sealy 与 Bindi Vora 联合策划。展览将于 2026 年 10 月 8 日至 2027 年 2 月 13 日呈现，汇集 Laura Aguilar、Tarrah Krajnak 与 Koyoltzintli 三位艺术家的摄影实践。展出作品聚焦边缘化身体如何承载跨世代记忆、原住民遗产与祖先血脉，并对历史抹去与文化消除展开积极抵抗。",
+      "summary_en": "Autograph in London announced its 2027 exhibition 'Our Bodies Have Been Bridges', curated by Mark Sealy and Bindi Vora, featuring works by Laura Aguilar, Tarrah Krajnak, and Koyoltzintli to explore ancestral memory and bodily resistance.",
+      "why_muki_cares": "展览将女性主义视觉文化与反向档案策略相结合。三位艺术家把个人身体作为媒介，探讨历史抹去下的身体记忆与身份表达，为身体政治研究提供了具体的影像案例。",
+      "editorial_signal": "以摄影作为身体档案，展示边缘身份在历史叙事中的抵抗力量。",
+      "theme_tags": [
+        "Autograph",
+        "女性主义艺术",
+        "身体政治",
+        "档案研究",
+        "摄影文化"
+      ],
+      "source_name": "e-flux Announcements",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3kb3GLbg9ovZQBqVUaeP7et16aBd_otXbUkcnGyqld8nSLo7Vx8Ch69e5zqK4s2y5UHf-1zhZHIlxXQ7XQ5Jtkz9HFfYTROLI-cxFqI1mfDLAHNfGFwF1ZPfs1ZCNgQgaCiVxY1rH7zj0vuBb9DBWe_vQMLvMleFfdNkLoQ==",
+      "publication_date": "2026-12-02",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Visual Culture Signal",
+      "continuity": "New",
+      "title_zh": "韦林艺术馆举办摄影群展《讲故事》：探索图像序列与多重叙事构建",
+      "title_en": "Wellin Museum of Art Presents 'Storytelling: Photographers Making Meaning', Exploring Image Sequences and Narrative Construction",
+      "summary_zh": "汉密尔顿学院韦林艺术馆推出群展《讲故事：摄影师如何制造意义》，展期至 2027 年 6 月 12 日。展览收录了 11 位 20 与 21 世纪美国摄影师的作品，包括 Eve Arnold、Gordon Parks、Lorna Simpson 与 Keisha Scarville 等。展览重点展示摄影师如何通过图像序列、图文结合以及累积式排序来构建复杂叙事，其中 Keisha Scarville 首次展出了专门为本次展览创作的特定场域影像装置。",
+      "summary_en": "The Wellin Museum of Art presents 'Storytelling: Photographers Making Meaning', featuring 11 American photographers to examine how image sequences and photo-text relationships construct complex narratives.",
+      "why_muki_cares": "该展直接关注摄影书与序列编辑的底层逻辑。对于研究图文互文、图像历史以及档案叙事方法的编辑工作流而言，具有直接的视觉参考价值。",
+      "editorial_signal": "关注图像序列与图文关系，解构摄影叙事的构建机制。",
+      "theme_tags": [
+        "Wellin Museum",
+        "视觉文化",
+        "摄影叙事",
+        "图文关系",
+        "展览研究"
+      ],
+      "source_name": "e-flux Announcements",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL1lxsorMK7yDb-FKBF6qbnCns0S2RRjurN2XRv_x7gxGYuSjlwCd0-QpNgq-kSa7bsNsH-gb3U4TgCOQgbl4aJWhPRVR-SHCnszupeVSUEMXzINdwnBs1US5lFpkN1jGK0AnBoTAwbil_20qels1241SAv6Cr8NMMjGXFRoE8on-c6b9UVLsEjpN3nQ==",
+      "publication_date": null,
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "China / East Asia Signal",
+      "continuity": "New",
+      "title_zh": "Para Site 启动 30 周年展览《Site-seeing》：重访 1996 创馆展与东亚城市变迁",
+      "title_en": "Para Site Launches 30th Anniversary Exhibition 'Site-seeing', Revisiting 1996 Inaugural Curation and Urban Transformations",
+      "summary_zh": "香港艺术机构 Para Site 推出 30 周年特别项目《Site-seeing》，展期从 2026 年 3 月 14 日至 6 月 14 日。项目回应了机构 1996 年的同名创馆展览，邀请 高倩彤、王博与潘律、郑天依、钟云舒、龚嘉伟及 Nawin Nuthong 等 9 组亚太艺术家与艺术团体。作品涵盖雕塑、视频与装置，探讨香港及亚洲城市的快速改建、空间异化与记忆保存。该展也标志着 Para Site 在 2027 年走向游牧化运营的过渡。",
+      "summary_en": "Para Site in Hong Kong presents 'Site-seeing' for its 30th anniversary, featuring 9 Asia-Pacific artists to reflect on urban redevelopment, spatial memory, and institutional transitions.",
+      "why_muki_cares": "此项目结合了机构档案与东亚城市空间政治。研究者可以观察独立艺术空间如何在机构历史重构与游牧化转向中，利用视觉档案回应城市发展。",
+      "editorial_signal": "重访创馆历史与城市空间变迁，展现东亚独立机构的档案与空间思考。",
+      "theme_tags": [
+        "Para Site",
+        "东亚视觉文化",
+        "香港艺术",
+        "空间政治",
+        "档案研究"
+      ],
+      "source_name": "e-flux Announcements",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfT83Xm-d8-Maa1jhjEEN933rUzUm4rZieaa696HR_BaT7qjFlVRlkoUQ0kzi7vSHgBB5f3qtxcVhwnTKn2DQYFMPSZ05BanZjVCVdE_kxosRfVxIbCd_Bt3Zil1mcOWyY_folBpnPlv6CJNbbFw==",
+      "publication_date": null,
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "AI Research / Creative Tech Signal",
+      "continuity": "New",
+      "title_zh": "研究团队提出 CodeV 框架：结合代码 Agent 与扩散模型实现精确视频生成",
+      "title_en": "Researchers Introduce 'CodeV': Coupling Agentic Code Generation with Diffusion for Precise Video Creation",
+      "summary_zh": "研究团队（Longbin Ji、Wenxue Li 等）在 arXiv 提交了论文《CodeV: Coupling Agentic Code Generation with Diffusion for Precise Video Creation》。该框架利用可执行代码作为符号桥梁，将复杂的用户指令拆解为具体的镜头运动与场景状态，再交由扩散模型渲染。系统引入分层 Agent 编排与约束感知细化机制，能够维持跨镜头的情境一致性与准确的镜头控制。",
+      "summary_en": "Researchers introduced CodeV, a framework that uses code generation agents as temporal-spatial proxies to precisely control diffusion-based video generation workflows.",
+      "why_muki_cares": "CodeV 将视频生成从提示词黑盒转化为代码驱动的分镜控制。这种显式、可验证的中间层设计，对 AI 原生创意工作流与精准视听生产具有实际参考价值。",
+      "editorial_signal": "利用代码代理构建时空控制层，推动视频生成进入精确工作流阶段。",
+      "theme_tags": [
+        "arXiv",
+        "CodeV",
+        "AI Agent",
+        "代码生成",
+        "视频生成",
+        "工作流优化"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdm1gMrYfbxKSphRfbN1BfgcTN5Z7lY_9Bzo6GhIc4p-pDfPSShWU4zOeSM8l87jmkP-lNtn6J8HOAPQry1KCDV8oDU_BKOU2pS6aucCtPeS7Nbmeg3Q==",
+      "publication_date": "2026-12-04",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Archive / Long Read / Opportunity",
+      "continuity": "New",
+      "title_zh": "曼谷 Nomad Art Residency 启动 2027/2028 驻留招募：关注土地与水体的生态研究",
+      "title_en": "Nomad Art Residency Bangkok Launches 2027/2028 Call for Applications on Ecology and Spatial Research",
+      "summary_zh": "位于曼谷空珊区湄南河畔的 Nomad Art Residency 启动首届公开招募，面向国际中资深艺术家、策展人、研究者与创意技术人。招募主题为“土地说话，水说话，我们在听吗？”，提供 4 周与 12 周两种驻留期。入选者将获得独立住宿、工作室空间以及当地生态与艺术网络的对接支持。第四期的优先申请截止日期为 2027 年 1 月 31 日。",
+      "summary_en": "Nomad Art Residency in Bangkok launched its 2027/2028 open call for artists, curators, and researchers focusing on ecology, spatial politics, and site-responsive media.",
+      "why_muki_cares": "该驻留项目关注东南亚水体与土地的媒介生态。对于进行空间研究、生态批评与跨学科创作的研究者而言，是一个具有明确地缘特性的研究切入点。",
+      "editorial_signal": "立足曼谷水岸现场，为媒介生态与空间研究提供实践基地。",
+      "theme_tags": [
+        "Nomad Art Residency",
+        "艺术驻留",
+        "公开招募",
+        "生态研究",
+        "东南亚艺术"
+      ],
+      "source_name": "e-flux Announcements",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0SWAqEmSSDoCsfbRSStOLxIAH9GemJGHqB4T9oNVG6cgkuiSaTcGOQV989-c2dh4etcWg9PHyeWJxhcB0T5JtmJqqy7tNtfg6rkFh7zP496lrMveg9lixsyGIvfj3MYcjLDPePSyk1CkZbK6cDxdI-E1MVjhbJ4eVZkRKGmGK7ST0",
+      "publication_date": "2026-10-23",
+      "image_url": null,
+      "image_caption": null
+    }
+  ],
+  "editors_pick": {
+    "type": "AI Research / Creative Tech Signal",
+    "title": "研究团队提出 CodeV 框架：结合代码 Agent 与扩散模型实现精确视频生成",
+    "why_muki_may_care": "CodeV 展现了从黑盒提示词向代码级精确控制的转变。它把视频编辑分解为可验证的程序逻辑，展示了 AI 技术在实际创意工作流中的精准应用。",
+    "link": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdm1gMrYfbxKSphRfbN1BfgcTN5Z7lY_9Bzo6GhIc4p-pDfPSShWU4zOeSM8l87jmkP-lNtn6J8HOAPQry1KCDV8oDU_BKOU2pS6aucCtPeS7Nbmeg3Q=="
+  },
+  "empty_sections": [],
+  "excluded_topics": [
+    "亚洲艺术文献库《我们继承的日日夜夜》展览（已在第 108 期收录）",
+    "日内瓦当代艺术中心 Agora 2027 项目（已在第 112 期收录）",
+    "复旦与阶跃星辰 PRProducer 论文（已在第 112 期收录）",
+    "MoMA《夺回我们的空间》摄影展（已在第 112 期收录）"
+  ],
+  "covered_entities": [
+    "Autograph",
+    "Wellin Museum of Art",
+    "Para Site",
+    "arXiv",
+    "Nomad Art Residency"
+  ],
+  "repetition_notes": "本期收录的 5 项信号中，有 4 项为全新信号（New），1 项为跟进信号（Follow-up）。Autograph 曾于 12 月 3 日简报中提及 2027 年整体计划纲要，本期跟进报道其具体策展团队及参展艺术家名单。"
+}
