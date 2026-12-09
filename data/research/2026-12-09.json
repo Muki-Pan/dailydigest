@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-09",
+  "model": "gemini-3.5-flash",
+  "dossier": "# Daily Digest for Muki — Research Dossier (Issue 114)\n\n**Date**: 2026-12-09  \n**Search Window**: `past_7_days` (Expanded to 7 days to cover institutional exhibition launches, photobook archive projects, and arXiv AI agent papers).\n\n---\n\n## 1. Feminist Structure Signal\n\n* **Title**: *American Girl: Looking Back* Exhibition Announced by The New York Historical Society\n* **Source URL**: `https://toybook.com/mattel-american-girl-the-new-york-historical-exhibit/`\n* **Publication Date**: 2026-12-08\n* **Verified Facts**:\n  * 纽约历史学会（The New York Historical Society）与 Mattel 宣布合作推出大展《American Girl: Looking Back》，展期为 2027 年 5 月 21 日至 2028 年 1 月 30 日。\n  * 展览庆祝该品牌成立 40 周年（1986 年由 Pleasant Rowland 创立），首次将 Mattel 品牌档案库中的原创图书插画、角色手稿、历代娃娃及配件，与纽约历史学会馆藏的 18 至 20 世纪实体历史文物、档案文件与老照片进行对照展示。\n  * 展出角色包含 Felicity、Addy、Kirsten、Josefina、Samantha、Molly、Kaya 等，呈现儿童文学与物质文化如何塑造公众对美国重大历史时期的性别与家庭记忆。\n* **Relevance**: 提供了商业品牌档案与历史博物馆馆藏交叉研究的案例，探讨大众文化、儿童文学及玩具档案如何参与女性童年记忆与历史书写。\n* **Proposed Section**: Feminist Structure Signal\n* **Duplication Assessment**: New（近期 Issue 107–113 未收录）。\n\n---\n\n## 2. Visual Culture Signal\n\n* **Title**: *Foam 3h: Fatemeh Rezaei - Archive of Traces*\n* **Source URL**: `https://www.foam.org/events/foam-3h-fatemeh-rezaei`\n* **Publication Date**: 2026-12-04\n* **Verified Facts**:\n  * 阿姆斯特丹 Foam 摄影博物馆 3h 空间于 2026 年 12 月 4 日至 2027 年 4 月 7 日呈现哈扎拉（Hazara）女性艺术家与研究者法特梅·雷扎伊（Fatemeh Rezaei）首个博物馆个展《迹象的档案》（*Archive of Traces*）。\n  * 展览将伦敦国家陆军博物馆（National Army Museum）和加州大学伯克利分校数字化的历史档案照片，与艺术家在阿富汗实地拍摄的当代彩色摄影相结合。\n  * 雷扎伊结合家族地毯编织手艺，在档案与摄影作品上加入数字绘画与红色刺绣线条，重构被主流官方档案边缘化的哈扎拉离散族群记忆。\n* **Relevance**: 结合摄影档案、媒介考古与纺织手工介入，为研究离散族群与边缘身体的图像反向档案（counter-archive）提供了具体的艺术实践案例。\n* **Proposed Section**: Visual Culture Signal\n* **Duplication Assessment**: New（近期 Issue 107–113 未收录）。\n\n---\n\n## 3. China / East Asia Signal\n\n* **Title**: *MMCA Seoul: The Way of Reading*\n* **Source URL**: `https://www.mmca.go.kr/eng/exhibitions/exhibitionDetail.do?exId=202611060001552`\n* **Publication Date**: 2026-11-27（展期至 2027 年 4 月 11 日）\n* **Verified Facts**:\n  * 韩国国立现代美术馆（MMCA）首尔馆开幕大型特展《阅读的方式》（*The Way of Reading*），展出约 500 件作品与档案文献。\n  * 参展艺术家与设计师包括安尚秀（Ahn Sang-soo）、双人组 Sulki and Min、Na Kim、Cho Young Jae、Chung Byoung Kyoo 等。\n  * 展览聚焦于文字与图像、印刷页面与数字屏幕、人类阅读与机器识别之间的演变，探讨视觉设计、排版档案与媒介技术如何重新定义“阅读”行为。\n* **Relevance**: 呈现东亚现代视觉文化与排版/设计档案，探讨从纸质出版到屏幕界面、机器读取的媒介演变历史。\n* **Proposed Section**: China / East Asia Signal\n* **Duplication Assessment**: New（近期 Issue 107–113 未收录）。\n\n---\n\n## 4. AI Research / Creative Tech Signal\n\n* **Title**: *ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration*\n* **Source URL**: `https://arxiv.org/abs/2612.10424`\n* **Publication Date**: 2026-12-07\n* **Verified Facts**:\n  * 浙江大学、西湖大学、阿里团队与香港中文大学研究人员联合提出原生全模态 AI Agent 框架 ParaOmniAgent。\n  * 针对长视频理解中上下文窗口瓶颈与采样密度矛盾，ParaOmniAgent 结合主动视听流探查与并行子 Agent 委派机制。\n  * 设计了 SubAgent 工具，在隔离的上下文环境中并行执行特定检索与分析子任务，并仅向主 Agent 返回简明文本结论，解决了长视频分析中的记忆与计算负担。\n* **Relevance**: 为长视频理解、多媒体档案检索与复杂视听创作工作流提供了基于代码/Agent 委派的具体优化路线。\n* **Proposed Section**: AI Research / Creative Tech Signal\n* **Duplication Assessment**: New（近期 Issue 107–113 未收录）。\n\n---\n\n## 5. Archive / Long Read / Opportunity\n\n* **Title**: *ARCHAIVE: Residency on AI and Cultural Memory 2027*\n* **Source URL**: `https://on-the-move.org/news/archaive-residency-ai-and-cultural-memory-2027-germany-italy-netherlands-portugal-spain-remote`\n* **Publication Date**: 2026-12-07\n* **Verified Facts**:\n  * 由 Creative Europe 资助、欧洲五国（德国 ZKM、意大利、荷兰、葡萄牙、西班牙）6 个媒体艺术档案库组成的 ARCHAIVE 联合体启动 2027 艺术驻留公开招募。\n  * 招募 18 位数字与混合媒介艺术家，提供 5,000 欧元艺术家费、至少 10 小时技术指导、策展支持以及对 1960 年代至今的媒体艺术档案库的深度调阅权限。\n  * 驻留要求艺术家以低能耗计算为原则，利用生成式 AI 重新审视与批判性干预文化记忆档案。\n* **Relevance**: 直接结合 AI 创作、数字档案库开掘与文化记忆研究，是高质量且高度契合 Muki 研究方向的驻留机会。\n* **Proposed Section**: Archive / Long Read / Opportunity\n* **Duplication Assessment**: New（近期 Issue 107–113 未收录）。\n\n---\n\n## Empty Sections & Excluded Topics\n\n* **Empty Sections**: 无（5 个编辑板块均筛选出符合高标准要求的全新硬信号）。\n* **Excluded Topics**:\n  * *Refik Anadol Dataland \"Plus Ultra\" Exhibition*：宣发成分较重，缺乏具体档案或工作流突破。\n  * *German Photobook Prize 2026*：已于 Issue 107 (2026-11-30) 录入 [11-30.md]。\n  * *M+ Lin Tianmiao and Wang Gongxin Exhibition*：已于 Issue 110 (2026-12-03) 录入 [12-03.md]。",
+  "citations": [
+    {
+      "title": "toybook.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGDy2ZclrjJyYWRao50zpY_DTtMeEyhtX7lf8Kg3EAthyyoE1VhY0E0BQRSZVlCppAOPiYOSI-v0x3YXknnQ_WX9xpTzko-Q5mxGIi5ybeBI9eP0CXslCyMIM7mACFF8XAlNgdSW1fAE7qqnJDWggD7TCpPspHNBte"
+    },
+    {
+      "title": "forbes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ53fQcLwWaH_Hmnp2h051caglnAAnKdoJi9GskaosInwhMryqGHx568hdAgBmbYgIQwHKCaIylvfNz0FOTKrKTqbo7EKVOuuHE0_b34Bw9s8d9IthZP5cWiGA4ZiYGg2q1PlOdhr_GAviFzgEwbt3PHa5qEPEzhzjlCZxcDb3m-lu4d2IzKDh45ZEWILxmIJv7tb7imSrpaD3Ctm-_cLhmxehNLH4kpi_T18X0PUa7v1TAg=="
+    },
+    {
+      "title": "foam.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3HSGKBbpSIR5XMA5E_VxFcqcuiycoJ_4c-Txfyg4nXzzlo8NRD8ImCcsZS_AIOGmj_zXfUfMZEld5vlilg-d-Cwu_4NQsx1IubagF2XsTSbHs9qFYNptDisWGAVVlAQ=="
+    },
+    {
+      "title": "mmca.go.kr",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHluNBM8cveBLBYPFSCXjZENWneB8Ww7zK3D0Bmd3bc5Mx8Q6ju64hVF20A0x3IAJKqpXL6MOLJz8qZ-wRppoeCTMa1v8fqEoSiBx2sEw2ZgT4op_RppZtt7jYQHN3MuoZX60lv5lD0TPHvSElTXBE3rhILP0U3BPrVFWPcshnSWlGdDw3NMys="
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7TAUL_iC7pdLdiist84TKhFVVPmDTDFED_RW1jO8Ru3rcYQ7qUKbA_C0ZprQKpIHU3wNhBwbb_Xljz_OiDSruDeq8rIqh4zf-kXzo7MKgR6rkUKf0CQ=="
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD5RXJxm-hxvDR-itpSrpxcFeul6BTSDfS3lERU6Wkip8hY401kd5M3pikJLTmG1AMkpWnApzWeJK0BWQq_2G7J_4toBrbgKk4bKSrD0dQEsq5KAuxitw="
+    },
+    {
+      "title": "grantchirp.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_0ibupPLZ0UB6Ahg_AFnW0LsCNmFLgu3YrNxvf2cHXuZdazCjHcZNYirixZT7AqcBLtYsbFjiR6VmjrZJ-crEClos2WHehpBRS_GvwbNAxAffESHSIOsplxsNr9LVpHkThyhxpeXjRGxXRD5G5G5Dw-QDGA=="
+    },
+    {
+      "title": "magpie.cool",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCwrERadtgjzMD-dQzAjucnF3RsEfIaeS1W1vfILpD60Mty6t3OAQmBDbl7SBbAxwnyfcfbcXJrluVT7BnRETuYgAZND5Om3N8fPW0dsrM_VinZ3SPZYolJceXn0IvRxrzHgQZ5UlL8R57ZBK5Kprpa0Vlbkg_-IrJYrfY"
+    },
+    {
+      "title": "on-the-move.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRl-ysi1AQn-kOEk0KDI940n4hUpff94eMzhQ3RW23lYKpCs83oi5p3bwTjqH_4z2OzLTz2-RUjkDskHmrCH7rN4by-PsgTBPHWVLXbKVu5-MAc0J8qSpOSzYrqx7jMJNX52KC54b0gpOR8yo1jp7Qw75a_CGZTG3epvBzDPnKHp06noA8k89eIUj0tvFUABon0EpzA-Bt1evh8sNqiaVvKaBiCPsmhcKjfjLNs1RCrYQ="
+    },
+    {
+      "title": "findartplatform.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2Lbv-6-Adue3U4XW5FeXL2OIw658nz7N85URh7HilDSFP-NmOsGF2IJQIZRk_9mKW0fpB2-75zBVrpDGo7SlYI4E0DLOaw9D3-5NIOjodpvjVl3yWnreUXxxT1BGW0UtfZBj0b6-3dckhkH6PJcJ81FeTeWnrUpRXRov0Lcabf9aiHrOO5lZvnD_TNtNWJNU="
+    },
+    {
+      "title": "opencall.fyi",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERSIkijCfAWtmVX38t7fEuGjoFbGKfIwIMTctE2Al6qI8Ydz3NqBnbbZgHhyzHQyotrRa2DCK9cDuV2yhaV2a1icqgRTuJ0EPkleu-Hcxdkxl7YlOCP2DPNkV4Px9aGvEpDX5kWOMn___EOq55YJmDJkaqFc-pUYrC1JL3nqui"
+    },
+    {
+      "title": "opportuning.art",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRIGvFc9sJ6GcJOyW5m651NJzEkSWLKsAY-4-BzgjY-f2XrOg8MvXW_dzhE2_ZF5YOTHBAWBfmhKQQ-gkXKcqIoACdf6nezx84kjdV37tBzFIXmkaFcEi8ooBYVoaJMlRGFl0U1m_Hia_ZHl404W43BkFWRKui3aW3jV2qn8A="
+    },
+    {
+      "title": "blog.google",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwdb8lIncNMgkLo7AIeOLfw5zIVSBiKFo2SbTbaabZ_bGcT9MSpwRJaDs2H_97ZNQS8xTZXkFwajIsaR3DVVTRFwWZ1jFdSPKP4FawTdGM4RFyD2EIIlVY-0bOyXCIoPjRuE3wQdedFsPVEtuKvcT5jCHMIMPmjIhyW4lJV833irZG5i7AAJCApXsijE4BUc1oV5i61sDPm7_LFv0qIWRQYIF26iw="
+    }
+  ]
+}
