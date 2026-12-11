@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-12",
+  "issue_number": 115,
+  "search_window": "7d",
+  "reading_time": "约 6 分钟",
+  "topics": [
+    "网络女性主义",
+    "战术媒介",
+    "摄影档案",
+    "东亚战后记忆",
+    "家族档案",
+    "AI视频编辑",
+    "女性主义艺术史"
+  ],
+  "why_today": "本期简报聚焦媒介档案、性别叙事与视觉技术的交叉点。从网络女性主义先驱的战术档案整理，到黎巴嫩战争记忆的女性摄影视角，再到东亚跨国家族记忆与代码驱动的视频动作编辑，展现了艺术与技术如何在具体工作流与历史记录中相互交错。",
+  "intro": "本期收录了 5 项近期值得关注的文化与技术信号。研究团队与艺术机构持续从具体档案、身体经验与生成工具切入，提供切实可用的实践参考。",
+  "opening_signal": "档案不仅记录过去的历史，也提供重新理解当下媒介与技术的坐标。",
+  "closing_signal": "当战术档案与技术工具逐步进入研究视野，重要的不是概念的堆叠，而是具体记录与工作流程的建立。",
+  "stories": [
+    {
+      "section": "Feminist Structure Signal",
+      "continuity": "New",
+      "title_zh": "巴黎 Bétonsalon 呈现《Magnanrama》：以档案与作品重构娜塔莉·马尼安的网络女性主义与战术媒介遗产",
+      "title_en": "Bétonsalon Presents 'Magnanrama': Retracing Nathalie Magnan's Legacy in Cyberfeminism and Media Activism",
+      "summary_zh": "巴黎 Bétonsalon 艺术与研究中心举办展览《Magnanrama》，由马蒂尔德·贝鲁阿里策展。展览围绕法国媒介理论家、战术媒介人与网络女性主义者娜塔莉·马尼安（1956–2016）的个人档案与创作展开。马尼安曾在 1980 年代师从唐娜·哈拉维并将其《赛博格宣言》翻译为法文，同时参与了 Paper Tiger Television 等公共电视集体。本次展览呈现了她的影像档案，以及舒群、芭芭拉·汉默与 VNS Matrix 等艺术家的相关作品。",
+      "summary_en": "Bétonsalon presents 'Magnanrama', an exhibition exploring the archival legacies of media theorist and cyberfeminist Nathalie Magnan alongside key feminist art practices.",
+      "why_muki_cares": "该展览提供了一份具体的网络女性主义与战术媒介档案案例。对于研究早期的公共媒介抗争、赛博格理论译介与女性主义档案机构化具有直接参考价值。",
+      "editorial_signal": "网络女性主义与战术媒介的历史档案正在获得系统的艺术机构整理与反思。",
+      "theme_tags": [
+        "Bétonsalon",
+        "娜塔莉·马尼安",
+        "网络女性主义",
+        "战术媒介",
+        "档案研究",
+        "赛博格"
+      ],
+      "source_name": "Bétonsalon",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcDOPzgEWY5y0X4DpSMM6w3TJWte6Uc2d2tHCIjdD8C1GWJ0FGoMGQzwRtutKoN-EXFbb8KNSI7b6_B1HhTKhkRd4nKQyn8ei3qSDAA8XvmMB9Dfh48FgxlVDnLJM_oGMqHZOpT0cZKNF5Zq57D3G590qu3uhKoV7mLJJ-ssnlvkJ5hKqX_ivUibPTG0eAMHo-1KC8dW7c5RGB4hZv2w==",
+      "publication_date": null,
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Visual Culture Signal",
+      "continuity": "New",
+      "title_zh": "《Aperture》发布第 265 期“贝鲁特专号”：由米里亚姆·布鲁斯客座主编，探讨黎巴嫩摄影、性别与档案记忆",
+      "title_en": "Aperture Releases No. 265 'The Beirut Issue': Guest Edited by Myriam Boulos to Examine Lebanese Photography and Archival Memory",
+      "summary_zh": "《Aperture》杂志发布第 265 期“贝鲁特专号”，由黎巴嫩摄影师米里亚姆·布鲁斯担任客座主编。本期特别关注黎巴嫩的女性主义摄影视角与纪实图像，刊发了拉巴布·查姆塞丁、亚斯米娜·希拉尔等人的作品专题。同时收录了对战地女性摄影记者阿琳·马努基安的分析专访，并联合阿拉伯图像基金会（AIF）梳理了黎巴嫩内战至今的日常档案与城市记忆。",
+      "summary_en": "Guest edited by Myriam Boulos, Aperture No. 265 highlights Lebanese feminist photography, archival discoveries from the Arab Image Foundation, and bodily narratives.",
+      "why_muki_cares": "本期专号打破了传统的战地新闻摄影框架，从性别与私人档案的视角重构地区历史，为视觉文化与非西方摄影档案研究提供了丰富素材。",
+      "editorial_signal": "主流摄影期刊开始引入本地女性摄影师视角，重构冲突区域的私人与机构档案叙事。",
+      "theme_tags": [
+        "Aperture",
+        "米里亚姆·布鲁斯",
+        "阿拉伯图像基金会",
+        "纪实摄影",
+        "女性主义摄影",
+        "档案研究"
+      ],
+      "source_name": "Aperture",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiKaaiV-xOb6YnVyzQ0SovZHb5GQUvt5CXpK_kmUB-fzKHkcuIvjMrdXK5fKDvqXoy4vXFXxcbUIsrRls53URUhyPiaPCsBjzRdJxtpYuJpHWWlFztuLCvuvsvhRldD_wCBbFNqjPICav4Fmdeh5WMzKQb3luWo7AahwFftP5-eyG1Ly0=",
+      "publication_date": "2026-12-03",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "China / East Asia Signal",
+      "continuity": "New",
+      "title_zh": "台北凤甲美术馆公布《昨日未竟，明日将来，而我们必然相遇》：汇集东亚九组艺术家探讨战后记忆与家族档案",
+      "title_en": "Hong-Gah Museum Announces 'Where Yesterdays Linger, Where Tomorrows Beckon': Examining Post-War East Asian Memory and Family Archives",
+      "summary_zh": "台北凤甲美术馆公布新展《昨日未竟，明日将来，而我们必然相遇》，由蔡家榛与吳虹霏联合策展。展览邀请了陈飞豪、琴惠元、全昭侹、白木麻子等来自台湾、日本与韩国的九组艺术家。策展源自策展人对家族受声沉默历史的挖掘，展出作品涵盖录像装置、声音艺术、老照片重构与植物铸模，探讨战后东亚跨国地缘政治与家族个体的历史交错。",
+      "summary_en": "Hong-Gah Museum in Taipei presents an exhibition of nine East Asian artists, combining family photographs and archival research to trace post-war memories.",
+      "why_muki_cares": "展览将个人家族档案延伸至东亚地缘政治历史，为图像研究与跨国区域记忆的策展实践提供了具体的方法论借鉴。",
+      "editorial_signal": "东亚当代策展正在通过家族档案与微观个人史，重新审视战后冷战历史与区域地缘记忆。",
+      "theme_tags": [
+        "凤甲美术馆",
+        "陈飞豪",
+        "琴惠元",
+        "全昭侹",
+        "东亚视觉文化",
+        "家族档案",
+        "策展研究"
+      ],
+      "source_name": "Accupass / Hong-Gah Museum",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnvxvuM2CIE8fmX-uwy3gaZ7xByaVx-ODu_jpssSBNBkMfEzvShR3Cs7OGYO_6rBM1wS6g7zoGIgblF10NNqdhIhplIE3XZkq2myzJSijf0HxC6yxgXSQfMlFIDvJTOQD4sP0jAoiP2xrwYg==",
+      "publication_date": "2026-12-09",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "AI Research / Creative Tech Signal",
+      "continuity": "New",
+      "title_zh": "NYCU 与 Adobe 等团队提出点轨迹 Agent 视频编辑框架：以代码驱动点轨迹转化实现精确动作修改",
+      "title_en": "Researchers Introduce Agentic Video Motion Editing with Point Tracks: Combining Track Code Generation with V2V Models",
+      "summary_zh": "国立阳明交通大学、水卢大学与 Adobe Research 等团队提出了一种基于点轨迹的 Agent 视频动作编辑框架。该框架使用代码生成 Agent 从源视频中提取关键点轨迹，并根据文本指令编写代码生成目标点轨迹。随后通过轨迹条件视频生成模型（V2V）生成新视频，保留原有背景与外观。Agent 会对渲染结果进行评估，并根据反馈二次修正轨迹代码。",
+      "summary_en": "Researchers present an agentic framework that extracts and edits point tracks using LLM-generated code to control video motion editing precisely.",
+      "why_muki_cares": "该方法将纯文本扩散模型的随机推测改变为基于代码与点轨迹的显式控制，为创意视频制作与动态控制工作流提供了更具确定性的技术手段。",
+      "editorial_signal": "视频生成技术正在从纯 Prompt 模式转向“代码 Agent + 显式物理轨迹控制”的高精度工作流。",
+      "theme_tags": [
+        "arXiv",
+        "Adobe Research",
+        "AI Agent",
+        "代码生成",
+        "视频编辑",
+        "工作流优化"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOUhbR62bEKAidgJ4-T1dxz-Ge8BuZFI0Mv2JiXdTLm93C6_Kqz5z5XfVSfoRNwQ-WvFyhDc0jLIj-bufKlU8OFM8mxdsp1uorEiEuPJhdoUeuh7YCjkY=",
+      "publication_date": "2026-12-10",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Archive / Long Read / Opportunity",
+      "continuity": "New",
+      "title_zh": "美利坚大学第十届女性主义艺术史大会开启徵稿：面向全球探讨性别、视觉文化与媒介权力",
+      "title_en": "10th Feminist Art History Conference Issues Call for Papers: Examining Gender, Sexuality, and Visual Culture Across Eras",
+      "summary_zh": "美利坚大学艺术史项目宣布第十届女性主义艺术史大会（FAHC）开启征稿。本届大会将于 2027 年 9 月 24 日至 25 日在线上举行，主旨发言人为雪莉·法雷尔·拉塞特与梅丽莎·海德。大会邀请学者与研究者递交论文摘要，探讨性别意识形态如何塑造视觉艺术、艺术收藏、展示实践与女性主义史学书写。征稿截止日期为 2026 年 12 月 15 日。",
+      "summary_en": "American University invites paper submissions for the 10th Feminist Art History Conference, addressing gender, visual culture, and institutional display.",
+      "why_muki_cares": "作为女性主义艺术史研究领域的长青学术会议，该征稿为关注视觉文化、性别政治与媒介权力的研究者提供了直接的学术交流渠道。",
+      "editorial_signal": "女性主义艺术史研究持续关注机构展示实践与跨区域媒介历史的交叉领域。",
+      "theme_tags": [
+        "美利坚大学",
+        "女性主义艺术史",
+        "学术征稿",
+        "视觉文化",
+        "性别研究"
+      ],
+      "source_name": "American University",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIbsQTRBUmz5ENATIrHW_c-CmEQg7s9kiQZ7qAyxdsoBRr51uD37ifEpn8X6MPb8inPfSK5KKKXUkxI8XT7n1gjBmurOaX6ZPbBMuhyNzRAqyAwKtJaHOnzlDgnE4zlu8bcYy7nF_WrcbizEGBEiOON-6o6jSN3A==",
+      "publication_date": null,
+      "image_url": null,
+      "image_caption": null
+    }
+  ],
+  "editors_pick": {
+    "type": "Feminist Structure Signal",
+    "title": "巴黎 Bétonsalon 呈现《Magnanrama》：以档案与作品重构娜塔莉·马尼安的网络女性主义与战术媒介遗产",
+    "why_muki_may_care": "该展览系统梳理了网络女性主义先驱娜塔莉·马尼安的个人与集体档案，把战术媒介历史与当下女性主义数字实践链接起来，值得研究者深度关注。",
+    "link": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcDOPzgEWY5y0X4DpSMM6w3TJWte6Uc2d2tHCIjdD8C1GWJ0FGoMGQzwRtutKoN-EXFbb8KNSI7b6_B1HhTKhkRd4nKQyn8ei3qSDAA8XvmMB9Dfh48FgxlVDnLJM_oGMqHZOpT0cZKNF5Zq57D3G590qu3uhKoV7mLJJ-ssnlvkJ5hKqX_ivUibPTG0eAMHo-1KC8dW7c5RGB4hZv2w=="
+  },
+  "empty_sections": [],
+  "excluded_topics": [
+    "视觉文化领域排除了 Leica 旧金山画廊的商业摄影集展销活动，因其缺乏策展深度。",
+    "剔除了多家博物馆常规藏品轮换展告，因无具体档案突破或新视角。"
+  ],
+  "covered_entities": [
+    "Bétonsalon",
+    "Aperture",
+    "Arab Image Foundation",
+    "Hong-Gah Museum",
+    "National Yang Ming Chiao Tung University",
+    "Adobe Research",
+    "American University"
+  ],
+  "repetition_notes": "本期收录的 5 项信号均为首次录入的全新信号（New）。搜索范围设定为过去 7 天，覆盖了网络女性主义档案、黎巴嫩摄影专号、东亚家族记忆策展、代码驱动 AI 视频编辑以及女性主义艺术史学术征稿。"
+}

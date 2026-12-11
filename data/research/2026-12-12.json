@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-12",
+  "model": "gemini-3.5-flash",
+  "dossier": "### Evidence Dossier\n\n---\n\n#### 1. Feminist Structure Signal\n* **Proposed Title (CN)**: 巴黎 Bétonsalon 呈现《Magnanrama》：以档案与作品重构娜塔莉·马尼安的网络女性主义与战术媒介遗产\n* **Proposed Title (EN)**: Bétonsalon Presents 'Magnanrama': Retracing Nathalie Magnan's Legacy in Cyberfeminism and Media Activism\n* **Source URL**: `https://www.betonsalon.net/spip.php?article1219`\n* **Publication / Event Date**: Exhibition September 25 – December 12, 2026 (Symposium held November 13–14, 2026)\n* **Verified Facts**:\n  - Bétonsalon presents *Magnanrama: Media, technologies, identities and networks around Nathalie Magnan*, curated by Mathilde Belouali.\n  - The exhibition and ongoing research project explore the career and legacy of French media theorist, filmmaker, hacktivist, and cyberfeminist Nathalie Magnan (1956–2016).\n  - Magnan studied at UC Santa Cruz in the 1980s under Donna Haraway, translating Haraway's *A Cyborg Manifesto* into French, and participated in public-access television collectives Paper Tiger Television and Deep Dish Television. She also co-founded the Paris Gay & Lesbian Film Festival (today Chéri·es Chéris).\n  - The exhibition brings together Magnan’s archival documents, videos, and work by artists whose practices resonate with her work, including Shu Lea Cheang, Barbara Hammer, VNS Matrix, Old Boys Network, Julia Scher, Paper Tiger Television, and Guerrilla Girls.\n* **Relevance to Muki**: Direct alignment with feminist media history, cyberfeminism, tactical media archives, and institutional power critique.\n* **Duplication Assessment**: New signal. Not covered in recent issues.\n\n---\n\n#### 2. Visual Culture Signal\n* **Proposed Title (CN)**: 《Aperture》发布第 265 期“贝鲁特专号”：由米里亚姆·布鲁斯客座主编，探讨黎巴嫩摄影、性别与档案记忆\n* **Proposed Title (EN)**: Aperture Releases No. 265 'The Beirut Issue': Guest Edited by Myriam Boulos to Examine Lebanese Photography and Archival Memory\n* **Source URL**: `https://aperture.org/news/aperture-announces-the-beirut-issue-no-265/`\n* **Publication Date**: December 3, 2026\n* **Verified Facts**:\n  - Aperture officially announced Issue 265, \"The Beirut Issue,\" guest edited by Lebanese photographer Myriam Boulos.\n  - The issue brings a feminist perspective to Beirut's visual culture, featuring photography portfolios by Rabab Chamseddine, Yasmina Hilal, and Rima Samman.\n  - Features profiles of artist Walid Raad and Aline Manoukian (one of the few female photojournalists who documented the Lebanese Civil War), alongside archival discoveries from the Arab Image Foundation (AIF).\n  - Produced in collaboration with Magnum Foundation.\n* **Relevance to Muki**: Directly touches photography, feminist photojournalism, urban memory, and archival institutions (Arab Image Foundation).\n* **Duplication Assessment**: New signal. Not covered in recent issues.\n\n---\n\n#### 3. China / East Asia Signal\n* **Proposed Title (CN)**: 台北凤甲美术馆公布《昨日未竟，明日将来，而我们必然相遇》：汇集东亚九组艺术家探讨战后记忆与家族档案\n* **Proposed Title (EN)**: Hong-Gah Museum Announces 'Where Yesterdays Linger, Where Tomorrows Beckon': Examining Post-War East Asian Memory and Family Archives\n* **Source URL**: `https://www.accupass.com/event/2612091136051701452279`\n* **Publication Date**: Announced December 9, 2026 (Exhibition runs December 16, 2026 – January 31, 2027)\n* **Verified Facts**:\n  - Curated by Tsai Jia-Zhen (蔡家榛) and Wu Hung-Fei (吳虹霏) at Hong-Gah Museum (凤甲美术馆) in Taipei.\n  - Brings together 9 contemporary artists and collectives across Taiwan, Japan, and Korea: Chen Fei-Hao (陳飛豪), Keum Hyewon (琴惠元), An Jungju (安正柱), Jun Sojung (全昭侹), Ujino Muneteru (宇治野宗輝), Shiroki Asako (白木麻子), Chang En-Man + Ikeda Lily Chenran (張恩滿＋池田Lily茜藍), and Ting-Ting Cheng (鄭亭亭).\n  - The curatorial premise originates from curator Tsai's grandmother's silenced family memory, scaling personal genealogy into macro geopolitical trauma across post-war East Asia.\n  - Works include video installations, sound art, family photograph reconstruction, archival film, and botanical plaster casts.\n* **Relevance to Muki**: Combines East Asian visual culture, family photography archives, historical trauma, and intergenerational silence.\n* **Duplication Assessment**: New signal. Not covered in recent issues.\n\n---\n\n#### 4. AI Research / Creative Tech Signal\n* **Proposed Title (CN)**: NYCU 与 Adobe 等团队提出点轨迹 Agent 视频编辑框架：以代码驱动点轨迹转化实现精确动作修改\n* **Proposed Title (EN)**: Researchers Introduce Agentic Video Motion Editing with Point Tracks: Combining Track Code Generation with V2V Models\n* **Source URL**: `https://arxiv.org/abs/2612.17336`\n* **Publication Date**: Published on arXiv December 10, 2026\n* **Verified Facts**:\n  - Authored by Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng, Yao-Chih Lee, Jia-Bin Huang, and Yu-Lun Liu (National Yang Ming Chiao Tung University, University of Waterloo, Adobe Research, University of Maryland, College Park).\n  - Addresses video motion editing where actions/events change while preserving scene appearance and background.\n  - Uses a coding agent to extract point tracks from a source video using visual tools and write code to turn them into target point tracks corresponding to the edit prompt.\n  - A track-conditioned video-to-video (V2V) model generates the edited video following target tracks while retaining unchanged background tracks. An agent session then evaluates the rendered result and refines tracks based on user feedback.\n* **Relevance to Muki**: Introduces a concrete workflow shift in video editing—moving from imprecise text-prompt diffusion guessing to agentic code + point track control.\n* **Duplication Assessment**: New signal. Not covered in recent issues.\n\n---\n\n#### 5. Archive / Long Read / Opportunity\n* **Proposed Title (CN)**: 美利坚大学第十届女性主义艺术史大会开启徵稿：面向全球探讨性别、视觉文化与媒介权力\n* **Proposed Title (EN)**: 10th Feminist Art History Conference Issues Call for Papers: Examining Gender, Sexuality, and Visual Culture Across Eras\n* **Source URL**: `https://www.american.edu/cas/art-history/fahc/call-for-papers.cfm`\n* **Publication / Deadline Date**: Call for Papers deadline December 15, 2026 (Conference held online September 24–25, 2027)\n* **Verified Facts**:\n  - Hosted by the Art History Program at American University in Washington, D.C.\n  - Invites paper proposals from established/emerging scholars and graduate students examining how gendered ideologies shape visual arts, collecting, display practices, and feminist historiography across all eras and regions.\n  - Keynote speakers: Sherry Farrell Racette (University of Regina) and Melissa Hyde (University of Florida).\n  - Submission requirements: abstract (max 250 words), CV (max 2 pages), 3 keywords, and 1 image via online submission form by December 15, 2026.\n* **Relevance to Muki**: Current, verified academic call for papers directly focused on feminist art history, visual culture, and institutional power.\n* **Duplication Assessment**: New opportunity signal. Not covered in recent issues.\n\n---\n\n### Excluded Topics & Filtering Summary\n- **Excluded**: Minor photobook meetups or commercial sales events without curatorial depth (e.g., *Vision to Volume 2026* commercial monograph showcase at Leica San Francisco).\n- **Excluded**: Broad museum collection listings without specific recent archival or curatorial breakthroughs.\n- **Search Window Used**: Expanded to `7 days` (December 4–11, 2026) to ensure high-density signals across primary institutional, archival, and research sources.",
+  "citations": [
+    {
+      "title": "betonsalon.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcDOPzgEWY5y0X4DpSMM6w3TJWte6Uc2d2tHCIjdD8C1GWJ0FGoMGQzwRtutKoN-EXFbb8KNSI7b6_B1HhTKhkRd4nKQyn8ei3qSDAA8XvmMB9Dfh48FgxlVDnLJM_oGMqHZOpT0cZKNF5Zq57D3G590qu3uhKoV7mLJJ-ssnlvkJ5hKqX_ivUibPTG0eAMHo-1KC8dW7c5RGB4hZv2w=="
+    },
+    {
+      "title": "betonsalon.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsGIYRqcSp422McyJr9PEWXeWkIIZb8qnEEf9xsP3az2xW58ZyCq9XMpPyWy3a2xUpJzrYohpbw_op9PsU69vMka3cDSm9ONFa322Gm6KiLFo5RPjZSDeAxD8M_TCd8RLtuZSwMAaQdFBWLkhodXJirKG8msJrRcBvhMXyW-HbQTRFoi2hgsaBUxyF5YedGY3T1dFSXb_2iSPUshTYvGd0GQUbPpkaLNpoxfJMRmzltGa1amQg-lqURb-7BALwXWK2WZe-kA=="
+    },
+    {
+      "title": "betonsalon.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkoaP1R_L0xdu2-E0BAECcXmRxzC2qcynfRdx9bj-Z7KobJjoRouq9ehPzbRe6UEBJybzKK2Mdjzynh1yeSgxBah8t36spyQpcCwMdSAeCDxHrwqkUOGF_dJ7f3JbN8EMB1ksFbjm9o1T58qwdtVsb933rNa5kp6VkTjgE9DC9c-8vqqhnKYVlfaIDuYzd47hHCA=="
+    },
+    {
+      "title": "betonsalon.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCaHLUmi2XCqT_Y6-X8wKR4sFrGrvXK6Ohk8E29GOBMnxmconnxjxeT_jILqhWbhAuIY64tRssDuJO2cebEX2CNpxdXOsp5otwTpko7VlWLYiEq1yM9ta1GjgzTTDjBcWR7AeBbmUMIruURX3TvemiwoZtMC_BeVYOrrG9kWsv1ft8dEFc7AVoDnTH4Ls="
+    },
+    {
+      "title": "aperture.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiKaaiV-xOb6YnVyzQ0SovZHb5GQUvt5CXpK_kmUB-fzKHkcuIvjMrdXK5fKDvqXoy4vXFXxcbUIsrRls53URUhyPiaPCsBjzRdJxtpYuJpHWWlFztuLCvuvsvhRldD_wCBbFNqjPICav4Fmdeh5WMzKQb3luWo7AahwFftP5-eyG1Ly0="
+    },
+    {
+      "title": "accupass.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnvxvuM2CIE8fmX-uwy3gaZ7xByaVx-ODu_jpssSBNBkMfEzvShR3Cs7OGYO_6rBM1wS6g7zoGIgblF10NNqdhIhplIE3XZkq2myzJSijf0HxC6yxgXSQfMlFIDvJTOQD4sP0jAoiP2xrwYg=="
+    },
+    {
+      "title": "huggingface.co",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNpn7dTVH_mSVAmQ6r_vRUp5FN_4FrahNzr1bUrB62pHAdfD5VgmuKyQT-fxRroklzYOYWOFG3dY_X-tL4RJFiGsxdJlQosZqoKpCBLeNvLzQaMQwcc8TyEkp0O1KR"
+    },
+    {
+      "title": "papers.cool",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7nBMFRh6hJVdaKSYOb2jw8sTAQVxMmBevPwZhHO65_VIVc8wrbZ5k2KX14n1-S78SCwTYp7kENUWxy8m7trQji2r3c2oPJYfaAwAR_C6tiu9w7Tl8jWzrhrY="
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOUhbR62bEKAidgJ4-T1dxz-Ge8BuZFI0Mv2JiXdTLm93C6_Kqz5z5XfVSfoRNwQ-WvFyhDc0jLIj-bufKlU8OFM8mxdsp1uorEiEuPJhdoUeuh7YCjkY="
+    },
+    {
+      "title": "american.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIbsQTRBUmz5ENATIrHW_c-CmEQg7s9kiQZ7qAyxdsoBRr51uD37ifEpn8X6MPb8inPfSK5KKKXUkxI8XT7n1gjBmurOaX6ZPbBMuhyNzRAqyAwKtJaHOnzlDgnE4zlu8bcYy7nF_WrcbizEGBEiOON-6o6jSN3A=="
+    },
+    {
+      "title": "american.edu",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzKFR_ByknM2O6KvW9d1Qv6QbD5N7KQ7iPfFiNclgSiH99r6rq0deNzno55ohIj56wiuTMzdXahgaNP41WZ0qF09VMaYy646SczierQ67XfAuine1N2AXYnnB1pezDtVyjxopc"
+    },
+    {
+      "title": "arthist.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGiJIAMKWgxM8zcoXYsONK1M18IfQa2M2qB7-ISyo3UoALHPrf9xtiZA2Gr5uN9ivsicKwKL4XqrQ5dNGpVszlhPpwy_QSmofytjqkNM4rCQStyjYkBQ=="
+    },
+    {
+      "title": "oazis.app",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOoTcQZXsl3caJiPmDIFLN1jnwfKHg7CifLYBHB256lzeIqacQalKfqefD7YlqLWpoNUfbeBNykObj0mC_I-shsICzA5sX1iV0b_JseBEgfkUaWF3_izYuK8yWWhc_sj-v2mSufn_nUOvEe8c-rr28p0sOjfhLfj-q3DDz5B3q9V4AnthgKYzFKREF"
+    }
+  ]
+}
