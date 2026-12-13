@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-13",
+  "issue_number": 116,
+  "search_window": "7d",
+  "reading_time": "约 6 分钟",
+  "topics": [
+    "女性主义自拍档案",
+    "科学摄影历史",
+    "战后抽象陶瓷",
+    "Agent剪辑评估",
+    "独立研究招募"
+  ],
+  "why_today": "本期简报聚焦身体档案、仪器视角与创意工作流的测试边界。从 MEP 重读梅丽莎·舒克 1970 年代自拍实践，到 ICP 整理冷战科学摄影档案；从宜兴 UCCA 陶美术馆呈现高江州敏子的抽象陶瓷与纺织档案，到 AgenticVBench Pro 系统测试 AI 在专业非编软件中的真实表现，各项信号共同指向了个人日常记录、技术视觉制度与自动化创作流程的深度交会。",
+  "intro": "在今天的信号中，我们关注影像如何作为个人生命的存照与技术制度的凭证。梅丽莎·舒克在日常关护劳动中建立的自我档案，提醒我们个人记录的政治力量；而 ICP 对 midcentury 科学摄影的梳理与 AgenticVBench Pro 对 AI 剪辑工具能力的基准评估，则分别从历史与当下观察了技术中介如何重塑视觉生产。",
+  "opening_signal": "记录不只是对现实的捕获，也是在制度与日常的缝隙里确认自身的位置。 Documentation is not merely a capture of reality, but a way to claim presence.",
+  "closing_signal": "当身体档案化与工具自动化同时推进，重要的不仅是产出了多少图像或代码，而是创作过程中那些无法被自动化替代的感知与伦理决策。",
+  "stories": [
+    {
+      "section": "Feminist Structure Signal",
+      "continuity": "New",
+      "title_zh": "巴黎 MEP 预告梅丽莎·舒克回顾展《每日自画像》：呈现 1970 年代女性身体自主与单亲关护劳动",
+      "title_en": "Maison Européenne de la Photographie Announces Melissa Shook's Retrospective 'Daily Self-Portraits, 1972–1973'",
+      "summary_zh": "巴黎欧洲摄影之家（MEP）公布 2027 年春季展览计划，将于 2027 年 2 月 3 日至 4 月 25 日举办美国艺术家梅丽莎·舒克（1939–2020）在欧洲的首个机构回顾展。展览由 Laurie Hurwitz 与 Julien Frydman 联合策展，集中呈现舒克于 1972 年 12 月至 1973 年 8 月间在曼哈顿下东区公寓拍摄的 60 余幅原版银盐照片、接触印片、打字机日记手稿，以及女儿近期发现并首次公开的 Super 8 毫米胶片影片。",
+      "summary_en": "Maison Européenne de la Photographie (MEP) announced the first European retrospective of American artist Melissa Shook. The exhibition presents over 60 vintage gelatin silver prints, archival contact sheets, typewritten journal entries, and newly discovered Super 8 films created during 1972–1973.",
+      "why_muki_cares": "舒克在单亲抚养女儿期间开展每日自我摄影，早于舍曼与伍德曼的自拍实践。该展展示了如何将私密母职关护、日常身体记录与反向档案相结合，对研究女性主义视觉历史有重要参考价值。",
+      "editorial_signal": "把日常单亲关护劳动与身体记录转化为自我档案，为 1970 年代女性主义摄影研究补充了被忽视的先驱案例。",
+      "theme_tags": [
+        "MEP",
+        "梅丽莎·舒克",
+        "女性主义摄影",
+        "自画像档案",
+        "关护劳动",
+        "身体政治",
+        "视觉文化"
+      ],
+      "source_name": "Maison Européenne de la Photographie",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6OiAeeJevONdwVdwIadGiiZ8Ww74n2-IacCkvyZp1eCcJtEvhqZQTwMkmu0GZxv-g527OZClZkYDE3yvaPEpgoEwIswYNlaowywDa1el-jtgyUNGiB1yFR1vfhwLdvED2AKPqhtdmk51a9tUF_GsnM4AZikGoWeScOiF5nueWvqYtG-hSQTfgGjD5qw==",
+      "publication_date": "2026-12-07",
+      "image_url": "https://www.mep-fr.org/wp-content/thumbnails/uploads/2026/11/sans-titre-2-tt-width-1200-height-630-fill-0-crop-1-bgcolor-ffffff-lazyload-1.png",
+      "image_caption": "Melissa Shook, Daily Self-Portraits, 1972–1973"
+    },
+    {
+      "section": "Visual Culture Signal",
+      "continuity": "New",
+      "title_zh": "ICP 公布 2027 大展《辐射》：呈现 20 世纪中叶美国科学摄影与冷战技术图像",
+      "title_en": "ICP Announces 2027 Exhibition 'Fallout: American Science and Photography at Midcentury'",
+      "summary_zh": "纽约国际摄影中心（ICP）发布 2027 年展览计划，将于 2027 年 1 月 28 日至 5 月 3 日呈现研究型展览《Fallout: American Science and Photography at Midcentury》。展览聚焦 20 世纪中叶二战后与冷战时期美国科学摄影的演变，展出涵盖核试验观察记录、辐射测试档案、实验室微观成像以及工业技术图像。展品包含大量未署名摄影师的科学观察记录与出版物，揭示冷战政治下技术图像与大众视觉文化之间的张力。",
+      "summary_en": "The International Center of Photography (ICP) announced 'Fallout: American Science and Photography at Midcentury', examining how nuclear testing, radiation archives, and laboratory imaging shaped postwar visual culture.",
+      "why_muki_cares": "展览避开了单纯的艺术摄影叙事，从冷战档案、仪器视角与匿名科学记录切入视觉文化，为媒介考古与技术图像研究提供了扎实的展品样本。",
+      "editorial_signal": "将冷战科学观察与匿名技术图像引入摄影史讨论，展现了仪器视觉对大众文化的深远影响。",
+      "theme_tags": [
+        "ICP",
+        "科学摄影",
+        "冷战档案",
+        "媒介考古",
+        "技术图像",
+        "视觉文化"
+      ],
+      "source_name": "International Center of Photography",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFisK9oUeAMRrbI21rLbJlpR5753AI9lmdYo2ChAonHdurgNIg2jIilP8jkiqAaj69vRH1yhGB27i3OGGHsntoY8Q6iwiVLRzBPhpJQKdboL5fdy8nL7oiNhwJkDw==",
+      "publication_date": "2026-12-11",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "China / East Asia Signal",
+      "continuity": "New",
+      "title_zh": "UCCA 陶美术馆开幕日裔美籍艺术家高江州敏子回顾展《满溢的圆》：100 件作品呈现战后女性现代主义雕塑",
+      "title_en": "UCCA Clay Opens Toshiko Takaezu Survey 'Rounder than Round', Featuring 100 Works Across Ceramic and Textile Archives",
+      "summary_zh": "位于宜兴的 UCCA 陶美术馆开幕日裔美籍艺术家高江州敏子（1922–2011）回顾展《满溢的圆》，展期持续至 2027 年 8 月 29 日。展览汇集来自美国多家机构及私人收藏的近 100 件作品，涵盖陶瓷、绘画、丝网印刷与纺织品。展品系统梳理了高江州敏子从实用器皿向“封闭形”及大型抽象陶瓷雕塑的演变过程，确立其作为战后将陶瓷从实用工艺推向现代雕塑关键女性先驱的地位。",
+      "summary_en": "UCCA Clay opened 'Toshiko Takaezu: Rounder than Round', presenting nearly 100 works spanning ceramics, paintings, and textiles to trace the Japanese-American artist's pivotal role in postwar abstract sculpture.",
+      "why_muki_cares": "高江州敏子的创作连接了东亚工艺传统、跨太平洋离散记忆与战后女性抽象雕塑。对研究女性艺术家如何打破工艺与纯艺术边界具有直接借鉴价值。",
+      "editorial_signal": "系统呈现日裔女性艺术家对战后抽象雕塑的贡献，打破了传统陶艺与现代艺术的二元划分。",
+      "theme_tags": [
+        "UCCA Clay",
+        "高江州敏子",
+        "东亚视觉文化",
+        "女性艺术史",
+        "抽象雕塑",
+        "纺织档案"
+      ],
+      "source_name": "UCCA Clay",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyJLbfg3i4hDSCSXxkacakuDqgKapmh0jWebL5bDTKJvmV6v1p3oLabTCSMPRa5kPVYLkqQNQM1Y4lzrSTjnYWkI6Wyq9LgP3JM8-2Nmngsd6qZ161HGpL_tm-uL2zE--vk9a418fUmMEn",
+      "publication_date": "2026-12-09",
+      "image_url": "https://ucca.org.cn/storage/public/images/4/9/3/84f7a8-a56f2d-7eb460.fb.jpg",
+      "image_caption": "Toshiko Takaezu: Rounder than Round, Exhibition View at UCCA Clay"
+    },
+    {
+      "section": "AI Research / Creative Tech Signal",
+      "continuity": "New",
+      "title_zh": "Philo Labs 等团队提出 AgenticVBench Pro：评估 AI Agent 在专业非编软件中的真实后期剪辑能力",
+      "title_en": "Researchers Introduce AgenticVBench Pro: Benchmarking AI Agents in Professional Video Post-Production Workflows",
+      "summary_zh": "来自 Philo Labs、耶鲁大学、Waymo、CMU、斯坦福与加州大学伯克利分校的研究团队发表论文《AgenticVBench Pro》。该研究构建了一个基准测试集，旨在评估 AI Agent 在 Premiere Pro、DaVinci Resolve 等专业非线性剪辑软件中执行端到端后期剪辑任务的能力。研究团队对比了 GUI 操作、命令行 CLI 操作以及两者结合的混合模式，分析了 Agent 在时间轴管理与多轮剪辑交互中的效率瓶颈。",
+      "summary_en": "Researchers introduced AgenticVBench Pro, a benchmark evaluating AI agents on end-to-end video post-production tasks in professional software like Premiere Pro and DaVinci Resolve across GUI and CLI action spaces.",
+      "why_muki_cares": "该研究放弃了生成式 Demo 宣介，直接测试 AI Agent 进入真实专业非编工作流的实用度与限制，对建立实用的创意技术工作流评测提供了客观基准。",
+      "editorial_signal": "将 AI 测试视角从模型生成能力转向专业软件中的 Agent 实际协同效率，为视频工作流评估提供了规范方法。",
+      "theme_tags": [
+        "arXiv",
+        "AI Agent",
+        "视频剪辑",
+        "工作流评估",
+        "创意技术",
+        "AgenticVBench Pro"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaJjCSxeajBis8Hsnd-hB17CdHfyLHHgVMCmyQS32qlCfxQwvtMa3E5HvCvi5AymJavPD6EV-WOX7VO-hLzdy3_xkbxOyME16EUqekBG47znVTSgDvYjaURg==",
+      "publication_date": "2026-12-09",
+      "image_url": "https://arxiv.org/html/2612.14340v1/FIG/fig0_teaser.png",
+      "image_caption": "AgenticVBench Pro evaluation framework across GUI and CLI action spaces"
+    },
+    {
+      "section": "Archive / Long Read / Opportunity",
+      "continuity": "New",
+      "title_zh": "底特律 Independent Study Program 启动 2027 首届研究员招募：面向工作室实践、批判写作与策展研究",
+      "title_en": "Detroit Independent Study Program Launches Call for Inaugural 2027 Cohort Across Studio, Writing, and Curatorial Research",
+      "summary_zh": "底特律独立研究计划（Detroit ISP）发布 2027 年秋季首届研究员招募，申请截止日期为 2027 年 2 月 15 日。该项目由 Michael Stone-Richards 创立，驻地设于底特律 Boyer Campbell 大楼。项目独立于传统高校学位体系，设立三个方向：“工作室与后工作室实践”、“批判研究与艺术写作”及“策展实践”，旨在为艺术家、写作者与策展人提供为期一年的研究资助与导师支持。",
+      "summary_en": "Detroit Independent Study Program (Detroit ISP) opened applications for its inaugural 2027 cohort. The program offers tracks in studio practice, critical writing, and curatorial research outside traditional degree frameworks.",
+      "why_muki_cares": "这是一个脱离传统学院体制的独立艺术研究项目，重点扶持策展研究与批判写作，对探索体制外知识生产与档案研究工作流有积极价值。",
+      "editorial_signal": "在传统学位框架之外搭建跨学科研究网络，支持独立策展人与研究者的写作与实践。",
+      "theme_tags": [
+        "Detroit ISP",
+        "策展研究",
+        "艺术写作",
+        "独立研究",
+        "公开招募",
+        "学术资助"
+      ],
+      "source_name": "e-flux Announcements",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7T0TgMXtrG2zFytP2ZaYliSHfcNMYzMNuTXtzx_rQZdkWcYFZ8hJ4-ezUPb_OOuO7Epacu1HHGmMZt89tp-Iq0eBN37My9Sxn4Hns2r8Kz9-Q9kjtyD-qMkV4o1dlaqQ8HVJwljI1-pYdDo8wzgMysEZaQg1RLCE=",
+      "publication_date": "2026-12-11",
+      "image_url": null,
+      "image_caption": null
+    }
+  ],
+  "editors_pick": {
+    "type": "Exhibition Signal",
+    "title": "Maison Européenne de la Photographie Announces Melissa Shook's European Retrospective 'Daily Self-Portraits, 1972–1973'",
+    "why_muki_may_care": "本展呈现了梅丽莎·舒克在日常单亲关护劳动与曼哈顿公寓空间中建立的自我档案。其实践不仅预示了女性主义自拍的演进，也示范了如何将私密生活转化为具有公共抵抗力量的图像档案。",
+    "link": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6OiAeeJevONdwVdwIadGiiZ8Ww74n2-IacCkvyZp1eCcJtEvhqZQTwMkmu0GZxv-g527OZClZkYDE3yvaPEpgoEwIswYNlaowywDa1el-jtgyUNGiB1yFR1vfhwLdvED2AKPqhtdmk51a9tUF_GsnM4AZikGoWeScOiF5nueWvqYtG-hSQTfgGjD5qw=="
+  },
+  "empty_sections": [],
+  "excluded_topics": [
+    "Agentic Video Motion Editing with Point Tracks (arXiv:2612.17336)：已在 Issue 2026-12-12 深入分析，本期不再重复收入。",
+    "M+ 美术馆《这里？还是那里？》：已于 Issue 2026-12-03 收录，本期排除相关新闻重发。",
+    "Belvedere 21 'Feminist Futures Forever' 研讨会：已于 Issue 2026-12-05 收录，本期排除相关研讨报道。"
+  ],
+  "covered_entities": [
+    "Maison Européenne de la Photographie",
+    "International Center of Photography",
+    "UCCA Clay",
+    "Philo Labs",
+    "Yale University",
+    "Detroit Independent Study Program"
+  ],
+  "repetition_notes": "本期收录的 5 项信号均为全新信号（New），搜索时间窗口设定为过去 7 天。顺利覆盖了女性主义自拍档案、冷战科学摄影、东亚日裔现代主义雕塑、AI Agent 剪辑基准评估及独立策展研究招募。"
+}
