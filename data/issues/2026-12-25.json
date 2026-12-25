@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-25",
+  "issue_number": 120,
+  "search_window": "7d",
+  "reading_time": "约 7 分钟",
+  "topics": [
+    "女性主义摄影",
+    "民权运动档案",
+    "摄影书出版",
+    "东亚战后艺术",
+    "旅法艺术家",
+    "AI Agent 工作流",
+    "NCAR 资助",
+    "双年展"
+  ],
+  "why_today": "今天的信号展示了档案实践与机构支持如何在不同维度发挥作用：从民权运动中女性摄影者的社区记录，到国立博物馆对摄影书和战后艺术移民的梳理，再到可控 AI 剪辑框架与国际展览资助。",
+  "intro": "本期简报聚焦过去一周内值得长期留存的艺术、技术与档案信号。内容涵盖 High 美术馆对多里斯·德比民权记录的全面梳理、V&A 摄影团队发布的 2026 年度摄影书研究、韩国国立现代美术馆对战后旅法艺术家的历史考掘、学术界针对视频生成 agent 提出的 UniVA-Skill 架构，以及日本 NCAR 启动的 2027 双年展海外资助。",
+  "opening_signal": "图像不仅记录行动，也在构造抵抗与关护的现场。",
+  "closing_signal": "当创作工具与资助机制走向标准化，真正的核心依然在于个体如何进入具体的历史与空间。",
+  "stories": [
+    {
+      "section": "Feminist Structure Signal",
+      "continuity": "New",
+      "title_zh": "High 美术馆预告多里斯·德比回顾展：85 件作品呈现 1960 年代民权运动与社区关护",
+      "title_en": "High Museum of Art Announces Retrospective 'Doris Derby: A Civil Rights Journey'",
+      "summary_zh": "亚特兰大 High 美术馆将于 2027 年 3 月 19 日至 8 月 1 日举办摄影家、人类学者兼活动家多里斯·德比（Doris Derby, 1939–2022）的大型回顾展。展览收录了馆藏中的 85 余件摄影作品，记录德比在 1960 年代密西西比州参与学生非暴力协调委员会（SNCC）、南方媒体公司、自由之家手工艺合作社以及成人识字计划的实践。",
+      "summary_en": "The High Museum of Art announced a major retrospective on photographer and activist Dr. Doris Derby, featuring over 85 works documenting 1960s Civil Rights organizing and community initiatives in Mississippi.",
+      "why_muki_cares": "德比的摄影并非旁观式的新闻纪实，而是社区组织与基层关护劳动的一部分。这一展览为探讨女性主义档案、身体政治与基层抵抗实践提供了一个具体的历史样本。",
+      "editorial_signal": "基层民权摄影在博物馆框架中的档案重构与关护政治学。",
+      "theme_tags": [
+        "High 美术馆",
+        "多里斯·德比",
+        "女性主义摄影",
+        "民权运动",
+        "基层档案",
+        "关护劳动",
+        "身体政治"
+      ],
+      "source_name": "High Museum of Art",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrTJwxhVSxvpeQgNRSfvJ-mKM_iI_FVe7STeZTWdWS8JK2Lgik5AQyIY445m3r-DwkX5Nh78VCIPmIfkBiuRcEEBkDe2LCRM3tHkx2WZ7pAl9JQxOg7GZ9BxyuTngFLMioOxPqrnUr6i9txlfjn8dZiNwnZz2l5XxE-oywMWqrTx15LI4yj1ZJtGwepO6yCa-gjjrLm6bgzdxFyE1Am-5dULXdNYWix3WL7gpZJw==",
+      "publication_date": "2026-12-14",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Visual Culture Signal",
+      "continuity": "New",
+      "title_zh": "V&A 摄影团队发布 2026 年度摄影书榜单：基于国家艺术图书馆与 RPS 馆藏的出版研究",
+      "title_en": "V&A Photography Team Releases 'Photobooks of the Year, 2026' Selection",
+      "summary_zh": "伦敦维多利亚与艾尔伯特博物馆（V&A）摄影团队发布了 2026 年度摄影书选集。该研究依托国家艺术图书馆拥有的 3000 多本摄影书及皇家摄影学会（RPS）库斯玛展厅内超过 2 万本图书与期刊，从书卷装帧、照片编辑序列及当代镜头出版物实践三个维度进行了梳理与推荐。",
+      "summary_en": "The V&A Photography Team published its annual 2026 photobooks selection, evaluating physical production and photo-essay sequencing based on research in the museum's extensive collection.",
+      "why_muki_cares": "V&A 的选集展示了研究型机构如何利用大规模印刷馆藏来评估现代摄影书的出版生态，对研究图像序列、物质载体与视觉文化出版有直接参考价值。",
+      "editorial_signal": "机构馆藏研究如何反哺当代摄影书出版与图像序列的分析。",
+      "theme_tags": [
+        "V&A 美术馆",
+        "摄影书",
+        "视觉文化",
+        "馆藏研究",
+        "国家艺术图书馆",
+        "图像序列",
+        "出版实践"
+      ],
+      "source_name": "Victoria and Albert Museum",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1DasS8uel4psyW7eUqoY82mMqNz5rPTNI7-1PxkkJP9CDMa1SroYgmJEukoNp9TbNHMi0Mi7v6FrRPZYyKeNnbafnIEvXpTsAyiUuotdFk2GZVRI1QseZSGU98jFrdVqzS4iUzfydKP4K34WSQzjfdMc7BrJW57JYID4S5aiD5ESWRGg_01wUkTAkr4oScn8T1XHNTZyvSMIGOyVID4iG",
+      "publication_date": "2026-12-15",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "China / East Asia Signal",
+      "continuity": "New",
+      "title_zh": "韩国国立现代美术馆德寿宫馆开幕《巴黎的异乡人》：呈现 1950–1970 年代旅法战后现代艺术档案",
+      "title_en": "MMCA Deoksugung Opens Historical Retrospective 'Étrangers à Paris: Korean Artists in France, 1950s–1970s'",
+      "summary_zh": "韩国国立现代美术馆（MMCA）德寿宫馆推出特展《巴黎的异乡人：1950 至 1970 年代旅法韩国艺术家》。展览收录了 83 位艺术家的约 170 件作品与 100 件历史档案，其中包括金焕基、李禹焕、李圣子、金守子等现代主义者，分为“美之游牧者”、“抽象艺术的冒险”和“新艺术的诞生”三个阶段。",
+      "summary_en": "MMCA Deoksugung opened a comprehensive exhibition featuring 170 artworks and 100 archival items to examine the post-war diaspora and formal experiments of Korean artists in Paris between 1950 and 1970.",
+      "why_muki_cares": "这项研究展示了战后东亚艺术家在跨国迁徙中的物质实验与身份建构，为探索冷战时期东亚现代化进程与离散档案提供了一个严谨的展例。",
+      "editorial_signal": "战后东亚离散艺术家的跨国档案梳理与媒介演变。",
+      "theme_tags": [
+        "MMCA",
+        "韩国国立现代美术馆",
+        "东亚视觉文化",
+        "离散研究",
+        "李圣子",
+        "金焕基",
+        "档案研究"
+      ],
+      "source_name": "National Museum of Modern and Contemporary Art, Korea",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWQIFGjt6Att1yhdBXc01JQpAwfqqtgc459SlgKJpCq9NZePjz9Cak0HMj4634B7XMoSn0V3ygtPRyb4oL0k6UUoJzQ4j8_tZKUCSwrCkWNqFloj2swl3CwIu_ACXSGgk1S0Me64djC-cM_6KLChkUUfwc9p4wmBXoHgOKgmBir2kdbW3Fb-CniCPxjRJbBEI=",
+      "publication_date": "2026-12-15",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "AI Research / Creative Tech Signal",
+      "continuity": "New",
+      "title_zh": "新加坡国立大学与牛津团队提出 UniVA-Skill 框架：以可审查 Skill 调度实现专业视频生产 Agent 自动化",
+      "title_en": "NUS and Oxford Researchers Introduce UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "summary_zh": "新加坡国立大学与牛津大学研究团队开源了 UniVA-Skill 框架。该研究将商业视频制作知识封装为 99 个技能和 7 条流水线，覆盖 33 种专业媒体工具。系统引入了“技能至工作流规划”与“需要人工批准的执行机制”，在多阶段生成任务中确保 Agent 输出符合预设的镜头指令与质量检查。",
+      "summary_en": "Researchers from NUS and Oxford introduced UniVA-Skill, an open-source agent harness packaging 99 skills across 33 tools to support multi-stage, human-in-the-loop video production workflows.",
+      "why_muki_cares": "不同于单次提示词生成模式，UniVA-Skill 强调可审查、模块化的工具调用和人工介入节点。说明 AI agent 在专业非编与创意生产流中正向结构化调度方向靠拢。",
+      "editorial_signal": "创意生成中从黑盒提示词向模块化 Agent 架构与人工验证节点的转变。",
+      "theme_tags": [
+        "arXiv",
+        "AI Agent",
+        "UniVA-Skill",
+        "视频生成",
+        "工作流优化",
+        "人机协作",
+        "创意技术"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnOpDS-D7ld7MYOE354ZDEaN-WoFwMtTAiNRaWmT7cKhpOY6mRlDHNSY9wyMwz6yh8LFcJ0qYwn8EfUhlINLlIZhUrQ2Fvm7DExif7GbdtK8yTOVNYGA==",
+      "publication_date": "2026-12-22",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Archive / Long Read / Opportunity",
+      "continuity": "New",
+      "title_zh": "日本国立艺术研究中心开启 2027 年度“海外展出支援计划”：资助国际三年展与双年展中的日本艺术家",
+      "title_en": "National Center for Art Research Japan Announces Call for FY2027 'Japanese Artists Abroad' Biennale Support Program",
+      "summary_zh": "日本国立艺术研究中心（NCAR，馆长田中正之）发布 2027 财年第一期“海外双年展与三年展参展支援计划”征集。该计划直接向邀请日本当代艺术家的国际双年展或三年展主办机构提供资金资助，用于补贴作品创作与展出费用，申请截止日期为 2027 年 1 月 31 日。",
+      "summary_en": "NCAR Japan opened applications for its FY2027 grant program, offering financial support directly to international biennale and triennale organizers inviting Japanese contemporary artists.",
+      "why_muki_cares": "这是一项关键的东亚当代艺术扶持机制。它展现了公共文化机构如何通过制度化资助推动本土艺术家进入全球展览网络。",
+      "editorial_signal": "国家级艺术研究机构对国际双年展生态与艺术家流通的制度性资助。",
+      "theme_tags": [
+        "NCAR",
+        "日本国立艺术研究中心",
+        "艺术资助",
+        "双年展",
+        "策展研究",
+        "公开招募",
+        "东亚视觉文化"
+      ],
+      "source_name": "National Center for Art Research, Japan / e-flux",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEas-fsW8nD6yqEjcVHZm8XFm-vpcgWHObbTboe8ncpNtUZSpqW0th9tABPWNSa9wjsIOReNIS5Mfz3uUF0FW8QXu1jycw4Y792dBBxvb50sbXT8PBKXaWDU7L3V00JYWY3SC2ppswRvhnFazDCTZIgbuTUQBNWMAHbHwycRKu-UxsHIvpKEklwyd3hEg3TBrTKNAicmIxL2t4divCFZycJVqPUbGRZdsdh1a3dmPSYC_JOnkvap84xsxsAjpk=",
+      "publication_date": "2026-12-21",
+      "image_url": null,
+      "image_caption": null
+    }
+  ],
+  "editors_pick": {
+    "type": "Feminist Structure Signal",
+    "title": "High 美术馆预告多里斯·德比回顾展：85 件作品呈现 1960 年代民权运动与社区关护",
+    "why_muki_may_care": "多里斯·德比的实践展现了女性摄影家如何将镜头融入具体的社区建设、识字教育与组织劳动中，是研究女性主义反向档案与关护政治学的重要样本。",
+    "link": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrTJwxhVSxvpeQgNRSfvJ-mKM_iI_FVe7STeZTWdWS8JK2Lgik5AQyIY445m3r-DwkX5Nh78VCIPmIfkBiuRcEEBkDe2LCRM3tHkx2WZ7pAl9JQxOg7GZ9BxyuTngFLMioOxPqrnUr6i9txlfjn8dZiNwnZz2l5XxE-oywMWqrTx15LI4yj1ZJtGwepO6yCa-gjjrLm6bgzdxFyE1Am-5dULXdNYWix3WL7gpZJw=="
+  },
+  "empty_sections": [],
+  "excluded_topics": [
+    "FrontierCutBench (arXiv:2612.29424)（因已于第 118 期收录而排除）",
+    "AgenticVBench Pro（因已于第 115 期收录而排除）",
+    "Belvedere 美术馆 'Feminist Futures Forever'（因开幕时间为 11 月上旬且新鲜度不及 Doris Derby 回顾展而排除）"
+  ],
+  "covered_entities": [
+    "High Museum of Art",
+    "Victoria and Albert Museum",
+    "National Museum of Modern and Contemporary Art, Korea (MMCA)",
+    "National University of Singapore",
+    "University of Oxford",
+    "National Center for Art Research, Japan (NCAR)"
+  ],
+  "repetition_notes": "本期收录的 5 项信号均为首次录入的全新信号（New）。搜索窗口设定为过去 7 天，覆盖了女性主义民权运动摄影档案、V&A 年度摄影书选集、东亚战后旅法艺术家群展、AI 视频生成 Agent 调度框架，以及日本 NCAR 2027 年度国际双年展资助计划。"
+}
