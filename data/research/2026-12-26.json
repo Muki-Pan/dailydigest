@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-26",
+  "model": "gemini-3.5-flash",
+  "dossier": "# Source Evidence Dossier (Issue 121)\n\n**Search Window Used**: 30 days (expanded from 24h / 7d to verify institutional press releases, arXiv submissions, and open call deadlines active through late December 2026).\n\n---\n\n### Candidate 1: Feminist Structure Signal\n\n* **Exact Title**: *Taking Back Our Space: Photographic Perspectives*\n* **Source URL**: `https://www.moma.org/calendar/exhibitions/5753`\n* **Publication / Event Date**: September 20, 2026 – Spring 2027 (Announced May 27, 2026)\n* **Verified Facts**:\n  * Organized by the Museum of Modern Art (MoMA), New York, in the second-floor Paul J. Sachs Galleries.\n  * Curated by Roxana Marcoci, Caitlin Ryan, and Ekalan Hou.\n  * Centers on German artist Marianne Wex’s 1977 feminist photographic project *Let's Take Back Our Space: 'Female' and 'Male' Body Language as a Result of Patriarchal Structures* (acquired in full by MoMA in 2018).\n  * Puts Wex’s 277-panel archive of gendered body postures into direct dialogue with works by seven contemporary artists: Nona Faustine, Martine Gutierrez, K8 Hardy, Yuki Kihara, Joiri Minaya, Paulina Olowska, and Wendy Red Star.\n* **Relevance to Muki**: Explores bodily postures, patriarchal spatial structures, counter-archival photography, and intersectional feminist visual culture.\n* **Proposed Section**: Feminist Structure Signal\n* **Duplication Assessment**: New candidate. Not covered in recent issues (2026-12-09 to 2026-12-25).\n\n---\n\n### Candidate 2: Visual Culture Signal\n\n* **Exact Title**: *Who Decides What This Body Is?* (誰がこの身体を決めるのか？)\n* **Source URL**: `https://www.ntticc.or.jp/en/exhibitions/2026/who-decides-what-this-body-is/`\n* **Publication / Event Date**: December 5, 2026 – March 7, 2027 (Photo report on ART iT published December 24, 2026)\n* **Verified Facts**:\n  * On view at NTT InterCommunication Center [ICC], Tokyo Opera City Tower.\n  * Features works by five artists/collectives: Shin Hanagata, Kaori Tada, Lisa Marina Komiya, Kazuhiko Yoshizaki, and Hiwa K.\n  * Investigates five thematic frameworks: cell culture and artificial reproduction, intimations of life, mental distress and care practices, human body and digital technology, and modern medicine versus vernacular forms of knowledge.\n* **Relevance to Muki**: Examines bodily boundaries, biopolitics, technology, mental health care, and media art archaeology.\n* **Proposed Section**: Visual Culture Signal\n* **Duplication Assessment**: New candidate. Not covered in recent issues.\n\n---\n\n### Candidate 3: China / East Asia Signal\n\n* **Exact Title**: *Index Asia* (사랑노동아시아하기 / Index Asia)\n* **Source URL**: `https://www.e-flux.com/announcements/633118/index-asia/`\n* **Publication / Event Date**: October 29, 2026 – February 14, 2027 (International press feature updated December 22, 2026)\n* **Verified Facts**:\n  * Special 20th-anniversary exhibition at Gyeonggi Museum of Modern Art (GMoMA), Ansan, South Korea.\n  * Curated by Chaerin Yoo and Chaeyoung Lee.\n  * Inspired by South Korean poet Kim Hyesoon’s performative phrasing \"do Asia\" (*I Do Woman Animal Asia*).\n  * Brings together 14 artists and collectives from 8 Asian countries: YoungEun Kim, Nho Wonhee, Lieko Shiga, Marcos Kueh, Bagus Pandega, Yagwang, Wang Tuo, ikkibawiKrrr, Boyun Jang, Chu Hao Pei, Kei Imazu, Tuan Andrew Nguyen, Ho Rui An, and Hira Nabi.\n  * Indexes traces left on lands and bodies by Western modernity, industrial labor, migration, gender politics, and historical disasters across Asia.\n* **Relevance to Muki**: East Asian visual culture, labor histories, gender, postcolonial memory, and community-rooted curatorial frameworks.\n* **Proposed Section**: China / East Asia Signal\n* **Duplication Assessment**: New candidate. (Note: Wang Tuo appeared in 2026-12-23 for NTCAM's *Songs of Systems*, but GMoMA's *Index Asia* is a distinct 20th-anniversary survey with a unique focus on Kim Hyesoon's poetic framework across 14 Asian artists).\n\n---\n\n### Candidate 4: AI Research / Creative Tech Signal\n\n* **Exact Title**: *VAgentX: Unifying Video Agent Capabilities and Evaluation*\n* **Source URL**: `https://arxiv.org/abs/2612.37373`\n* **Publication / Event Date**: December 23, 2026 (arXiv preprint)\n* **Verified Facts**:\n  * Authors: Yuxi Chen, Yingrui Wang, Yan Zhang, Yuecong Xu, and Yeying Jin.\n  * Introduces VAgentX, a process-aware benchmark for video-generation agents built on 150 original task specifications and fault-injection repair scenarios from 30 base films.\n  * Evaluates intermediate execution traces, tool-call ledgers, injected tool failure handling, and self-repair capabilities separately from final video deliverables.\n  * Reveals that current video agents fail to perform self-verification, allowing corrupted clips to survive in 38%–54% of generated films.\n* **Relevance to Muki**: Materially impacts AI-native creative production workflows, video generation agent design, and system evaluation by shifting focus from surface rendering to tool execution auditing and self-repair.\n* **Proposed Section**: AI Research / Creative Tech Signal\n* **Duplication Assessment**: New candidate. (Note: UniVA-Skill appeared on 2026-12-25 and FrontierCutBench on 2026-12-23; VAgentX is a distinct benchmark focused specifically on fault injection and process-level self-repair in video generation agents).\n\n---\n\n### Candidate 5: Archive / Long Read / Opportunity\n\n* **Exact Title**: *Call for Applications: Agora – A Gathering of Art and Philosophy (2027 Edition)*\n* **Source URL**: `https://www.e-flux.com/announcements/637385/call-for-applications-agora/`\n* **Publication / Event Date**: December 4, 2026 (e-flux announcement); Application Deadline: December 31, 2026.\n* **Verified Facts**:\n  * Organized by Centre d'Art Contemporain Genève; conceived by Andrea Bellini and Federico Campagna.\n  * Fully-funded online program selecting a cohort of 8 international artists and philosophers for a 3-month research and mentoring trimester.\n  * Structured around three thematic modules: SPACE, TIME, and WORLD.\n  * Participants receive a dedicated research stipend.\n  * Course leaders and mentors include Basel Abbas & Ruanne Abou-Rahme, Marisol de la Cadena, Adam HajYahia, Interspecifics (Paloma López & Leslie García), Jeffrey J. Kripal, Lauren Lee McCarthy, Grafton Tanner, Formafantasma (Andrea Trimarchi & Simone Farresin), and McKenzie Wark.\n* **Relevance to Muki**: High-value international research opportunity bridging art practice, philosophy, care, digital platforms, and open-access knowledge production.\n* **Proposed Section**: Archive / Long Read / Opportunity\n* **Duplication Assessment**: New candidate. Not covered in recent issues.\n\n---\n\n### Summary of Coverage & Search Window\n* **Window**: 30 days.\n* **Coverage**: All five editorial sections filled with high-quality primary signals verified from MoMA, NTT ICC, Gyeonggi Museum of Modern Art, arXiv, and Centre d'Art Contemporain Genève.",
+  "citations": [
+    {
+      "title": "moma.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXy0n_pad6uY7eQ8HNDiW9O1Xi67i4xSFxu1OPKnFtUo4OBKPQYHus7VHAtEzt156NudDUksd891NdN_xDuC81AI9rbWNijCzA5RE8Ny0IZ3YeddO0253OW22hP3EgHAdBSHP6Tya5Hw3xikqJ-ox2VhogI30AGOyxzw2-FXeVBjUA3NsYBPg="
+    },
+    {
+      "title": "artealdia.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu5GRfISwCCpVHPr1zjJfmcKRd5OVhVTqlDz7fpfL7U-DWBe98ryhrDXUjLLW_8cTutdTZT_ao1TrNT2bN0uQNdkc1cPJzJCKu_v6eDYaIE6j1N6waW1OZxe4hcCi3FZcbQ_VcvrDW2EJjoOAEtHu-GiXdGGiXRyhn2-20izuiPMYu8_mWYGqZ0iVgxS1sbO-GPJ5U"
+    },
+    {
+      "title": "art-it.asia",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuxU4-g_s9D3q_78L34zzE53bFU7Yb_ypyFfFZ3kfNLlKgFVQjjxJIjVp76bPXJIhsNPUPgGNuDTSj6G2Xun92wpT_IhmbulLZ_xJH0YwGjfWdWXWU57wSFwcZPL-baa1tT_p6"
+    },
+    {
+      "title": "tokyotanken.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETwmxjLhp0aeJJcNoBl_fJi1lB2N4oYPy2Ivc6UQc3DsPWmP9OSfiN_R7qjudsFuLdfkg7VDXuUxuLTUsWr1lml8EADbIC8BL7AOWLU3UZHeW8NXmHddUgObRbnANMsS_lZfn7Ry-Z4LDxtMDqgM2TCY5JsLF3RJ2_GSeyN_Y="
+    },
+    {
+      "title": "flipboard.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHift-SUjq7rrCBEZ-t2JDR_S0MS76gwSVKj6TKDM6EWMgOYlEDd09-XUQXRs1IRjs6OF0obPnKXVrKFiSRXo8XfkXJxPuCncHqy8605vGNTiTPTBZBkhGlJ6YEwZlvPH5h25jh2trqXroqE5ydjNRCnuTRF7bO-Z3ArNxYfCOCgp3mhzE1iMTvUGP3FSX6KqFE94VbSJLf_Hn9ZMlSQLyuvDI0TX1Q__FiJKeqVn400rq6Bl5DXKkQ6eZKX5I="
+    },
+    {
+      "title": "tokyoartbeat.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzggVRl_41aZkQdR-91x70MM49nR8s4O8qs1sYMb0k4mMozas-MBfxZB4akBwowfnwQjxXkxnwrffavr4OWHudmZ8_DrK4OgXmcZJccDyJZczi-5IcBm3aher3lZXmerYDXLjVEB0H"
+    },
+    {
+      "title": "shinhanagata.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMjKoKfpABP_-f73hqDrdVcwmsNrp3P01ieecVjMSFIfEbjZM2uuQWitxcTG7F-s1hPXW1olcFRrApxypcIYwJ_weZTdcqv8QAMGpcr9Nnbk6sHF1mebNm"
+    },
+    {
+      "title": "e-flux.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxtuZiAbFMoMkDpWjeEGwDdnH7gT4m3lUWaUAh_uv51yZosWaFzKOmsIfPaqGdFYDHUqqiHMUT_lpzy9kKMCSEH9FWZIDNppkLz8i9Je3Ty0nqt4r3wCzLav4vIxjiTQ0cPhYQVaOYzcN83Nw="
+    },
+    {
+      "title": "ggcf.kr",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtcK1GD6ae4nHGmLRkJj6jSskWBKpl1mPDDvB51OnQwN3-s8bMEfISDL1djbDsmaCXeiGhJ2fsedK2VGGPFALzC33kR32JNdaQHMDDy1r3hEsa9qSVft0BX4h5"
+    },
+    {
+      "title": "e-flux.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLgphZWbirgbTm8RqMF1ojTUIX1gURgr1BF6DH_VaCyi-gDRPTtGvWoJWQGvRPI5p3L-D1KO9rt4Y_l3udZ0pZfa5sxmxgy67dJ_1g12jH3FtV2sn8Kuwmz2johK2n2zKCkcWnSK_Dj8hZ0LSG"
+    },
+    {
+      "title": "k-artnow.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpa3viiSEXoK47UfHxtaV8J9IOrtEiBGLo9L-gNp4YTOdpxfk3bbGUV2kGFoY8AWgthzWKqXxe_V9nMG2VMFBr-TvuGD8xFdbNpwP-ZKTMl7Bas_35x4Hhko3Cj6R0te6YL1yVtw=="
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKS0RbHtJ-lIF016dS-caIGOSiWZLDkKzIQ4T6_WLoXcZNxm7-O56fKfRPZIDJqI25R5_JM4g0M13olmKuqJTeBk7ZhddZMkDLKfczTjclNfQRiSR0IQ=="
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3zvW8KPxdW4TsivUhg7C-oVh9aLD0GT4m9kLmGFoE-w8ZURoxb4qzhCLaK9Omm4HRVbuy8Z938i7fbbpPsynp9KO_xCfsF6aanSx21y8BDrfavEgwukU="
+    },
+    {
+      "title": "e-flux.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4fhjiwTrSsDEn8nn2DF6kljgJq6LAK4dmjPTR7_QMH0PuBpCmlvoVnhP9QZyPWS8I21_nf-EuxoZImEqBwmm47QXhkEba4ZnRfvLYkIiXwFV5iICLCutJ_XzSEHxifmbOJ1kYpMnHuXZAfKYvMrHC_7jdcKLv3Y51Mbp6jn4="
+    }
+  ]
+}
