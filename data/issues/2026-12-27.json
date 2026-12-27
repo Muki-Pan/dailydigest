@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-27",
+  "issue_number": 122,
+  "search_window": "30d",
+  "reading_time": "约 6 分钟",
+  "topics": [
+    "女性主义艺术史",
+    "美杜莎图像学",
+    "摄影书出版",
+    "东亚当代艺术档案",
+    "AI 视频 Agent",
+    "策展公开招募"
+  ],
+  "why_today": "今天的信号聚焦于档案与媒介的物理性及重构机制：瓦尔克霍夫博物馆梳理了美杜莎符号三千年的女性主义演变；Photoworks 将摄影书视作不安状态下的实体抵抗展厅；亚洲艺术文献库以微观日期重新激活韩国 1990 年代艺术档案；AI 领域探索了可编程 3D 代码对视频编辑一致性的控制；而鲁宾基金会则为社会公正主题的策展方案提供实质资助。",
+  "intro": "本期简报收录了五项来自过去 30 天的全新信号。我们重点关注图像与档案如何被重新审视与机制化重构：无论是美杜莎视觉史的去父权化解读、摄影书作为实体展览空间的潜能、东亚艺术档案的微观日期框架，还是 AI Agent 视频生成中由代码驱动的工作流控制。",
+  "opening_signal": "当图像从既定的权力叙事中被抽离，它便成为可被重新编程与书写的实体档案。",
+  "closing_signal": "无论是在纸本摄影书中重建临时的抵抗空间，还是通过可审查的代码规范 AI 生成逻辑，控制权始终取决于我们如何对待档案的生成过程。",
+  "stories": [
+    {
+      "section": "Feminist Structure Signal",
+      "continuity": "New",
+      "title_zh": "瓦尔克霍夫博物馆开启美杜莎三千年视觉史展：从古典护身符到当代女性主义抵抗",
+      "title_en": "Valkhof Museum Presents 'Medusa', Tracing 3,000 Years of Visual Culture and Feminist Resistance",
+      "summary_zh": "荷兰瓦尔克霍夫博物馆联合拉德堡德大学开启美杜莎主题展，呈现其三千年的视觉与文化演变。展览收录了从古希腊护身符到当代艺术、时尚与媒介作品，参展艺术家包括弗朗茨·冯·斯图克、旺格奇·姆图与伊里斯·范·荷本等。展览分析了美杜莎图像如何从古典时期的恐惧象征，转变为当代女性主义与运动中关于愤怒、受害者经验和身体自主权的视觉符号。",
+      "summary_en": "Valkhof Museum presents a survey exhibition on the 3,000-year visual evolution of Medusa, tracing her iconography from ancient apotropaic symbol to contemporary feminist resistance.",
+      "why_muki_cares": "本展提供了一个关于古典神话图像如何被当代女性主义重写与反向利用的案例。研究者可以观察神话符号从父权威慑转化为身体自主权表征的具体路径。",
+      "editorial_signal": "神话符号的去父权化重构与女性主义视觉考古。",
+      "theme_tags": [
+        "美杜莎",
+        "女性主义艺术",
+        "视觉文化",
+        "身体政治",
+        "瓦尔克霍夫博物馆",
+        "图像学"
+      ],
+      "source_name": "Valkhof Museum / Radboud University",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3Q5v11-p6-THoOevAYEdw5OADvfOoLo6ucr4RM9aXR5QZclovo5KEYXBHfIBiz9KOKOgn1XznzCMQF1lZlNqbu06M3xYzyi196-4lHOV28i-yf85Kw2_w5xYbRszkz7gtT-cgnXTHOJp5EWs=",
+      "publication_date": "2026-12-11",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Visual Culture Signal",
+      "continuity": "New",
+      "title_zh": "Photoworks UK 推出《Un/Stable Pages》展：以摄影书作为独立策展与社会记忆的载体",
+      "title_en": "Photoworks UK Presents 'Photobook Table: Un/Stable Pages', Framing Photobooks as Alternative Exhibition Spaces",
+      "summary_zh": "Photoworks UK 在 2026 年 Photoworks 艺术节期间推出《Un/Stable Pages》摄影书阅读装置展。展览将摄影书定位为独立的策展空间与实体媒介，重点呈现在社会不稳定语境下的记忆与政治抵抗。展出作品包括法伦·范·维克探讨身份与离散的《Mixedness is my Mythology》、霍达·阿夫沙尔的《The Fold》以及克劳迪娅·安杜哈尔关于原住民历史的《Genocídio do Yanomami》等。",
+      "summary_en": "Photoworks UK presents 'Un/Stable Pages', an installation and reading space highlighting photobooks as tactile spaces of memory and political resistance.",
+      "why_muki_cares": "展览展现了摄影书作为非纸本展厅的潜能。对摄影书研究与独立出版实践而言，这种把出版物视作实体反向档案的处理方式值得关注。",
+      "editorial_signal": "摄影书作为物理展览空间与社会抵抗档案。",
+      "theme_tags": [
+        "Photoworks",
+        "摄影书",
+        "视觉文化",
+        "独立出版",
+        "反向档案",
+        "触觉媒介"
+      ],
+      "source_name": "Photoworks UK",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3C52mm8Pfh0GigRQ8jW_TmCJc-87QWc92CDmKlc4yL7U3mxx4ZKEVfClUumYPqWhpJi268N1yTACR_LM_rbm_DCG3ToqE9FBZe02etMZmPgGLxf5Q_PZQVUDDP-qzuVfzpQxyRBDoypdqAdTpS8DnBCF-k3NDYJIw",
+      "publication_date": "2026-12-11",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "China / East Asia Signal",
+      "continuity": "New",
+      "title_zh": "亚洲艺术文献库开启《Days We Inherit》展：以微观日期档案重访 1990 年代韩国当代艺术",
+      "title_en": "Asia Art Archive Opens 'Days We Inherit', Revisiting 1990s Korean Contemporary Art Through Micro-Historical Dates",
+      "summary_zh": "香港亚洲艺术文献库开幕由张慧贞策展的《Days We Inherit》展览。展览聚焦 1990 年代韩国当代艺术史，邀请安规哲、吴仁焕、卢松熙与朴善浩四位跨时代艺术家参展。安规哲重访了其 1991 年的概念作品《Water from Afar II》，而两位年轻艺术家则通过口述历史与机构档案对话 1990 年代的艺术实践。该项目基于韩国艺术管理服务中心支持的 18 个月档案试点计划。",
+      "summary_en": "Asia Art Archive presents 'Days We Inherit', curated by Hyejung Jang, activating 1990s South Korean art archives through intergenerational dialogues and date-based frameworks.",
+      "why_muki_cares": "此展提供了一种激活东亚艺术档案的具体方法：避开宏大的国家叙事，通过个别日期、行为再现与口述历史建立跨世代对话。",
+      "editorial_signal": "东亚当代艺术档案的微观日期重构与跨世代对话。",
+      "theme_tags": [
+        "亚洲艺术文献库",
+        "韩国当代艺术",
+        "档案研究",
+        "安规哲",
+        "东亚视觉文化",
+        "口述历史"
+      ],
+      "source_name": "Asia Art Archive / e-flux",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbEhmngNoE2kAdyC23Mag8uF7cAZoyJWOTnmvWKJL-8Ld-ExQPIZ4VqYaihewh20BxklGKUREh5QMIJrqnghlpbwLV6eXnljv46cKEIpCYo-zRJQ29E9VBOYcW3GeQTGwx1Hv0qW7ctBfi1FW1e4Fp4cU=",
+      "publication_date": "2026-12-03",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "AI Research / Creative Tech Signal",
+      "continuity": "New",
+      "title_zh": "研究团队提出铰接运动 Multi-Agent 框架：通过可编程 3D 代码提升视频编辑一致性",
+      "title_en": "Researchers Introduce Agentic Programming of Articulated Motion for Consistent Video Editing",
+      "summary_zh": "发表于 arXiv 的论文提出了一种用于视频创作与编辑的 Multi-Agent 框架。该系统放弃了直接在像素层面上进行破坏性的视频生成，而是利用结合视觉工具的大语言模型 Agent，将输入的场景照片与文本指令转化为可执行的 3D 场景和运动代码。系统在渲染前进行代码层面的参数修改，从而保持非编辑区域的几何与主体一致性，将复杂动作修改成功率从 21% 提升至 78.1%。",
+      "summary_en": "A new arXiv paper introduces a multi-agent framework that translates natural language and images into 3D motion code, improving edit accuracy and temporal consistency in video workflows.",
+      "why_muki_cares": "该研究直接应对了 AI 视频生成中多轮修改破坏时空一致性的技术瓶颈。将黑盒扩散生成转化为可审查的代码编辑，为创意技术工作流提供了可靠的工具参考。",
+      "editorial_signal": "代码驱动的 Agentic 3D 运动编程与视频生成工作流控制。",
+      "theme_tags": [
+        "arXiv",
+        "AI Agent",
+        "视频编辑",
+        "3D 运动编程",
+        "工作流优化",
+        "创意技术"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtctiAgsnbhW0lW0d4IW-qaWtmvg10f-D3pUYZ7xZRvvas5aUQ--krKumqEwAcjiyVfuryS2ZK0C6kZ90YGdWJL89ypLMjT-vwWMWGFKsyEjkAVK-ilpj_eNo4GbN1-3CP9PVCMspxxbmHhbvyVo4=",
+      "publication_date": "2026-12-15",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Archive / Long Read / Opportunity",
+      "continuity": "New",
+      "title_zh": "雪莉与唐纳德·鲁宾基金会开启第 5 届策展公开招募：支持关注社会公正的未公开展览方案",
+      "title_en": "Shelley & Donald Rubin Foundation Opens 5th Curatorial Call for Socially Engaged Exhibition Proposals",
+      "summary_zh": "雪莉与唐纳德·鲁宾基金会面向持有美国工作许可或永久居留权的新锐策展人与研究者开启第 5 届策展招募。申请者需提交未公开的群展方案，探讨艺术与社会公正、平权及被边缘化的实践。获选方案将于 2028 年春季在纽约 The 8th Floor 展厅呈现，策展人将获得 3,000 美元策展费、2,000 美元画册撰稿费及完整的展陈制作预算。截止日期为 2027 年 1 月 31 日。",
+      "summary_en": "The Shelley & Donald Rubin Foundation invites proposals from emerging curators for a thematic exhibition on art and social justice at The 8th Floor in New York, with a deadline of January 31, 2027.",
+      "why_muki_cares": "这是一个聚焦社会公正与边缘实践的具体策展资助机会，适合研究艺术干预、社会参与式档案及平权框架的学者与策展人持续追踪。",
+      "editorial_signal": "社会公正策展研究资助与边缘实践展陈招募。",
+      "theme_tags": [
+        "鲁宾基金会",
+        "策展招募",
+        "艺术资助",
+        "社会公正",
+        "展陈研究",
+        "公开招募"
+      ],
+      "source_name": "Shelley & Donald Rubin Foundation / e-flux",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFarEVnSk8RBH-3jqcISc82ZXXFw2lKHNvcRvg3qGIhgnIihJks3zMGGVm4zt_nLh4xqgzpBORzg6QVTJpyapE27fGrOHkjejSY43tcUOYfW3xKexfZ9w==",
+      "publication_date": null,
+      "image_url": null,
+      "image_caption": null
+    }
+  ],
+  "editors_pick": {
+    "type": "China / East Asia Signal",
+    "title": "亚洲艺术文献库开启《Days We Inherit》展：以微观日期档案重访 1990 年代韩国当代艺术",
+    "why_muki_may_care": "项目避开了宏大的国家艺术史叙事，通过微观日期与跨世代对话重新激活东亚档案，为档案研究与策展实践提供了具体的方法参考。",
+    "link": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbEhmngNoE2kAdyC23Mag8uF7cAZoyJWOTnmvWKJL-8Ld-ExQPIZ4VqYaihewh20BxklGKUREh5QMIJrqnghlpbwLV6eXnljv46cKEIpCYo-zRJQ29E9VBOYcW3GeQTGwx1Hv0qW7ctBfi1FW1e4Fp4cU="
+  },
+  "empty_sections": [],
+  "excluded_topics": [
+    "排除了仅做黑盒扩散生成的常规 AI 视频合成发布",
+    "排除了缺乏明确研究框架与物理展陈的线上摄影选集"
+  ],
+  "covered_entities": [
+    "Valkhof Museum",
+    "Radboud University",
+    "Photoworks UK",
+    "Asia Art Archive",
+    "arXiv",
+    "Shelley & Donald Rubin Foundation"
+  ],
+  "repetition_notes": "本期 5 项信号均为首次录入的全新信号（New）。搜索窗口设定为过去 30 天，覆盖了美杜莎女性主义图像学展、Photoworks 摄影书装置展、亚洲艺术文献库韩国当代艺术档案展、arXiv 3D 代码 Agent 视频编辑论文，以及鲁宾基金会第 5 届策展招募。"
+}
