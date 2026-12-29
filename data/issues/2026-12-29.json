@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-29",
+  "issue_number": 123,
+  "search_window": "30d",
+  "reading_time": "约 8 分钟",
+  "topics": [
+    "女性主义艺术",
+    "口述历史档案",
+    "纪实摄影",
+    "印刷媒介考古",
+    "3D 场景代码",
+    "DIY 独立出版"
+  ],
+  "why_today": "今天的信号集中在档案如何被重新激活与重构：Belvedere 21 将 40 年前的先锋女性主义展览转化为口述历史项目，MMCA 回溯半世纪东亚排版与出版的技术演变；同时，AI 视频编辑研究正在从单纯的像素生成转向可编辑的 3D 场景代码框架。",
+  "intro": "本期 Digest 聚焦于图像、文本与代码的档案化实践。维也纳的女性主义展览口述记录、阿姆斯特丹的边缘群体纪实摄影，以及首尔对印刷与屏幕排版的媒介考古，共同展现了媒介如何持续记录、塑造与重构集体记忆。",
+  "opening_signal": "档案不是静止的陈列，而是不断被重访与激活的记忆文本。 Archive is not a static display, but a memory text constantly revisited and reactivated.",
+  "closing_signal": "当展览历史转化为口述影像，当排版演变揭示出技术权力的轨迹，媒介考古正在为当下的艺术与技术研究提供具体的参照。",
+  "stories": [
+    {
+      "section": "Feminist Structure Signal",
+      "continuity": "New",
+      "title_zh": "Belvedere 21 呈现《Feminist Futures Forever》：重访 1985 年女权主义先锋展并构建口述历史档案",
+      "title_en": "Belvedere 21 Presents 'Feminist Futures Forever', Tracing 40 Years of Feminist Avant-Garde and Oral Herstories",
+      "summary_zh": "维也纳 Belvedere 21 艺术中心举办《Feminist Futures Forever》特展，由 Christiane Erharter 与 Stefanie Reisinger 策展。展览汇集 VALIE EXPORT、Marina Abramović、Maria Lassnig 与 Cindy Sherman 等 238 位跨世代艺术家作品，直接回应 1985 年在该馆举办的历史性展览《Kunst mit Eigen-Sinn》。2026 年 12 月，美术馆与导演 Christiana Perschon 合作推出《Oral Herstory》口述历史影像项目，记录 1985 年首展参展者的第一手证言与制度批判。",
+      "summary_en": "Belvedere 21 in Vienna presents 'Feminist Futures Forever', an exhibition featuring 238 artists that revisits the landmark 1985 show 'Kunst mit Eigen-Sinn'. In December 2026, the museum launched the 'Oral Herstory' video archive capturing first-hand testimonies from the original 1985 participants.",
+      "why_muki_cares": "展览将历史上的女性主义先锋展与当下的口述历史档案结合。对于女性主义艺术史、身体政治与反向档案研究，这是一个把展览历史转化为活态文献的研究案例。",
+      "editorial_signal": "把历史展览转化为口述历史档案，为女性主义艺术史提供活态文献支撑。",
+      "theme_tags": [
+        "Belvedere 21",
+        "女性主义艺术",
+        "口述历史",
+        "VALIE EXPORT",
+        "展览研究",
+        "反向档案",
+        "身体政治"
+      ],
+      "source_name": "Belvedere 21",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6QJnHATKiG1ZG7J30HvA1Cbvkx4xuET4-Yp1SiXXpplTFi18smm6cpvqgbz_mc5yHYkJ1QLMl-yoQy5isrlBBheuj9vK7QDW0wsmtohyjhGxRrsFvss61P0q80cagYUyRWSQeCvwBl6Ye",
+      "publication_date": "2026-12-22",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Visual Culture Signal",
+      "continuity": "New",
+      "title_zh": "Foam 宣布举办莉塞塔·卡尔米回顾展《Kinship》：以纪实摄影记录跨性别群体与边缘劳动",
+      "title_en": "Foam Announces Lisetta Carmi Retrospective 'Kinship', Framing Documentary Photography as Radical Empathy",
+      "summary_zh": "阿姆斯特丹 Foam 摄影美术馆宣布将于 2027 年 1 月举办意大利摄影师莉塞塔·卡尔米（1924–2022）大型回顾展《Kinship》。展览展出其近二十年的摄影实践，重点呈现 1960 年代末记录热那亚跨性别群体的代表作《I travestiti》系列、热那亚码头工人劳动纪实，以及在北爱尔兰与拉丁美洲拍摄的社会运动图像。展览探讨卡尔米如何利用中画幅摄影与摄影书出版，建立与边缘群体的连结。",
+      "summary_en": "Foam Photography Museum announced a retrospective of Italian photographer Lisetta Carmi, spanning nearly two decades of work. The exhibition highlights her 1960s series on Genoa's trans community and dockworkers, demonstrating her relational approach to documentary photography and photobook making.",
+      "why_muki_cares": "卡尔米的档案是 20 世纪纪实摄影、性别身份记录与摄影书出版史的重要案例。研究其非提取式的拍摄方法，对探索身体政治与边缘视觉表达具有参考价值。",
+      "editorial_signal": "以非提取式纪实镜头与独立出版建立社群连结，重构边缘身份的视觉历史。",
+      "theme_tags": [
+        "Foam",
+        "莉塞塔·卡尔米",
+        "纪实摄影",
+        "跨性别档案",
+        "摄影书",
+        "身体政治",
+        "视觉文化"
+      ],
+      "source_name": "Foam Photography Museum",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9t3EDgCzkS2HdGj5TNJguDPPEM9evajCqzgAg1yxZ0tw2F_ZCuCN_LnT3PN-8Ny87fEpos_v4S5wFaWJAMh5OEah6-hWXLQT4qzLtJITLPiCe13KhJXHDGfYJKo5PfutvHTTkiiA=",
+      "publication_date": null,
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "China / East Asia Signal",
+      "continuity": "New",
+      "title_zh": "韩国国立现代美术馆开启《Ways of Reading》特展：呈现 1970 年代至今的东亚排版与出版媒介考古",
+      "title_en": "MMCA Seoul Opens 'Ways of Reading', Tracing 50 Years of Korean Graphic Design and Publishing Archaeology",
+      "summary_zh": "韩国国立现代美术馆首尔馆开启《Ways of Reading: From Paper to Pixel》特展，展出 500 余件档案文献与艺术作品。展览梳理了自 1970 年代至今谚文（Hangul）字体排版、照相排版、胶印技术、桌面出版以及移动屏幕阅读的演变历程，涵盖机械打字机、剪贴排版稿、早期数字排版软件及独立出版物。展览把阅读呈现为一种受媒介技术与印刷基础设施塑造的视觉结构。",
+      "summary_en": "MMCA Seoul opened 'Ways of Reading', featuring over 500 archival items tracing 50 years of Korean typography, printing technologies, and screen-based reading. The exhibition frames reading as a visual process mediated by technology and print infrastructure.",
+      "why_muki_cares": "项目提供了东亚出版基础设施与文字排版的媒介考古样本。对于研究东亚视觉文化、出版工作流及技术图像演进有直接价值。",
+      "editorial_signal": "从纸张剪贴到屏幕像素，梳理半世纪东亚出版技术与字体排版的视觉考古。",
+      "theme_tags": [
+        "MMCA",
+        "韩国当代艺术",
+        "媒介考古",
+        "排版设计",
+        "出版历史",
+        "东亚视觉文化",
+        "档案研究"
+      ],
+      "source_name": "e-flux / MMCA Seoul",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdC1GIhf1o4PAfAryLmGYTWoBp3biztrUr6vf9M4ke2GrbPELR7JLxOqCww3INirDYiYi-nQn5QM_gijTp8X3p8BLpC7ffaRzdG6fVe7pI5LzbzREJ8pstVfLfS4bD1FSrG7uEonAehEGuHz9wdetrtw==",
+      "publication_date": "2026-12-09",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "AI Research / Creative Tech Signal",
+      "continuity": "New",
+      "title_zh": "研究团队提出 3D 场景代码视频编辑框架：通过双环 Agent 协作实现非破坏性长时序编辑",
+      "title_en": "Researchers Introduce Video Editing via 3D Scene Programs, Shifting Generative Video Control to Code",
+      "summary_zh": "研究团队在 arXiv 发表论文，提出了将视频编辑控制权从像素与隐空间操纵转向可执行 3D 场景代码的创新框架。该框架采用双环 Agent 架构：重建 Agent 将 2D 视频升维转化为可复用的 3D 场景代码，编辑 Agent 在内部执行环路中直接修改代码而无需重复生成视频，外部环路则负责比对渲染反馈与文本指令。实验表明，该方法在物理几何一致性与长时序稳定性上显著优于纯扩散模型。",
+      "summary_en": "Researchers introduced a video editing framework that converts 2D source videos into executable 3D scene code using a two-loop agent architecture. This approach enables non-destructive asset editing and long-horizon physical consistency by editing code rather than raw pixels.",
+      "why_muki_cares": "该研究将生成式视频的控制层重构为可审查、可编程的代码。对 AI 原生创作工作流、非线性剪辑技术与三维空间资产管理具有实际参考价值。",
+      "editorial_signal": "把视频控制权交还给可编程代码，探索非破坏性 AI 视频剪辑工作流。",
+      "theme_tags": [
+        "arXiv",
+        "AI Agent",
+        "视频编辑",
+        "3D 场景代码",
+        "工作流优化",
+        "创意技术",
+        "人机协作"
+      ],
+      "source_name": "arXiv",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE759JEWkWikp23dKi0Yj6_lgH58biwfqOVrye_a9b2UnF2MOx1z9Ibut5VM2XqOCx5s0vZx4gHWkQJt2maqG66J2gP_loynlcT766br4djayfRFIBlzA==",
+      "publication_date": "2026-12-23",
+      "image_url": null,
+      "image_caption": null
+    },
+    {
+      "section": "Archive / Long Read / Opportunity",
+      "continuity": "New",
+      "title_zh": "Woman Made Gallery 开启《Adhesive Resistance》招募：以 Sticker 与 Zine 重构 DIY 独立出版与微型档案",
+      "title_en": "Woman Made Gallery Opens Call for 'Adhesive Resistance', Exploring Zines, Stickers, and DIY Micro-Archives",
+      "summary_zh": "位于芝加哥的 Woman Made Gallery 发起《Adhesive Resistance: Small Art, Big Messages!》线上特展公开招募，由 Courtney Nzeribe 策展。招募面向女性及非二元性别艺术家，征集贴纸、Zine、徽章及各类印刷印刷品（ephemera）。项目关注作为民主化社会评论工具的自我出版实践、反向档案建立以及微型印刷品的流通网络。申请截止日期为 2027 年 1 月 7 日。",
+      "summary_en": "Woman Made Gallery launched an open call for 'Adhesive Resistance', a virtual exhibition curated by Courtney Nzeribe focusing on stickers, zines, and printed ephemera by women and non-binary artists. Deadline is January 7, 2027.",
+      "why_muki_cares": "这是一个聚焦微型出版物与 DIY 档案实物形态的策展招募，适合关注独立出版、反向档案与基层女性艺术生产的网络研究。",
+      "editorial_signal": "关注微型印刷品与 Zine 自出版，探讨草根女性主义艺术的微型档案实践。",
+      "theme_tags": [
+        "Woman Made Gallery",
+        "独立出版",
+        "Zine",
+        "微型档案",
+        "公开招募",
+        "女性主义艺术",
+        "印刷文化"
+      ],
+      "source_name": "Woman Made Gallery",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESURat3-3_6ZGnOjdZgjVCbuNnAWyoXYX_mgzgFgTcmnMHQi19SbQ_hF2LDp1QHrbln4KkYiG1c3K7ID785YoXA0lnJf6GuEqWDOG7XjWGgxjn1b3afjrw6w==",
+      "publication_date": null,
+      "image_url": null,
+      "image_caption": null
+    }
+  ],
+  "editors_pick": {
+    "type": "Exhibition & Archive",
+    "title": "Belvedere 21 呈现《Feminist Futures Forever》：重访 1985 年女权主义先锋展并构建口述历史档案",
+    "why_muki_may_care": "展览不仅重构了 1985 年先锋女性主义展览的历史脉络，更通过《Oral Herstory》项目将第一手个人记忆与制度批判转化为活态档案，提供了展览历史研究与口述图像实践的协同范例。",
+    "link": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6QJnHATKiG1ZG7J30HvA1Cbvkx4xuET4-Yp1SiXXpplTFi18smm6cpvqgbz_mc5yHYkJ1QLMl-yoQy5isrlBBheuj9vK7QDW0wsmtohyjhGxRrsFvss61P0q80cagYUyRWSQeCvwBl6Ye"
+  },
+  "empty_sections": [],
+  "excluded_topics": [
+    "森美术馆《New Rules of Play》新闻发布（控制东亚信号数量并优先呈选高密度字体档案）",
+    "皇家摄影学会第 168 届国际摄影展招募（优先呈选莉塞塔·卡尔米深度纪实回顾展）",
+    "Aperture 2026 摄影书奖（近期已覆盖 V&A 摄影书榜单）"
+  ],
+  "covered_entities": [
+    "Belvedere 21",
+    "Foam Photography Museum",
+    "National Museum of Modern and Contemporary Art, Korea (MMCA)",
+    "arXiv",
+    "Woman Made Gallery"
+  ],
+  "repetition_notes": "本期收录的 5 项信号均为首次录入的全新信号（New）。搜索时间窗口设定为过去 30 天，覆盖了女性主义展览口述历史档案、莉塞塔·卡尔米纪实摄影回顾展、韩国国立现代美术馆排版与出版媒介考古展、基于 3D 场景代码的 AI 视频编辑论文，以及 Woman Made Gallery DIY 微型档案公开招募。"
+}
